@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="326" viewBox="0 0 246 326">
+  <defs>
+    <style>
+      .contorno { fill:none; stroke:#14315D; stroke-width:4; stroke-linejoin:round; stroke-linecap:round; }
+      .rojo { fill:none; stroke:#9E1B32; stroke-width:4; }
+      .etiqueta { font-family: 'CMU Serif','Georgia',serif; font-size:32px; fill:#9E1B32; font-style:italic; }
+    </style>
+  </defs>
+  <rect width="246" height="326" fill="white"/>
+  <g transform="scale(0.5) translate(-382,-472)">
+    <!-- superficie superior -->
+    <path class="contorno" d="M 563 675 C 510 683 455 694 402 709 C 422 640 450 575 479 519 C 590 496 730 486 842 510 C 805 558 772 610 741 665 C 695 662 648 664 601 669"/>
+    <!-- superficie inferior -->
+    <path class="contorno" d="M 566 896 C 541 899 517 904 492 909 C 462 970 434 1038 411 1105 C 520 1072 630 1055 746 1052 C 778 995 815 940 853 891 C 775 882 690 882 603 890"/>
+    <!-- pincel de normales -->
+    <path class="rojo" d="M 564 607 L 570 982 M 596 607 L 604 982"/>
+    <ellipse class="rojo" cx="580" cy="607" rx="16" ry="7"/>
+    <ellipse class="rojo" cx="587" cy="981" rx="17" ry="7"/>
+    <text x="608" y="1005" class="etiqueta">d<tspan dx="2">ω</tspan></text>
+  </g>
+</svg>

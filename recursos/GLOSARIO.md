@@ -115,6 +115,14 @@ nota en contrario.
 | anneaux colorés | anillos coloreados | anillos de interferencia en láminas delgadas (Vol. II, cap. V, §66) |
 | pouvoir réflecteur / perte de phase | poder reflector / pérdida de fase | cuadrado del módulo y argumento de B/A en la reflexión metálica (Vol. II, cap. V, §73) |
 | courants alternatifs / alternances | corrientes alternas / alternancias | Vol. II, cap. V, §69 |
+| onde sphérique | onda esférica | Vol. II, cap. VI, §80 |
+| faisceau (très délié) | haz (muy delgado) | Vol. II, cap. VI, §85 |
+| pinceau de normales | pincel de normales | haz infinitamente delgado de rectas normales (Vol. II, cap. VI, §87) |
+| équation de transversalité | ecuación / condición de transversalidad | $\theta=0$ aplicada a la vibración luminosa (Vol. II, cap. VI, §83, §88) |
+| longueur d'onde apparente / normale | longitud de onda aparente / normal | Vol. II, cap. VI, §85 |
+| système triple orthogonal | sistema triple ortogonal | coordenadas curvilíneas ortogonales (Vol. II, cap. VI, §87) |
+| section droite | sección recta | Vol. II, cap. VI, §87 |
+| coordonnées polaires | coordenadas polares | aquí, lo que hoy se llama coordenadas esféricas (Vol. II, cap. VI, §88) |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 

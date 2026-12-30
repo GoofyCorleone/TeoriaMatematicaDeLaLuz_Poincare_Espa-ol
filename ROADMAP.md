@@ -151,7 +151,7 @@ onda) y se trabaja en sub-bloques siguiendo esa misma subdivisión.
 Théorie de la dispersion de Helmholtz* (1892). Confirmado del original:
 Capítulo I = "Teoría elástica de la luz".
 
-Cuando se inicie, el Volumen II sigue exactamente el mismo pipeline de
+El Volumen II sigue exactamente el mismo pipeline de
 Etapas 0-4 que el Volumen I:
 1. Etapa 0 propia: extracción, inventario de figuras y ampliación del
    glosario compartido (`recursos/GLOSARIO.md` se reutiliza, no se duplica).
@@ -161,8 +161,8 @@ Etapas 0-4 que el Volumen I:
 3. Traducción capítulo por capítulo con el mismo pipeline Sonnet/Opus.
 4. Integración, maquetación final y publicación.
 
-El desglose detallado de capítulos del Volumen II se documentará en
-`volumen-2/PLAN.md` en cuanto empiece su Etapa 0.
+El desglose de capítulos y el avance del Volumen II están en
+`volumen-2/PLAN.md`.
 
 ## Reglas de Git / GitHub
 

@@ -1,0 +1,1179 @@
+% ============================================================
+% Capítulo VI (Volumen II) — Propagación rectilínea de la luz
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§80-88, páginas impresas 96-122 (PDF 112-138)
+% ============================================================
+\chapter{Propagación rectilínea de la luz}
+\chaptermark{Propagación rectilínea}
+\label{cap:vol2-propagacion-rectilinea}
+
+\section{Estudio de las ondas esféricas}
+
+\noindent\anclapar{80}\textbf{80. Estudio de las ondas esféricas.} — Hasta aquí
+no hemos considerado sino soluciones muy particulares de las ecuaciones del
+movimiento, las que corresponden a las ondas planas.
+
+Vamos a tratar de generalizar nuestro estudio y a considerar otras soluciones de
+estas ecuaciones. Recordemos primero su forma.
+
+Haciendo
+\[
+\theta=\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz},
+\]
+hemos encontrado
+\[
+\rho\,\frac{d^2\xi}{dt^2}=\mu\left(\Delta\xi-\frac{d\theta}{dx}\right),\text{ etc.}
+\]
+o bien
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\left(\Delta\xi-\frac{d\theta}{dx}\right)
+\]
+tomando
+\[
+\mathrm{V}^2=\frac{\mu}{\rho}.
+\]
+
+En general supondremos $\theta=0$, y las ecuaciones se reducirán a
+\begin{align*}
+\frac{d^2\xi}{dt^2}&=\mathrm{V}^2\Delta\xi\\
+\frac{d^2\eta}{dt^2}&=\mathrm{V}^2\Delta\eta\\
+\frac{d^2\zeta}{dt^2}&=\mathrm{V}^2\Delta\zeta
+\end{align*}
+estando además $\xi,\eta,\zeta$ sujetos a la condición
+\[
+\theta=0.
+\]
+
+Si nos situamos en el punto de vista de la teoría electromagnética, tendremos las
+mismas ecuaciones para la fuerza magnética $(\alpha,\beta,\gamma)$ y para la
+fuerza eléctrica $\mathrm{X},\mathrm{Y},\mathrm{Z}$:
+\begin{align*}
+\frac{d^2\alpha}{dt^2}&=\mathrm{V}^2\Delta\alpha\\
+\frac{d^2\beta}{dt^2}&=\mathrm{V}^2\Delta\beta\\
+\frac{d^2\gamma}{dt^2}&=\mathrm{V}^2\Delta\gamma,
+\end{align*}
+con
+\[
+\frac{d\alpha}{dx}+\frac{d\beta}{dy}+\frac{d\gamma}{dz}=0
+\]
+y
+\begin{align*}
+\frac{d^2\mathrm{X}}{dt^2}&=\mathrm{V}^2\Delta\mathrm{X}\\
+\frac{d^2\mathrm{Y}}{dt^2}&=\mathrm{V}^2\Delta\mathrm{Y}\\
+\frac{d^2\mathrm{Z}}{dt^2}&=\mathrm{V}^2\Delta\mathrm{Z},
+\end{align*}
+con
+\[
+\frac{d\mathrm{X}}{dx}+\frac{d\mathrm{Y}}{dy}+\frac{d\mathrm{Z}}{dz}=0.
+\]
+
+Como en el primer caso, el problema se reduce a hallar tres soluciones de la
+ecuación fundamental, debiendo obedecer estas tres soluciones a una relación
+diferencial.
+
+\noindent\anclapar{81}\textbf{81.} Pero el problema puede simplificarse todavía,
+pues basta hallar tres soluciones independientes de la ecuación para formar las
+que nos convienen.
+
+Sean, en efecto, $u,v,w$ tres soluciones independientes de la ecuación
+fundamental
+\begin{equation}
+\tag{1}\label{eq:v2-06:1}
+\frac{d^2u}{dt^2}=\mathrm{V}^2\Delta u,\text{ etc.}
+\end{equation}
+
+Hagamos:
+\begin{align*}
+\xi&=\frac{dw}{dy}-\frac{dv}{dz}\\
+\eta&=\frac{du}{dz}-\frac{dw}{dx}\\
+\zeta&=\frac{dv}{dx}-\frac{du}{dy}.
+\end{align*}
+
+Las $\xi,\eta,\zeta$ así determinadas satisfarán todas las condiciones.
+
+En efecto, puesto que $u,v,w$ son soluciones de la ecuación fundamental, se
+tiene:
+\begin{align*}
+\frac{d^2}{dt^2}\left(\frac{dw}{dy}\right)
+&=\mathrm{V}^2\Delta\left(\frac{dw}{dy}\right)\\
+\frac{d^2}{dt^2}\left(\frac{dv}{dz}\right)
+&=\mathrm{V}^2\Delta\left(\frac{dv}{dz}\right).
+\end{align*}
+
+Restemos la segunda de la primera; resulta:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi.
+\]
+
+Es fácil verificar además que:
+\[
+\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz}=0
+\]
+idénticamente. Las funciones $\xi,\eta,\zeta$ satisfacen, pues, efectivamente las
+condiciones pedidas. En efecto, al formar esta suma, cada una de las derivadas
+segundas $\dfrac{d^2u}{dy\,dz}$, $\dfrac{d^2v}{dz\,dx}$, $\dfrac{d^2w}{dx\,dy}$
+aparece dos veces, con signos contrarios: $\dfrac{d^2w}{dx\,dy}$ proviene de
+$\dfrac{d\xi}{dx}$ con el signo $+$ y de $\dfrac{d\eta}{dy}$ con el signo $-$, y
+lo mismo ocurre con las otras dos.
+
+\noindent\anclapar{82}\textbf{82.} Del mismo modo, para las ecuaciones de la
+teoría electromagnética, bastará hallar tres soluciones independientes de la
+ecuación fundamental; con ayuda de ellas se podrán formar otras que verifiquen la
+ecuación de continuidad.
+
+Sean, en efecto, $\varphi_1,\varphi_2,\varphi_3$ tres funciones que satisfagan la
+ecuación:
+\[
+\frac{d^2\varphi}{dt^2}=\mathrm{V}^2\Delta\varphi.
+\]
+
+Pongamos:
+\begin{align*}
+\alpha&=\frac{d^2\varphi_3}{dt\,dy}-\frac{d^2\varphi_2}{dt\,dz}\\
+\beta&=\frac{d^2\varphi_1}{dt\,dz}-\frac{d^2\varphi_3}{dt\,dx}\\
+\gamma&=\frac{d^2\varphi_2}{dt\,dx}-\frac{d^2\varphi_1}{dt\,dy}.
+\end{align*}
+
+Se verificaría, como en el caso precedente, que estas funciones son efectivamente
+soluciones de la ecuación fundamental; $\alpha,\beta,\gamma$ se forman con
+$\dfrac{d\varphi_1}{dt}$, $\dfrac{d\varphi_2}{dt}$, $\dfrac{d\varphi_3}{dt}$ como
+$\xi,\eta,\zeta$ con $u,v,w$, y estas derivadas $\dfrac{d\varphi}{dt}$ satisfacen
+también la ecuación fundamental. Es fácil ver asimismo que se tiene
+idénticamente
+\[
+\frac{d\alpha}{dx}+\frac{d\beta}{dy}+\frac{d\gamma}{dz}=0.
+\]
+
+En lo que concierne a la fuerza eléctrica, si reemplazo $\alpha,\beta,\gamma$ por
+sus expresiones en las relaciones
+\[
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}=\frac{d\gamma}{dy}-\frac{d\beta}{dz}
+\]
+encuentro:
+\[
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}=\frac{d^2\mathrm{J}}{dt\,dx}
+-\Delta\,\frac{d\varphi_1}{dt}
+\]
+haciendo para abreviar:
+\[
+\mathrm{J}=\frac{d\varphi_1}{dx}+\frac{d\varphi_2}{dy}+\frac{d\varphi_3}{dz}.
+\]
+Se tiene, en efecto,
+\[
+\frac{d\gamma}{dy}-\frac{d\beta}{dz}=\frac{d}{dt}\left(
+\frac{d^2\varphi_2}{dx\,dy}+\frac{d^2\varphi_3}{dx\,dz}
+-\frac{d^2\varphi_1}{dy^2}-\frac{d^2\varphi_1}{dz^2}\right),
+\]
+y basta sumar y restar $\dfrac{d^2\varphi_1}{dx^2}$ dentro del paréntesis para que
+los términos positivos formen $\dfrac{d\mathrm{J}}{dx}$ y los negativos
+$-\Delta\varphi_1$.
+
+Integremos con respecto a $t$ suponiendo que todas las cantidades sean nulas en
+el origen del tiempo; resultará:
+\begin{align*}
+\mathrm{K}\mathrm{X}&=\frac{d\mathrm{J}}{dx}-\Delta\varphi_1\\
+\mathrm{K}\mathrm{Y}&=\frac{d\mathrm{J}}{dy}-\Delta\varphi_2\\
+\mathrm{K}\mathrm{Z}&=\frac{d\mathrm{J}}{dz}-\Delta\varphi_3.
+\end{align*}
+
+Hertz procedió de esta manera en el estudio de su excitador: tomó
+\[
+\varphi_2=\varphi_3=0
+\]
+y
+\[
+\varphi_1=\frac{\sin p\left(t-\dfrac{r}{\mathrm{V}}\right)}{r}
+\]
+siendo $r$ el radio vector $\sqrt{x^2+y^2+z^2}$.\footnote{El original escribe
+aquí, y más abajo en la función $\psi$, una $v$ minúscula; se trata de la
+velocidad de propagación, que designamos por $\mathrm{V}$ como en el resto del
+capítulo, para no confundirla con la función $v$ del
+§\hyperlink{par.81}{81}.~(N.~del T.)} Esta
+función satisface la ecuación fundamental; es finita y continua en todo punto,
+salvo en el origen de las coordenadas.
+
+Pero esta solución particular no puede representar lo que sucede en una onda
+luminosa esférica tal como las observamos habitualmente, es decir, una onda
+esférica producida por una fuente de dimensiones infinitamente pequeñas,
+asimilable a un punto luminoso, y estudiada en un punto muy alejado de la fuente.
+Supongamos el excitador colocado en el origen y una esfera de radio muy grande
+con centro en el origen: es fácil ver que, para los puntos de esta esfera, la
+intensidad es proporcional al cuadrado del seno del ángulo que forma el radio
+vector con $\mathrm{O}x$. En efecto, a gran distancia solo hay que conservar los
+términos en $\dfrac{1}{r}$, es decir, aquellos en que las derivaciones recaen
+sobre el seno; cada derivación con respecto a $x$, $y$ o $z$ equivale entonces a
+una derivación con respecto a $t$ multiplicada por $-\dfrac{x}{\mathrm{V}r}$,
+$-\dfrac{y}{\mathrm{V}r}$ o $-\dfrac{z}{\mathrm{V}r}$. Como
+$\dfrac{d^2\varphi_1}{dt^2}=-p^2\varphi_1$, resulta
+\begin{align*}
+\mathrm{K}\mathrm{X}&=\frac{p^2}{\mathrm{V}^2}\,\frac{y^2+z^2}{r^2}\,\varphi_1\\
+\mathrm{K}\mathrm{Y}&=-\frac{p^2}{\mathrm{V}^2}\,\frac{xy}{r^2}\,\varphi_1\\
+\mathrm{K}\mathrm{Z}&=-\frac{p^2}{\mathrm{V}^2}\,\frac{xz}{r^2}\,\varphi_1,
+\end{align*}
+y la suma de los cuadrados es
+\[
+\mathrm{K}^2(\mathrm{X}^2+\mathrm{Y}^2+\mathrm{Z}^2)
+=\frac{p^4}{\mathrm{V}^4}\,\frac{y^2+z^2}{r^2}\,\varphi_1^2,
+\]
+donde $\dfrac{y^2+z^2}{r^2}$ es precisamente el cuadrado del seno del ángulo del
+radio vector con $\mathrm{O}x$.
+
+Por el contrario, con una onda luminosa natural, la intensidad sería
+sensiblemente la misma en todas las direcciones.
+
+Para que el cálculo dé cuenta de lo que sucede en el caso de la onda luminosa, es
+preciso buscar una solución mucho más general que la de Hertz.
+
+Podemos, en primer lugar, reemplazar la función de Hertz
+\[
+\psi=\frac{\sin p\left(t-\dfrac{r}{\mathrm{V}}\right)}{r}
+\]
+por una cualquiera de sus derivadas $\dfrac{d\psi}{dx}$,
+$\dfrac{d^2\psi}{dx\,dy}$, etc., o por una combinación lineal de estas derivadas.
+Por último, para tener la solución más general, habría que adoptar para las tres
+funciones $\varphi_1,\varphi_2,\varphi_3$ combinaciones lineales de las derivadas
+de todos los órdenes de esta función $\psi$.
+
+\section{Propagación rectilínea de la luz paralela}
+
+\noindent\anclapar{83}\textbf{83. Propagación rectilínea de la luz paralela.} —
+Poisson no podía comprender (cf. su correspondencia con Fresnel) cómo, en la
+teoría de las ondulaciones, era posible que la luz se propagara en línea recta.
+
+Esto es lo que vamos a tratar de explicarnos.
+
+Consideremos un haz de rayos paralelos
+\begin{align*}
+\xi&=\mathrm{A}e^{\sqrt{-1}\,p\left(\frac{z}{\mathrm{V}}-t\right)}\\
+\eta&=\mathrm{B}e^{\sqrt{-1}\,p\left(\frac{z}{\mathrm{V}}-t\right)}\\
+\zeta&=\mathrm{C}e^{\sqrt{-1}\,p\left(\frac{z}{\mathrm{V}}-t\right)}
+\end{align*}
+$p$ es un número muy grande; es igual a $2\pi$ multiplicado por el número de
+oscilaciones por segundo; $\dfrac{p}{\mathrm{V}}=\dfrac{2\pi}{\lambda}$ es
+también un número muy grande, siendo $\lambda$ la longitud de onda, que es muy
+pequeña.
+
+Cuando se trata de una onda plana, $\mathrm{A},\mathrm{B},\mathrm{C}$ son
+constantes; no ocurre ya lo mismo aquí: supondremos que
+$\mathrm{A},\mathrm{B},\mathrm{C}$ son funciones de $x,y,z,t$, pero que estas
+funciones no varían muy rápidamente, de tal suerte que sean continuas, así como
+sus derivadas.
+
+$\xi$ debe satisfacer la ecuación fundamental:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi.
+\]
+
+Ahora bien, según la fórmula de Leibniz,
+\begin{align*}
+\frac{d^2\xi}{dt^2}&=\frac{d^2\mathrm{A}}{dt^2}\,e^{\mathrm{P}}
+-2\sqrt{-1}\,p\,\frac{d\mathrm{A}}{dt}\,e^{\mathrm{P}}-p^2\mathrm{A}e^{\mathrm{P}}\\
+\frac{d^2\xi}{dz^2}&=\frac{d^2\mathrm{A}}{dz^2}\,e^{\mathrm{P}}
++2\sqrt{-1}\,\frac{p}{\mathrm{V}}\,\frac{d\mathrm{A}}{dz}\,e^{\mathrm{P}}
+-\frac{p^2}{\mathrm{V}^2}\,\mathrm{A}e^{\mathrm{P}}\\
+\frac{d^2\xi}{dx^2}&=\frac{d^2\mathrm{A}}{dx^2}\,e^{\mathrm{P}}\\
+\frac{d^2\xi}{dy^2}&=\frac{d^2\mathrm{A}}{dy^2}\,e^{\mathrm{P}}
+\end{align*}
+haciendo\footnote{El original imprime
+$\mathrm{P}=\sqrt{-1}\,p\left(\dfrac{\mathrm{V}}{z}-t\right)$; es una errata
+evidente por $\dfrac{z}{\mathrm{V}}-t$, que es la fase de las expresiones de
+$\xi,\eta,\zeta$.~(N.~del T.)}
+\[
+\mathrm{P}=\sqrt{-1}\,p\left(\frac{z}{\mathrm{V}}-t\right).
+\]
+
+Sustituyamos y suprimamos el factor $e^{\mathrm{P}}$:
+\[
+\mathrm{V}^2\Delta\mathrm{A}+2\sqrt{-1}\,p\mathrm{V}\,\frac{d\mathrm{A}}{dz}
+-p^2\mathrm{A}=\frac{d^2\mathrm{A}}{dt^2}
+-2\sqrt{-1}\,p\,\frac{d\mathrm{A}}{dt}-p^2\mathrm{A}
+\]
+o bien\footnote{Poincaré vuelve a dar aquí el número (1) a una ecuación, ya
+empleado en el §\hyperlink{par.81}{81}. Conservamos su numeración.~(N.~del T.)}
+\begin{equation}
+\tag{1}\label{eq:v2-06:1b}
+2\sqrt{-1}\,p\left(\mathrm{V}\,\frac{d\mathrm{A}}{dz}+\frac{d\mathrm{A}}{dt}\right)
+=\frac{d^2\mathrm{A}}{dt^2}-\mathrm{V}^2\Delta\mathrm{A}.
+\end{equation}
+
+Siendo $p$ muy grande, podemos desarrollar $\mathrm{A}$ según las potencias
+crecientes de $\dfrac{1}{p}$:
+\[
+\mathrm{A}=\mathrm{A}_0+\frac{\mathrm{A}_1}{p}+\frac{\mathrm{A}_2}{p^2}+\cdots
+\]
+
+Sustituyamos en la ecuación e identifiquemos los coeficientes de las mismas
+potencias de $\dfrac{1}{p}$:\footnote{En la segunda relación, el original imprime
+como primer miembro $2\sqrt{-1}\,\mathrm{V}\left(\dfrac{d\mathrm{A}_1}{dz}
++\dfrac{d\mathrm{A}_1}{dt}\right)$, y comete la misma falta en la tercera; el factor
+$\mathrm{V}$ solo afecta a la derivada con respecto a $z$, como en la
+ecuación~(\hyperref[eq:v2-06:1b]{1}). La segunda presenta además $dt_2$ en lugar de $dt^2$.~(N.~del T.)}
+\begin{align*}
+\mathrm{V}\,\frac{d\mathrm{A}_0}{dz}+\frac{d\mathrm{A}_0}{dt}&=0\\
+2\sqrt{-1}\left(\mathrm{V}\,\frac{d\mathrm{A}_1}{dz}+\frac{d\mathrm{A}_1}{dt}\right)
+&=\frac{d^2\mathrm{A}_0}{dt^2}-\mathrm{V}^2\Delta\mathrm{A}_0\\
+2\sqrt{-1}\left(\mathrm{V}\,\frac{d\mathrm{A}_2}{dz}+\frac{d\mathrm{A}_2}{dt}\right)
+&=\frac{d^2\mathrm{A}_1}{dt^2}-\mathrm{V}^2\Delta\mathrm{A}_1\\
+&\qquad\text{etc.}
+\end{align*}
+
+Estas relaciones permiten resolver el problema.
+
+En general las derivadas $\dfrac{d^2\mathrm{A}_0}{dt^2}$, etc., serán finitas; la
+segunda ecuación dará un valor finito para $\mathrm{A}_1$;
+$\dfrac{\mathrm{A}_1}{p}$ será despreciable y quedará solamente
+$\mathrm{A}=\mathrm{A}_0$ con
+\[
+\mathrm{V}\,\frac{d\mathrm{A}_0}{dz}+\frac{d\mathrm{A}_0}{dt}=0,
+\]
+de donde:
+\[
+\mathrm{A}_0=f(z-\mathrm{V}t,\;x,\;y).
+\]
+
+Como $\mathrm{A}_0$ solo depende de $z$ y de $t$ por la combinación
+$z-\mathrm{V}t$, se tiene
+$\dfrac{d^2\mathrm{A}_0}{dt^2}=\mathrm{V}^2\,\dfrac{d^2\mathrm{A}_0}{dz^2}$, y el
+segundo miembro de la ecuación que determina $\mathrm{A}_1$ se reduce a
+$-\mathrm{V}^2\left(\dfrac{d^2\mathrm{A}_0}{dx^2}
++\dfrac{d^2\mathrm{A}_0}{dy^2}\right)$. Se satisface, pues, esta ecuación, con
+$\mathrm{A}_1$ nula para $z=0$, haciendo
+\[
+\mathrm{A}_1=\frac{\sqrt{-1}\,\mathrm{V}}{2}\,z\left(
+\frac{d^2\mathrm{A}_0}{dx^2}+\frac{d^2\mathrm{A}_0}{dy^2}\right),
+\]
+de donde, puesto que $\dfrac{\mathrm{V}}{p}=\dfrac{\lambda}{2\pi}$,
+\[
+\frac{\mathrm{A}_1}{p}=\frac{\sqrt{-1}\,\lambda z}{4\pi}\left(
+\frac{d^2\mathrm{A}_0}{dx^2}+\frac{d^2\mathrm{A}_0}{dy^2}\right).
+\]
+
+Como la intensidad es proporcional a $\mathrm{A}_0^2$, se ve que se propaga en la
+dirección de $\mathrm{O}z$ con una velocidad $\mathrm{V}$, lo que explica por qué
+la luz se propaga en línea recta.
+
+Pero el haz no podrá ser tan delgado como queramos. Supongamos, en efecto, que
+este haz esté limitado por un cilindro de sección muy pequeña: $\mathrm{A}$
+tendría valores muy grandes en el interior del cilindro y muy pequeños en el
+exterior; sería preciso, pues, que $\mathrm{A}$ variara muy rápidamente en los
+bordes del haz. Sus derivadas se harían muy grandes y $\dfrac{\mathrm{A}_1}{p}$
+ya no sería despreciable, porque $\mathrm{A}_1$ se haría muy grande: se
+producirían fenómenos de difracción. De manera más precisa, si $\delta$ es la
+distancia en la cual $\mathrm{A}_0$ varía de manera notable, sus derivadas
+segundas son del orden de $\dfrac{\mathrm{A}_0}{\delta^2}$, y
+$\dfrac{\mathrm{A}_1}{p}$ solo es despreciable si $\delta^2$ es muy grande con
+respecto a $\lambda z$.
+
+Razonando sobre $\mathrm{B}$ y $\mathrm{C}$ como acabamos de hacerlo sobre
+$\mathrm{A}$, llegaríamos a las mismas conclusiones.
+
+Además, $\xi,\eta,\zeta$ deben verificar la ecuación de transversalidad:
+\[
+\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz}=0
+\]
+que, al sustituir $\xi,\eta,\zeta$ por sus expresiones y suprimir el factor
+$e^{\mathrm{P}}$, se convierte en\footnote{El original imprime el segundo miembro
+sin el signo $-$; como $\dfrac{d\zeta}{dz}=\left(\dfrac{d\mathrm{C}}{dz}
++\dfrac{\sqrt{-1}\,p}{\mathrm{V}}\,\mathrm{C}\right)e^{\mathrm{P}}$, el signo
+es necesario. La conclusión que sigue no se altera.~(N.~del T.)}
+\[
+\frac{d\mathrm{A}}{dx}+\frac{d\mathrm{B}}{dy}+\frac{d\mathrm{C}}{dz}
+=-\frac{\sqrt{-1}\,p}{\mathrm{V}}\,\mathrm{C}.
+\]
+
+Desarrollemos $\mathrm{A},\mathrm{B},\mathrm{C}$ según las potencias crecientes
+de $\dfrac{1}{p}$:
+\begin{align*}
+\mathrm{A}&=\mathrm{A}_0+\frac{\mathrm{A}_1}{p}+\cdots\\
+\mathrm{B}&=\mathrm{B}_0+\frac{\mathrm{B}_1}{p}+\cdots\\
+\mathrm{C}&=\mathrm{C}_0+\frac{\mathrm{C}_1}{p}+\cdots
+\end{align*}
+
+Hagamos la sustitución e igualemos los coeficientes de las mismas potencias de
+$\dfrac{1}{p}$:
+\[
+\frac{\sqrt{-1}\,\mathrm{C}_0}{\mathrm{V}}=0,
+\]
+luego
+\[
+\mathrm{C}_0=0.
+\]
+Los términos independientes de $p$ dan a continuación
+\[
+\mathrm{C}_1=\sqrt{-1}\,\mathrm{V}\left(\frac{d\mathrm{A}_0}{dx}
++\frac{d\mathrm{B}_0}{dy}\right),
+\]
+cantidad finita.
+
+Por consiguiente, $\mathrm{C}$ es muy pequeña, del orden de $\dfrac{1}{p}$, y en
+una primera aproximación se puede tomar
+\[
+\zeta=0.
+\]
+
+Con este grado de aproximación, la vibración es, pues, paralela al plano de la
+onda.
+
+\section{Reflexión total}
+
+\noindent\anclapar{84}\textbf{84. Reflexión total.} — He supuesto hasta aquí que
+se trataba de una onda plana ordinaria, pero quizá no carezca de interés, pronto
+se verá por qué, examinar lo que sucede en el caso de las ondas planas
+evanescentes producidas por la reflexión total.
+
+Si la onda luminosa se refleja (siendo la fuerza eléctrica perpendicular al plano
+de incidencia), tendremos, retomando las notaciones que ya hemos empleado:
+
+Para la onda incidente
+\[
+\mathrm{X}=\mathrm{A}e^{\sqrt{-1}\,(by+cz+pt)};
+\]
+
+Para la onda reflejada
+\[
+\mathrm{X}=\mathrm{B}e^{\sqrt{-1}\,(by-cz+pt)};
+\]
+
+Y por último, para la onda refractada
+\[
+\mathrm{X}=\mathrm{C}e^{\sqrt{-1}\,(by+c'z+pt)}.
+\]
+
+En el primer grado de aproximación, es decir, suponiendo la propagación
+perpendicular a la onda, lo que equivale a despreciar los términos en
+$\dfrac{1}{p}$, la ecuación~(\hyperref[eq:v2-06:1b]{1}) del párrafo precedente se
+convertiría en:
+\[
+\mathrm{V}\,\frac{d\mathrm{A}}{dz}+\frac{d\mathrm{A}}{dt}=0,
+\]
+puesto que
+\[
+\mathrm{V}\,\frac{d\mathrm{A}_0}{dz}+\frac{d\mathrm{A}_0}{dt}=0.
+\]
+
+Pero en el párrafo precedente habíamos supuesto la onda paralela al plano de las
+$xy$; aquí ya no hacemos la misma hipótesis; se encuentra entonces, limitándonos
+siempre a la primera aproximación:\footnote{El original imprime $\mathrm{V}^2$
+también en la tercera ecuación. La onda refractada se propaga en el segundo
+medio, cuya velocidad de propagación, que designamos por $\mathrm{V}'$, es
+distinta de $\mathrm{V}$.~(N.~del T.)}
+\begin{equation}
+\tag{2}\label{eq:v2-06:2}
+\left\{
+\begin{aligned}
+\mathrm{V}^2\left(b\,\frac{d\mathrm{A}}{dy}+c\,\frac{d\mathrm{A}}{dz}\right)
+-p\,\frac{d\mathrm{A}}{dt}&=0\\
+\mathrm{V}^2\left(b\,\frac{d\mathrm{B}}{dy}-c\,\frac{d\mathrm{B}}{dz}\right)
+-p\,\frac{d\mathrm{B}}{dt}&=0\\
+\mathrm{V}'^2\left(b\,\frac{d\mathrm{C}}{dy}+c'\,\frac{d\mathrm{C}}{dz}\right)
+-p\,\frac{d\mathrm{C}}{dt}&=0.
+\end{aligned}
+\right.
+\end{equation}
+En efecto, para la onda incidente,
+\begin{align*}
+\frac{d^2\mathrm{X}}{dt^2}&=\left(\frac{d^2\mathrm{A}}{dt^2}
++2\sqrt{-1}\,p\,\frac{d\mathrm{A}}{dt}-p^2\mathrm{A}\right)
+e^{\sqrt{-1}\,(by+cz+pt)}\\
+\Delta\mathrm{X}&=\left[\Delta\mathrm{A}
++2\sqrt{-1}\left(b\,\frac{d\mathrm{A}}{dy}+c\,\frac{d\mathrm{A}}{dz}\right)
+-(b^2+c^2)\mathrm{A}\right]e^{\sqrt{-1}\,(by+cz+pt)}.
+\end{align*}
+Los términos en $\mathrm{A}$ se destruyen, puesto que
+$p^2=\mathrm{V}^2(b^2+c^2)$; las derivadas segundas de $\mathrm{A}$ son
+despreciables frente a los términos que contienen $p$, $b$ o $c$, y queda la
+primera de las ecuaciones~(\hyperref[eq:v2-06:2]{2}). Las otras dos se obtienen
+cambiando $c$ en $-c$, y luego $c$ en $c'$ y $\mathrm{V}$ en $\mathrm{V}'$, siendo
+$\mathrm{V}'$ la velocidad de propagación en el segundo medio.
+
+Escribamos ahora las condiciones en los límites; $\mathrm{X}$ y
+$\dfrac{d\mathrm{X}}{dz}$ deben ser continuas cuando se atraviesa la superficie
+reflectora:\footnote{El original imprime la segunda condición como
+$(\mathrm{A}-\mathrm{B})\,\mathrm{C}+\dfrac{d\mathrm{A}}{dz}+\dfrac{d\mathrm{B}}{dz}
+=\mathrm{C}c'+\dfrac{d\mathrm{C}}{dz}$; la mayúscula $\mathrm{C}$ del primer
+miembro está en lugar de $c$, y faltan los factores $\sqrt{-1}$ que introduce la
+derivación de las exponenciales.~(N.~del T.)}
+\begin{equation}
+\tag{3}\label{eq:v2-06:3}
+\begin{gathered}
+\mathrm{A}+\mathrm{B}=\mathrm{C}\\
+\sqrt{-1}\,(\mathrm{A}-\mathrm{B})\,c+\frac{d\mathrm{A}}{dz}+\frac{d\mathrm{B}}{dz}
+=\sqrt{-1}\,\mathrm{C}c'+\frac{d\mathrm{C}}{dz}.
+\end{gathered}
+\end{equation}
+Pero las derivadas con respecto a $z$ son despreciables frente a los demás
+términos, y se puede escribir:
+\begin{equation}
+\tag{4}\label{eq:v2-06:4}
+(\mathrm{A}-\mathrm{B})\,c=\mathrm{C}c'.
+\end{equation}
+
+Supongamos que al principio tengamos una perturbación que se propaga hacia la
+superficie reflectora, pero circunscrita a cierta región que no tiene ningún
+punto común con esta superficie; nos damos $\mathrm{A}$, que es nula, por lo
+demás, fuera de la región considerada; del mismo modo, $\mathrm{B}$ y
+$\mathrm{C}$ son nulas. Podremos calcular entonces los valores de
+$\mathrm{A},\mathrm{B},\mathrm{C}$ en un instante posterior con ayuda de las
+ecuaciones anteriores. La primera de las ecuaciones~(\hyperref[eq:v2-06:2]{2})
+tiene, en efecto, por integral general
+\[
+\mathrm{A}=f\left(x,\;y+\frac{\mathrm{V}^2b}{p}\,t,\;
+z+\frac{\mathrm{V}^2c}{p}\,t\right);
+\]
+la perturbación se desplaza, pues, sin deformarse, con una velocidad cuyas
+componentes son $-\dfrac{\mathrm{V}^2b}{p}$ y $-\dfrac{\mathrm{V}^2c}{p}$, normal
+al plano de la onda e igual a
+$\dfrac{\mathrm{V}^2\sqrt{b^2+c^2}}{p}=\mathrm{V}$. Cuando alcanza la superficie
+reflectora, las condiciones en los límites dan sobre esta superficie
+\[
+\mathrm{B}=\frac{c-c'}{c+c'}\,\mathrm{A},\qquad
+\mathrm{C}=\frac{2c}{c+c'}\,\mathrm{A},
+\]
+y las otras dos ecuaciones~(\hyperref[eq:v2-06:2]{2}) hacen conocer después
+$\mathrm{B}$ y $\mathrm{C}$ fuera de ella.
+
+Si el medio inferior es el más refringente, o si, ocurriendo lo contrario, no se
+sobrepasa el ángulo límite, no hay nada que añadir; las tres
+ecuaciones~(\hyperref[eq:v2-06:2]{2}) significan que la propagación se hace
+perpendicularmente al plano de la onda. Pero, si hay reflexión total, $c'$ se
+hace imaginario. Pongamos:
+\[
+c'=c_1\sqrt{-1}.
+\]
+
+Entonces:
+\[
+\mathrm{X}=\mathrm{C}e^{-c_1z}\cos(by+pt),
+\]
+designando ahora por $\mathrm{C}$ el módulo del coeficiente; su argumento, que
+proviene del factor imaginario $\dfrac{2c}{c+c_1\sqrt{-1}}$, solo introduciría en
+el coseno una constante, que se hace desaparecer eligiendo convenientemente el
+origen del tiempo.
+
+La presencia de este coseno indujo a error a Cauchy. Concluyó que este rayo se
+propagaba paralelamente a $\mathrm{O}y$, es decir, a la superficie reflectora,
+con una velocidad $\dfrac{p}{b}$, y creyó observar un rayo semejante en un
+anteojo que rasaba la superficie reflectora. Pero esta observación no ha sido
+confirmada por las experiencias ulteriores, en particular por las experiencias
+que M.~Quincke realizó sobre los anillos coloreados. Hemos visto que, al hacer
+caer luz sobre la base de un prisma de reflexión total, en el punto de contacto
+de esta base con una lente, se observaban anillos, o más bien una mancha
+luminosa. Si el rayo cae fuera del punto de contacto y el rayo refractado se
+propaga paralelamente a la superficie, como quiere Cauchy, se observarán también
+anillos: ahora bien, nada semejante se ha observado. Es fácil comprenderlo.
+
+Las ecuaciones~(\hyperref[eq:v2-06:2]{2}) son todavía las mismas para las ondas
+imaginarias, pero ya no deben recibir la misma interpretación. Las dos primeras
+muestran todavía que el rayo se propaga perpendicularmente al plano de onda, pero
+la última ya no tiene el mismo significado cuando en ella se hace $c'$
+imaginario. Se convierte, en efecto, en
+\[
+\mathrm{V}'^2\left(b\,\frac{d\mathrm{C}}{dy}
++\sqrt{-1}\,c_1\,\frac{d\mathrm{C}}{dz}\right)-p\,\frac{d\mathrm{C}}{dt}=0,
+\]
+y, siendo imaginario uno de sus coeficientes, ya no expresa que $\mathrm{C}$ se
+transporte sin alteración a lo largo de una recta real.
+
+Las ecuaciones~(\hyperref[eq:v2-06:3]{3}) y~(\hyperref[eq:v2-06:4]{4}) nos
+enseñan primero cuáles son los valores de $\mathrm{A},\mathrm{B},\mathrm{C}$
+sobre la superficie reflectora, y en particular que estos valores son nulos fuera
+de las partes de esta superficie donde caen los rayos incidentes.
+
+La tercera ecuación~(\hyperref[eq:v2-06:2]{2}) nos permitiría calcular después
+$\mathrm{C}$ en un punto situado a una distancia finita de esta superficie; pero
+esto es inútil; en un punto semejante, en efecto, sea cual fuere $\mathrm{C}$,
+$\mathrm{X}$ será despreciable a causa del factor $e^{-c_1z}$, que es muy pequeño
+en cuanto $z$ alcanza un valor notable.\footnote{El original imprime
+$c^{-c_1z}$; la base de la exponencial es $e$.~(N.~del T.)} Se tiene, en
+efecto, $c_1=\sqrt{b^2-\dfrac{p^2}{\mathrm{V}'^2}}$; si $i$ es el ángulo de
+incidencia, $i_0$ el ángulo límite y $\lambda'$ la longitud de onda en el segundo
+medio, esto se escribe
+\[
+c_1=\frac{2\pi}{\lambda'}\sqrt{\frac{\sin^2 i}{\sin^2 i_0}-1},
+\]
+de suerte que, a menos que la incidencia sea muy próxima al ángulo límite, el
+factor es insensible a algunas longitudes de onda de la superficie. Así, no hay luz cerca
+de la superficie reflectora fuera de los puntos donde caen los rayos incidentes,
+a causa de las ecuaciones~(\hyperref[eq:v2-06:3]{3})
+y~(\hyperref[eq:v2-06:4]{4}); tampoco hay luz lejos de esta superficie a causa de
+ese factor exponencial.
+
+\section{Estudio de los haces muy delgados}
+
+\noindent\anclapar{85}\textbf{85. Estudio de los haces muy delgados.} — Es
+posible representarnos de una manera un poco más precisa el grado de tenuidad que
+puede tomar el haz luminoso sin que cambien las leyes de la propagación.
+Consideremos la función de Bessel\footnote{El original termina la serie en el
+término en $x^6$, sin los puntos suspensivos.~(N.~del T.)}
+\[
+\mathrm{J}_0(x)=1-\frac{x^2}{2^2}+\frac{x^4}{2^2\cdot4^2}-\frac{x^6}{2^2\cdot4^2\cdot6^2}+\cdots
+\]
+
+Esta serie es convergente sea cual fuere $x$, y es fácil verificar que satisface
+la relación:
+\[
+\frac{d^2\mathrm{J}_0}{dx^2}+\frac{1}{x}\,\frac{d\mathrm{J}_0}{dx}+\mathrm{J}_0=0.
+\]
+En efecto, la operación $\dfrac{d^2}{dx^2}+\dfrac{1}{x}\,\dfrac{d}{dx}$ transforma
+$x^{2n}$ en $(2n)^2x^{2n-2}$; aplicada al término general
+$\dfrac{(-1)^nx^{2n}}{2^2\cdot4^2\cdots(2n)^2}$, reproduce el término precedente
+cambiado de signo, y la suma de todos los resultados es $-\mathrm{J}_0$.
+
+Si construimos la curva
+\[
+y=\mathrm{J}_0(x),
+\]
+esta curva será simétrica con respecto al eje de las $y$; corta a este eje en el
+punto $y=1$,\footnote{El original imprime «au point $x=1$»; el eje de que se
+trata es el de las $y$, y $\mathrm{J}_0(0)=1$.~(N.~del T.)} y presenta después
+ordenadas máximas y mínimas que van decreciendo a medida que $x$ se hace más
+grande (fig.~\ref{fig:vol2-cap6-1}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.7\textwidth]{figuras/pdf/cap06-fig1.pdf}
+\caption[La función de Bessel $\mathrm{J}_0(x)$.]{La función de Bessel
+$\mathrm{J}_0(x)$ y sus tres primeros ceros. El trazo del original es solo
+esquemático; aquí se representa la función calculada.~(N.~del T.)}
+\label{fig:vol2-cap6-1}
+\end{figure}
+
+Para $x$ suficientemente grande, $\mathrm{J}_0$ se representa asintóticamente por
+\[
+\mathrm{J}_0=\cos\left(x-\frac{\pi}{4}\right)\sqrt{\frac{2}{\pi x}}.
+\]
+Se tiene, en efecto,
+\[
+\mathrm{J}_0(x)=\frac{2}{\pi}\int_0^1\frac{\cos xu}{\sqrt{1-u^2}}\,du,
+\]
+como se comprueba desarrollando el coseno e integrando término a término. Cuando
+$x$ es muy grande, el coseno cambia de signo muy rápidamente y solo son sensibles
+los elementos próximos a $u=1$, donde el denominador se anula. Pongamos
+$u=1-\dfrac{\sigma}{x}$; el denominador se reduce sensiblemente a
+$\sqrt{\dfrac{2\sigma}{x}}$, y resulta
+\[
+\mathrm{J}_0=\frac{2}{\pi\sqrt{2x}}\left(\cos x\int_0^\infty
+\frac{\cos\sigma}{\sqrt{\sigma}}\,d\sigma+\sin x\int_0^\infty
+\frac{\sin\sigma}{\sqrt{\sigma}}\,d\sigma\right).
+\]
+Las dos integrales, que son las de Fresnel, son iguales a
+$\sqrt{\dfrac{\pi}{2}}$; de donde
+\[
+\mathrm{J}_0=\frac{\cos x+\sin x}{\sqrt{\pi x}},
+\]
+que es la expresión enunciada.
+
+A partir de cierto momento, $\mathrm{J}_0$ es, pues,
+$<\sqrt{\dfrac{2}{\pi x}}$.\footnote{Entiéndase en valor absoluto, lo mismo que en
+la frase siguiente.~(N.~del T.)} Así, para $x>64$, $\mathrm{J}_0$ es siempre menor
+que $\dfrac{1}{10}$, puesto que $\sqrt{\dfrac{2}{\pi x}}$ lo es en cuanto $x$
+rebasa $\dfrac{200}{\pi}=63{,}66$.
+
+Retomemos la ecuación fundamental
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi.
+\]
+
+Supongamos en particular que $\xi$ sea una función de $z$, de $t$ y de
+$\rho=\sqrt{x^2+y^2}$, dicho de otro modo, que $\xi$ no cambie cuando los ejes
+giran un ángulo cualquiera alrededor de $\mathrm{O}z$. La ecuación toma entonces
+la forma:
+\[
+\frac{1}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}=\frac{d^2\xi}{d\rho^2}
++\frac{1}{\rho}\,\frac{d\xi}{d\rho}+\frac{d^2\xi}{dz^2}.
+\]
+En efecto, de $\dfrac{d\rho}{dx}=\dfrac{x}{\rho}$ se deduce
+\[
+\frac{d^2\xi}{dx^2}=\frac{x^2}{\rho^2}\,\frac{d^2\xi}{d\rho^2}
++\left(\frac{1}{\rho}-\frac{x^2}{\rho^3}\right)\frac{d\xi}{d\rho},
+\]
+y sumando la expresión análoga de $\dfrac{d^2\xi}{dy^2}$, como $x^2+y^2=\rho^2$, se
+obtienen los dos primeros términos del segundo miembro.
+
+Pongamos:
+\[
+\xi=\mathrm{A}\mathrm{J}_0(h\rho)\cos 2\pi\left(\frac{z}{l}-\frac{t}{\mathrm{T}}\right),
+\]
+siendo $\mathrm{A}$, $h$, $l$, $\mathrm{T}$ constantes.
+
+$\mathrm{T}$ es el período, $l$ una cantidad análoga a la longitud de onda
+$\lambda=\mathrm{V}\mathrm{T}$. Podremos llamar a $l$ longitud de onda aparente,
+por oposición a la longitud de onda normal $\lambda$.
+
+Para que $\xi$ satisfaga la ecuación fundamental, es preciso que estas cuatro
+constantes estén ligadas por una relación. En efecto:
+\[
+\frac{d^2\xi}{d\rho^2}+\frac{1}{\rho}\,\frac{d\xi}{d\rho}+h^2\xi=0,
+\]
+puesto que solo el factor $\mathrm{J}_0(h\rho)$ depende de $\rho$; además,
+\begin{align*}
+\frac{d^2\xi}{dz^2}&=-\frac{4\pi^2}{l^2}\,\xi\\
+\frac{d^2\xi}{dt^2}&=-\frac{4\pi^2}{\mathrm{T}^2}\,\xi.
+\end{align*}
+
+Sustituyamos estos valores en la ecuación y obtenemos la condición:
+\[
+\frac{h^2}{4\pi^2}=\frac{1}{\mathrm{V}^2\mathrm{T}^2}-\frac{1}{l^2}
+=\frac{1}{\lambda^2}-\frac{1}{l^2}.
+\]
+
+Esta fórmula nos enseña que $l$ no es igual a $\lambda$, sino que $l>\lambda$.
+
+Pero no podremos suponer que esta diferencia $l-\lambda$ sea grande, pues
+entonces los fenómenos diferirían demasiado de los fenómenos luminosos para que
+nos fuera permitido aplicar a estos últimos nuestras ecuaciones. El valor de
+$l-\lambda$ nos dará, pues, en cierto modo, una medida de la finura que puede
+tomar un haz luminoso sin que se alteren las leyes de la propagación.
+
+Para mayor claridad, tomemos algunos números. Pongamos, por ejemplo:
+\[
+\rho=\frac{64}{h}\qquad\text{o}\qquad\mathrm{J}_0(h\rho)=\mathrm{J}_0(64).
+\]
+
+Según lo que hemos visto, se tiene:
+\[
+\mathrm{J}_0(64)<\frac{1}{10}.
+\]
+
+La intensidad luminosa es proporcional a $\mathrm{J}_0^2$, es decir, que será
+menor que la $\dfrac{1}{100}$ parte de la intensidad en un punto de
+$\mathrm{O}z$ en cuanto se esté a una distancia de este eje igual o superior a
+$\dfrac{64}{h}$.
+
+Si consideramos, por ejemplo, un cilindro de revolución alrededor de
+$\mathrm{O}z$ y de radio igual a
+\[
+\rho_0=64\,\mu
+\]
+y tomamos $\lambda=\dfrac{1}{2}\,\mu$, encontraremos que el error relativo
+$\dfrac{l-\lambda}{\lambda}$ es inferior a $\dfrac{1}{300}$. Se tiene entonces
+$h=\dfrac{64}{\rho_0}=1$, tomando el micrón por unidad, y la relación precedente da
+\[
+\frac{\lambda^2}{l^2}=1-\frac{h^2\lambda^2}{4\pi^2}=1-\frac{1}{16\pi^2},
+\]
+de donde, siendo muy pequeño el último término,
+$\dfrac{l-\lambda}{\lambda}=\dfrac{1}{32\pi^2}$ sensiblemente, es decir, alrededor
+de $\dfrac{1}{315}$.
+
+Con $\rho_0=640\,\mu$, es decir, un diámetro de poco más de 1 milímetro, este
+error se hace inferior a $\dfrac{1}{30\,000}$; en efecto, $h$ es entonces diez
+veces menor, y el error, proporcional a $h^2$, cien veces menor.
+
+\noindent\anclapar{86}\textbf{86.} Se estaría tentado de creer, después de lo que
+precede, que la velocidad de propagación de un haz muy delgado es igual a
+$\dfrac{l}{\mathrm{T}}$ y, por consiguiente, mayor que la velocidad normal. Sería
+un error.
+
+Retomemos, en efecto, la fórmula
+\[
+\xi=\mathrm{A}\mathrm{J}_0(h\rho)\cos 2\pi\left(\frac{z}{l}-\frac{t}{\mathrm{T}}\right),
+\]
+y pongamos para abreviar
+\[
+\varphi=\mathrm{J}_0(h\rho)\cos 2\pi\left(\frac{z}{l}-\frac{t}{\mathrm{T}}\right).
+\]
+
+Hasta aquí $\mathrm{A}$ se consideraba como una constante: ahora la miraremos
+como una función de $z$ y de $t$.
+
+Sustituyamos $\xi$ por su expresión en la ecuación
+\[
+\frac{1}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}=\Delta\xi.
+\]
+
+Se tiene:
+\begin{align*}
+\frac{d^2\xi}{dz^2}&=\frac{d^2\mathrm{A}}{dz^2}\,\varphi
++2\,\frac{d\mathrm{A}}{dz}\,\frac{d\varphi}{dz}+\mathrm{A}\,\frac{d^2\varphi}{dz^2}\\
+\frac{d^2\xi}{dx^2}&=\mathrm{A}\,\frac{d^2\varphi}{dx^2}\\
+\frac{d^2\xi}{dy^2}&=\mathrm{A}\,\frac{d^2\varphi}{dy^2}
+\end{align*}
+\begin{gather*}
+\frac{1}{\mathrm{V}^2}\left(\frac{d^2\mathrm{A}}{dt^2}\,\varphi
++2\,\frac{d\mathrm{A}}{dt}\,\frac{d\varphi}{dt}+\mathrm{A}\,\frac{d^2\varphi}{dt^2}\right)
+=\frac{1}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}\\
+\mathrm{A}\,\Delta\varphi=\frac{\mathrm{A}}{\mathrm{V}^2}\,\frac{d^2\varphi}{dt^2}.
+\end{gather*}
+
+Sumemos miembro a miembro estas seis relaciones y hagamos las reducciones;
+resulta:\footnote{El original dice «estas siete relaciones»; las que se
+suman son seis: las cinco que acaban de escribirse y la propia ecuación del
+movimiento.~(N.~del T.)}
+\[
+\frac{1}{\mathrm{V}^2}\left[\frac{d^2\mathrm{A}}{dt^2}\,\varphi
++2\,\frac{d\mathrm{A}}{dt}\,\frac{d\varphi}{dt}\right]
+=\frac{d^2\mathrm{A}}{dz^2}\,\varphi+2\,\frac{d\mathrm{A}}{dz}\,\frac{d\varphi}{dz}.
+\]
+En efecto, los primeros miembros de las tres primeras tienen por suma $\Delta\xi$,
+que se destruye con el segundo miembro de la ecuación del movimiento; los segundos
+miembros contienen los términos $\mathrm{A}\,\dfrac{d^2\varphi}{dx^2}$,
+$\mathrm{A}\,\dfrac{d^2\varphi}{dy^2}$, $\mathrm{A}\,\dfrac{d^2\varphi}{dz^2}$, cuya
+suma se destruye con el primer miembro de la última; los términos en
+$\dfrac{d^2\xi}{dt^2}$ y en $\mathrm{A}\,\dfrac{d^2\varphi}{dt^2}$ figuran igualmente
+en los dos miembros.
+
+Por otra parte:
+\begin{align*}
+\frac{d\varphi}{dt}&=\mathrm{J}_0(h\rho)\,\frac{2\pi}{\mathrm{T}}
+\sin 2\pi\left(\frac{z}{l}-\frac{t}{\mathrm{T}}\right)\\
+\frac{d\varphi}{dz}&=-\,\mathrm{J}_0(h\rho)\,\frac{2\pi}{l}
+\sin 2\pi\left(\frac{z}{l}-\frac{t}{\mathrm{T}}\right).
+\end{align*}
+
+Ahora bien, $\dfrac{2\pi}{\mathrm{T}}$ y $\dfrac{2\pi}{l}$ son números muy
+grandes; los demás factores son del orden de $\varphi$: $\dfrac{d\varphi}{dt}$ y
+$\dfrac{d\varphi}{dz}$ son, pues, muy grandes frente a $\varphi$, y los términos
+que contienen solamente $\varphi$ pueden despreciarse respecto de los que
+contienen estas derivadas. Nuestra relación se reducirá, pues, a:
+\[
+\frac{1}{\mathrm{V}^2}\,\frac{d\mathrm{A}}{dt}\,\frac{d\varphi}{dt}
+=\frac{d\mathrm{A}}{dz}\,\frac{d\varphi}{dz}.
+\]
+
+Sustituyamos las derivadas por sus valores; hallamos:
+\[
+l\,\frac{d\varphi}{dz}+\mathrm{T}\,\frac{d\varphi}{dt}=0,
+\]
+y, por consiguiente:
+\[
+-\frac{l}{\mathrm{V}^2}\,\frac{d\mathrm{A}}{dt}=\mathrm{T}\,\frac{d\mathrm{A}}{dz},
+\]
+o bien
+\[
+\frac{d\mathrm{A}}{dt}+\frac{\mathrm{V}^2\mathrm{T}}{l}\,\frac{d\mathrm{A}}{dz}=0.
+\]
+
+La integral general de esta ecuación es la siguiente:
+\[
+\mathrm{A}=f\left(z-\frac{\mathrm{V}^2\mathrm{T}}{l}\,t\right).
+\]
+
+La perturbación se propaga, pues, con una velocidad
+$\dfrac{\mathrm{V}^2\mathrm{T}}{l}=\mathrm{V}\,\dfrac{\lambda}{l}$. Esta velocidad
+es, por tanto, menor que la velocidad normal, puesto que $\lambda<l$. Esta diferencia nunca se ha
+observado, lo que prueba que $l-\lambda$ es siempre despreciable.
+
+\section{Propagación de la luz no paralela}
+
+\noindent\anclapar{87}\textbf{87. Propagación de la luz no paralela.} — Para
+estudiar lo que sucede en el caso en que el haz está formado por rayos que no son
+paralelos, haremos un cambio de coordenadas.
+
+Consideremos tres funciones $u,v,w$ de $x,y,z$ y los tres sistemas de
+superficies:
+\[
+u=\text{const.},\quad v=\text{const.},\quad w=\text{const.}
+\]
+
+Tomaremos como nuevas coordenadas $u,v,w$, y supondremos que las superficies
+forman un sistema triple ortogonal.
+
+Consideremos dos puntos cuyas coordenadas sean $(u,v,w)$, $(u+du,v,w)$, dicho de
+otro modo, dos puntos infinitamente próximos situados sobre una normal a la
+superficie $u=\text{const.}$; llamaré $a\,du$ a la distancia de estos dos puntos.
+Del mismo modo, $b\,dv$ será la distancia de dos puntos $(u,v,w)$, $(u,v+dv,w)$
+infinitamente próximos situados sobre una normal a la superficie
+$v=\text{const.}$; $c\,dw$, la distancia de los dos puntos $(u,v,w)$,
+$(u,v,w+dw)$, etc., siendo $a,b,c$ funciones de $(x,y,z)$.
+
+Se demuestra entonces que:
+\[
+abc\,\Delta\xi=\frac{d}{du}\left(\frac{bc}{a}\,\frac{d\xi}{du}\right)
++\frac{d}{dv}\left(\frac{ca}{b}\,\frac{d\xi}{dv}\right)
++\frac{d}{dw}\left(\frac{ab}{c}\,\frac{d\xi}{dw}\right).
+\]
+Consideremos, en efecto, el paralelepípedo infinitamente pequeño limitado por las
+superficies $u$, $u+du$, $v$, $v+dv$, $w$, $w+dw$, cuyas aristas son $a\,du$,
+$b\,dv$, $c\,dw$. La integral de $\Delta\xi$ extendida a su volumen es igual al
+flujo de la derivada normal de $\xi$ a través de su superficie. La derivada de
+$\xi$ según la normal a la cara $u$ es $\dfrac{1}{a}\,\dfrac{d\xi}{du}$, y el área de
+esta cara es $bc\,dv\,dw$; las dos caras opuestas $u$ y $u+du$ dan, pues,
+\[
+\frac{d}{du}\left(\frac{bc}{a}\,\frac{d\xi}{du}\right)du\,dv\,dw.
+\]
+Los otros dos pares de caras dan términos análogos y, como el volumen es
+$abc\,du\,dv\,dw$, se encuentra la relación enunciada.
+
+Y la ecuación
+\[
+\frac{1}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}=\Delta\xi
+\]
+se convierte en este nuevo sistema en
+\[
+\frac{abc}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}
+=\frac{d}{du}\left(\frac{bc}{a}\,\frac{d\xi}{du}\right)+\cdots
+\]
+
+Haremos además una hipótesis particular sobre los sistemas de superficies. Las
+superficies $w=\text{const.}$ serán superficies paralelas: las trayectorias
+ortogonales
+\[
+\left\{
+\begin{aligned}
+u&=\text{const.}\\
+v&=\text{const.}
+\end{aligned}
+\right.
+\]
+serán las normales comunes a estas superficies; $w$ será una longitud contada
+sobre estas normales, la distancia de los dos puntos $(u,v,w)$, $(u,v,w+dw)$ será
+$dw$ y, por consiguiente, $c=1$.
+
+Consideremos dos de las superficies $w$, tomemos sobre la primera un elemento de
+área $d\omega'$ infinitamente pequeño y tracemos las normales en todos los puntos
+de su contorno: el pincel de normales así obtenido recortará en la otra
+superficie un elemento de área $d\omega''$ (fig.~\ref{fig:vol2-cap6-2}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.45\textwidth]{figuras/pdf/cap06-fig2.pdf}
+\caption{Pincel de normales comunes a dos superficies paralelas.}
+\label{fig:vol2-cap6-2}
+\end{figure}
+
+Sean $a'$ y $b'$ los valores de los coeficientes $a$ y $b$ relativos a
+$d\omega'$, $a''$ y $b''$ los valores relativos a $d\omega''$.
+
+Tendremos
+\[
+\frac{d\omega'}{a'b'}=\frac{d\omega''}{a''b''},
+\]
+puesto que los dos elementos corresponden a los mismos intervalos $du$, $dv$, y que
+$d\omega'=a'b'\,du\,dv$, $d\omega''=a''b''\,du\,dv$.
+
+Si, pues, ponemos:
+\[
+abc=\frac{ab}{c}=s,
+\]
+$s$ será, en los diferentes puntos de un mismo pincel de normales infinitamente
+delgado, proporcional a la sección recta de este pincel.
+
+Sea:
+\[
+\xi=\mathrm{A}\cos p(w-\mathrm{V}t),
+\]
+siendo $p$ un número muy grande (como arriba).\footnote{Con esta
+notación, $p$ es igual a $\dfrac{2\pi}{\lambda}$, y no, como en el
+§\hyperlink{par.83}{83}, a $2\pi$ multiplicado por el número de oscilaciones por
+segundo.~(N.~del T.)} $\mathrm{A}$ es una función cualquiera de
+$(u,v,w)$.\footnote{Y también de $t$, como lo muestra lo que sigue, donde figura
+$\dfrac{d\mathrm{A}}{dt}$.~(N.~del T.)} Supongo que sus derivadas son finitas, lo que será
+cierto en todos los puntos del haz, salvo, en general, en los bordes.
+
+De esta hipótesis resultará que los términos serán de magnitud muy diferente
+según contengan como factor $p$, $p^2$\dots{} o no contengan $p$. Así, pues, no
+conservaremos sino los términos que encierren al menos $p$ como factor.
+
+Entonces los términos
+\begin{align*}
+\frac{d}{du}\left(\frac{bc}{a}\,\frac{d\xi}{du}\right)
+&=\cos p(w-\mathrm{V}t)\left(\frac{d}{du}\,\frac{bc}{a}\,\frac{d\mathrm{A}}{du}\right),\\
+\frac{d}{dv}\left(\frac{ca}{b}\,\frac{d\xi}{dv}\right)
+&=\cos p(w-\mathrm{V}t)\left(\frac{d}{dv}\,\frac{ca}{b}\,\frac{d\mathrm{A}}{dv}\right)
+\end{align*}
+serán despreciables.
+
+Pongamos para abreviar
+\[
+p(w-\mathrm{V}t)=\omega;
+\]
+resulta:\footnote{El original imprime $ps\mathrm{A}\sin\omega$ en la expresión de
+$\dfrac{d\xi}{dw}$ y $p\mathrm{A}\sin\omega$ en la de $s\,\dfrac{d\xi}{dw}$ (el factor $s$
+está cambiado de lugar), y $p\mathrm{A}\,ds\,\sin\omega$ en lugar de
+$p\mathrm{A}\,\dfrac{ds}{dw}\sin\omega$ en la última relación.~(N.~del T.)}
+\begin{align*}
+\frac{abc}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}&=\frac{s}{\mathrm{V}^2}
+\left(\frac{d^2\mathrm{A}}{dt^2}\cos\omega
++2\,\frac{d\mathrm{A}}{dt}\,p\mathrm{V}\sin\omega
+-p^2\mathrm{V}^2\mathrm{A}\cos\omega\right)\\
+\frac{d\xi}{dw}&=\frac{d\mathrm{A}}{dw}\cos\omega-p\mathrm{A}\sin\omega\\
+s\,\frac{d\xi}{dw}&=s\,\frac{d\mathrm{A}}{dw}\cos\omega-ps\mathrm{A}\sin\omega\\
+\frac{d}{dw}\left(s\,\frac{d\xi}{dw}\right)
+&=\frac{d}{dw}\left(s\,\frac{d\mathrm{A}}{dw}\right)\cos\omega
+-ps\,\frac{d\mathrm{A}}{dw}\sin\omega-p\mathrm{A}\,\frac{ds}{dw}\sin\omega\\
+&\qquad-ps\,\frac{d\mathrm{A}}{dw}\sin\omega-p^2\mathrm{A}s\cos\omega.
+\end{align*}
+
+El primer término, que no contiene $p$, es despreciable; queda:
+\[
+\frac{d}{dw}\left(s\,\frac{d\xi}{dw}\right)
+=-p\sin\omega\left(\frac{2s\,d\mathrm{A}+\mathrm{A}\,ds}{dw}\right)
+-p^2\mathrm{A}s\cos\omega.
+\]
+Del mismo modo, el primer miembro de la ecuación se reduce a
+\[
+\frac{abc}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}
+=\frac{2ps}{\mathrm{V}}\,\frac{d\mathrm{A}}{dt}\sin\omega-p^2\mathrm{A}s\cos\omega.
+\]
+
+La ecuación fundamental se convierte, pues, observando que los términos en $p^2$
+se destruyen y suprimiendo los factores comunes, en:
+\[
+\frac{1}{\mathrm{V}}\,s\,\frac{d\mathrm{A}}{dt}=-s\,\frac{d\mathrm{A}}{dw}
+-\frac{1}{2}\,\mathrm{A}\,\frac{ds}{dw}
+\]
+o bien, dividiendo por $\sqrt{s}$ y observando que
+$\dfrac{d\sqrt{s}}{dw}=\dfrac{1}{2\sqrt{s}}\,\dfrac{ds}{dw}$,
+\[
+\frac{\sqrt{s}}{\mathrm{V}}\,\frac{d\mathrm{A}}{dt}
+=-\sqrt{s}\,\frac{d\mathrm{A}}{dw}-\mathrm{A}\,\frac{d\sqrt{s}}{dw}
+\]
+como $s$ es independiente de $t$,
+\[
+\frac{1}{\mathrm{V}}\,\frac{d\mathrm{A}\sqrt{s}}{dt}
+=-\frac{d\mathrm{A}\sqrt{s}}{dw}.
+\]
+
+Integremos:
+\begin{gather*}
+\mathrm{A}\sqrt{s}=f(u,v,w-\mathrm{V}t),\\
+\mathrm{A}=\frac{1}{\sqrt{s}}\,f(u,v,w-\mathrm{V}t).
+\end{gather*}
+
+La perturbación se propaga, pues, con una velocidad $\mathrm{V}$, en línea recta,
+en la dirección de las normales
+\[
+\left\{
+\begin{aligned}
+u&=\text{const.}\\
+v&=\text{const.}
+\end{aligned}
+\right.
+\]
+a las superficies paralelas $w=\text{const.}$
+
+La amplitud varía como $\dfrac{1}{\sqrt{s}}$ y, por consiguiente, la intensidad es
+proporcional a $\dfrac{1}{s}$; es decir, está en razón inversa de la sección del
+haz.
+
+Es de notar que esta fórmula contiene toda la óptica geométrica.
+
+\noindent\anclapar{88}\textbf{88.} Las superficies $w=\text{const.}$ son las
+superficies de la onda. Como caso particular se puede suponer que son esferas;
+los rayos luminosos se reducen entonces a los radios de la esfera.
+
+La intensidad es proporcional a $\dfrac{1}{s}$: pero en el presente cálculo
+\[
+\frac{d\omega}{r^2}=\frac{d\omega'}{r'^2},
+\]
+luego
+\[
+s=r^2
+\]
+y\footnote{El original imprime
+$\mathrm{A}=\dfrac{1}{2}\,f(\varphi,\theta,r-\mathrm{V}t)$; es una errata evidente
+por $\dfrac{1}{r}$, puesto que $\sqrt{s}=r$.~(N.~del T.)}
+\[
+\mathrm{A}=\frac{1}{r}\,f(\varphi,\theta,r-\mathrm{V}t),
+\]
+siendo $\varphi,\theta,r$ las coordenadas polares definidas por las relaciones:
+\begin{align*}
+x&=r\cos\varphi\cos\theta\\
+y&=r\sin\varphi\cos\theta\\
+z&=r\sin\theta.
+\end{align*}
+Con estas coordenadas se tiene, para hablar con más exactitud,
+$ab=r^2\cos\theta$; pero el factor $\cos\theta$ permanece constante a lo largo de un
+mismo rayo y puede hacerse entrar en la función arbitraria $f$.
+
+Tenemos que tener en cuenta además la condición de transversalidad. Sean:
+\begin{align*}
+\xi&=\mathrm{A}\cos p(r-\mathrm{V}t)=\mathrm{A}\cos\omega\\
+\eta&=\mathrm{B}\cos p(r-\mathrm{V}t)=\mathrm{B}\cos\omega\\
+\zeta&=\mathrm{C}\cos p(r-\mathrm{V}t)=\mathrm{C}\cos\omega.
+\end{align*}
+
+Las funciones $\mathrm{A},\mathrm{B},\mathrm{C}$ no son independientes, sino que
+están ligadas por una relación que obtendremos precisamente escribiendo la
+condición de transversalidad
+\[
+\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz}=0.
+\]
+
+Ahora bien,
+\[
+\frac{d\xi}{dx}=\frac{d\mathrm{A}}{dx}\cos\omega
+-\mathrm{A}\sin\omega\,\frac{d\omega}{dr}\,\frac{dr}{dx}
+=\frac{d\mathrm{A}}{dx}\cos\omega-p\mathrm{A}\sin\omega\,\frac{x}{r}.
+\]
+
+El primer término no contiene $p$ y es despreciable. Luego:
+\begin{align*}
+\frac{d\xi}{dx}&=-\frac{p}{r}\,\mathrm{A}x\sin\omega.\\
+\frac{d\eta}{dy}&=-\frac{p}{r}\,\mathrm{B}y\sin\omega.\\
+\frac{d\zeta}{dz}&=-\frac{p}{r}\,\mathrm{C}z\sin\omega.
+\end{align*}
+
+La condición de transversalidad se escribirá:
+\[
+\mathrm{A}x+\mathrm{B}y+\mathrm{C}z=0.
+\]
+
+Por otra parte,
+\[
+x^2+y^2+z^2=r^2.
+\]
+
+Si tres funciones reales $\mathrm{A},\mathrm{B},\mathrm{C}$ de las coordenadas de
+un punto de la esfera satisfacen esta relación, hay forzosamente sobre la esfera
+al menos dos puntos para los cuales, simultáneamente, $\mathrm{A}=0$,
+$\mathrm{B}=0$, $\mathrm{C}=0$, y para los cuales, por consiguiente, la
+intensidad luminosa sería nula. En efecto, entre las dos relaciones:
+\begin{gather*}
+\mathrm{A}\,dx+\mathrm{B}\,dy+\mathrm{C}\,dz=0\\
+x\,dx+y\,dy+z\,dz=0
+\end{gather*}
+se puede eliminar $dz$, por ejemplo, y obtener una ecuación diferencial
+ordinaria. Multipliquemos la primera por $z$, la segunda por $\mathrm{C}$ y
+restemos; resulta
+\[
+(\mathrm{A}z-\mathrm{C}x)\,dx+(\mathrm{B}z-\mathrm{C}y)\,dy=0.
+\]
+Esta ecuación representará ciertas curvas trazadas sobre la esfera;
+estas curvas tendrán puntos singulares para los cuales
+$\mathrm{A}=\mathrm{B}=\mathrm{C}=0$ (cf.\ mi Memoria sobre las curvas definidas
+por las ecuaciones diferenciales, \emph{Journal de Liouville}, 3.\textsuperscript{a}
+serie, tomo~VII). Los puntos singulares son, en efecto, aquellos en que los dos
+coeficientes se anulan a la vez. Multiplicando $\mathrm{A}z=\mathrm{C}x$ por $x$,
+$\mathrm{B}z=\mathrm{C}y$ por $y$ y sumando, se encuentra
+$z(\mathrm{A}x+\mathrm{B}y)=\mathrm{C}(x^2+y^2)$ o, en virtud de la condición de
+transversalidad, $\mathrm{C}(x^2+y^2+z^2)=\mathrm{C}r^2=0$; de donde $\mathrm{C}=0$
+y, si $z$ no es nulo, $\mathrm{A}=\mathrm{B}=0$. Si $z$ fuera nulo, se eliminaría
+$dx$ o $dy$ en lugar de $dz$, y la conclusión sería la misma.
+
+En efecto, se demuestra que semejantes curvas tienen puntos singulares de dos
+especies y que el número de puntos singulares de primera especie supera siempre
+en dos unidades al de los puntos de segunda especie; los de la primera son los
+nodos, los focos y los centros, los de la segunda los puntos de ensilladura. Habrá,
+pues, siempre sobre la esfera al menos dos puntos singulares para estas
+curvas.\footnote{Hay que contar cada punto con su orden de multiplicidad: dos puntos
+de primera especie pueden confundirse en uno solo. Subsiste, en todo caso, al menos
+una dirección de intensidad nula, que es lo único que utiliza el razonamiento que
+sigue.~(N.~del T.)} Así, en la solución de Hertz del §\hyperlink{par.82}{82}, la
+intensidad es nula en los dos puntos en que $\mathrm{O}x$ corta a la esfera.
+
+Pero entonces, en esa dirección, siendo nulas
+$\mathrm{A},\mathrm{B},\mathrm{C}$, la intensidad luminosa será nula. Ahora bien,
+la experiencia muestra que la onda esférica no está constituida así y que la
+intensidad es la misma en todas las direcciones. Pero esto no invalida la teoría:
+en efecto, los coeficientes $\mathrm{A},\mathrm{B},\mathrm{C}$ son variables; por
+ejemplo, $\mathrm{A}$ es una función de $\varphi$, de $\theta$, de
+$r-\mathrm{V}t$.\footnote{El original imprime aquí, en los dos lugares, $\omega$
+en vez de $\varphi$; se trata de las coordenadas polares $\varphi,\theta,r$,
+habiendo designado $\omega$ la fase $p(r-\mathrm{V}t)$.~(N.~del T.)} Si
+consideramos un punto sobre una esfera dada, en una dirección dada,
+$\varphi,\theta,r$ tienen valores determinados, pero $\mathrm{A}$ varía con $t$.
+Esta variación de los coeficientes $\mathrm{A},\mathrm{B},\mathrm{C}$ es muy lenta
+con relación a la duración de las vibraciones, pero muy rápida con relación a
+nuestras unidades ordinarias, por ejemplo a la duración ($1/10$ de segundo) de la
+persistencia de las impresiones luminosas en la retina: en este intervalo,
+$\mathrm{A},\mathrm{B},\mathrm{C}$ han tomado un gran número de veces todos los
+valores de que son susceptibles, y no se observa sino la intensidad media.
+Conviene añadir que la fase no será la misma en todas las direcciones y que, por
+consiguiente, $\mathrm{A},\mathrm{B},\mathrm{C}$ serán imaginarias; habrá
+entonces una dirección para la cual las partes reales de
+$\mathrm{A},\mathrm{B},\mathrm{C}$ se anularán a la vez, y otra para la cual las
+partes imaginarias serán nulas a la vez; pero estas dos direcciones no
+coincidirán, de modo que no habrá dirección de intensidad nula; mas esta
+circunstancia no bastaría por sí sola para explicar la igualdad de intensidad en
+todas las direcciones.

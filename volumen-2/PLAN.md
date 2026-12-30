@@ -24,7 +24,8 @@ semestre 1891-1892, redactadas por M. Lamotte y D. Hurmuzescu.
 
 En el Volumen I, página de PDF = página impresa + 16 en todo el libro. En
 este volumen **eso no se cumple de principio a fin**:
-- Confirmado: PDF 17 = impresa 1 (inicio del Capítulo I) → offset +16 ahí.
+- Confirmado: offset +16 en los Capítulos I a VI (impresas 1-122 = PDF
+  17-138). El Capítulo VII empieza en PDF 139.
 - Confirmado: PDF ~305-308 = impresas ~305-308 (cerca del final, tabla de
   materias) → offset ~0 ahí.
 
@@ -73,8 +74,10 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    total, experiencias de Wiener, anillos coloreados, reflexión metálica,
    oscilaciones hertzianas. Traducido y verificado; erratas del original de
    1892 documentadas con nota. 4 figuras; sin caja `enunciado`.
-6. **Propagación rectilínea de la luz** — impresas 97-122 (≈26 pp.). Ondas
-   esféricas, haces muy delgados, luz no paralela.
+6. ✅ **Propagación rectilínea de la luz** — impresas 96-122 (PDF 112-138,
+   offset +16 confirmado). §§80-88. Ondas esféricas, haces muy delgados, luz
+   no paralela. Traducido y verificado; erratas del original de 1892
+   documentadas con nota. 2 figuras; sin caja `enunciado`.
 7. **Principio de Huygens** — impresas 123-183 (≈61 pp., **el más extenso
    del volumen** — dividir en 2-3 partes secuenciales). Ecuación
    fundamental, aplicación a ondas reflejadas/refractadas, líneas focales
@@ -115,9 +118,21 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
    propia caja de enunciado, distinguida si hace falta).
 7. Verificación matemática del 100% del capítulo con un subagente Opus,
    igual que en el Volumen I.
-8. Capítulos grandes (Cap. VII, posiblemente IX/X/XII) se dividen en 2-3
-   forks secuenciales, nunca paralelos — ver la lección ya documentada en
-   `CLAUDE.md`.
+8. Capítulos grandes (>50 páginas: el VII) se dividen en 2-3 partes
+   traducidas en secuencia, nunca en paralelo, con una sola verificación
+   final del capítulo completo.
+9. Vínculos internos: cada ecuación, párrafo y mención de capítulo debe
+   poder pulsarse en el PDF (`\label`, `\anclapar`, `\hyperref`,
+   `\hyperlink`), como en los capítulos ya traducidos.
+
+## Cuestiones abiertas
+
+- Fig. 12 (Cap. VI): rotula solo dω, como el original, aunque el texto
+  habla de dω' y dω''.
+- §88: el título de la memoria de Poincaré que cita el texto se conserva
+  como está impreso; falta cotejarlo con la publicación original.
+- §75: la conductibilidad del cobre (1,25·10⁻⁴) parece baja; se conserva
+  sin nota por ser el dato que usa Poincaré.
 
 **Orden sugerido**: secuencial, I → XII, salvo que se decida lo contrario.
 No hay necesidad de un "capítulo piloto" nuevo — el estilo y el flujo ya
@@ -127,10 +142,9 @@ están validados en el Volumen I; se reutilizan sin cambios.
 
 - `volumen-2/main.tex` — reutiliza `../volumen-1/preambulo/estilo.tex`
   (misma paleta, mismas cajas, mismo índice de figuras).
-- `volumen-2/00-frontmateria/` — para portada e introducción (pendientes
-  de traducir).
-- `volumen-2/0N-nombre-capitulo/` — una carpeta por cada uno de los 12
-  capítulos, vacías, listas para su `capitulo.tex`.
+- `volumen-2/00-frontmateria/` — portada hecha; introducción pendiente.
+- `volumen-2/NN-nombre-capitulo/` — una carpeta por cada uno de los 12
+  capítulos; las de I a VI ya tienen su `capitulo.tex`.
 - `volumen-2/figuras/svg/` y `volumen-2/figuras/pdf/` — figuras del
   volumen, numeradas `capNN-figM` para evitar colisión con las del
   Volumen I.
