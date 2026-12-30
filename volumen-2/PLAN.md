@@ -64,8 +64,10 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    polarización. Traducido y verificado al 100%; erratas del original de
    1892 y aclaraciones documentadas con nota. 1 figura; sin caja
    `enunciado`.
-4. **Estudio de las interferencias** — impresas 48-64 (≈17 pp.). Teoría
-   elástica y electromagnética de las interferencias.
+4. ✅ **Estudio de las interferencias** — impresas 48-64 (PDF 64-80, offset
+   +16 confirmado). §§33-50. Teoría elástica y electromagnética de las
+   interferencias, experiencia de Wiener. Traducido y verificado; erratas del
+   original de 1892 documentadas con nota. 1 figura; sin caja `enunciado`.
 5. **Teoría de la reflexión. Reflexión vítrea** — impresas 65-96 (≈32 pp.).
    Teoría de Maxwell, reflexión total, experiencias de Wiener, anillos de
    colores, reflexión metálica, oscilaciones hertzianas.

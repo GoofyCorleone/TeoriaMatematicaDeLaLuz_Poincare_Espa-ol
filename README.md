@@ -35,7 +35,7 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** 🚧 **Volumen II en curso** (3 de 12 capítulos). El
+✅ **Volumen I completo.** 🚧 **Volumen II en curso** (4 de 12 capítulos). El
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -92,13 +92,13 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   materias de los 12 capítulos confirmada contra el original, estructura de
   carpetas, portada, y reutilización de la plantilla, la paleta y el glosario
   del Volumen I. No requiere un nuevo capítulo piloto.
-- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 3 de 12.** Cada
+- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 4 de 12.** Cada
   capítulo se traduce, se amplían sus cálculos, se vectorizan sus figuras y se
   verifica ecuación por ecuación antes de darlo por cerrado.
   - ✅ Capítulo I — Teoría elástica de la luz.
   - ✅ Capítulo II — Teoría electromagnética de la luz.
   - ✅ Capítulo III — Integración de las ecuaciones: ondas planas.
-  - ⬜ Capítulo IV — Estudio de las interferencias.
+  - ✅ Capítulo IV — Estudio de las interferencias.
   - ⬜ Capítulo V — Teoría de la reflexión. Reflexión vítrea.
   - ⬜ Capítulo VI — Propagación rectilínea de la luz.
   - ⬜ Capítulo VII — Principio de Huygens (el más extenso del volumen).

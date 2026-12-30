@@ -10,7 +10,7 @@
 \section{Ecuaciones de los movimientos transversales en el caso de
 desplazamientos periódicos}
 
-\noindent\textbf{76. Ecuaciones de los movimientos transversales en el
+\noindent\anclapar{76}\textbf{76. Ecuaciones de los movimientos transversales en el
 caso de desplazamientos periódicos.} — Supongamos que las componentes
 $\xi,\eta,\zeta$ del desplazamiento sean funciones periódicas del tiempo;
 el valor de la componente $\xi$ puede entonces escribirse
@@ -32,7 +32,7 @@ Ahora bien, siendo lineales las ecuaciones de los movimientos
 transversales respecto de las derivadas segundas de $\xi,\eta,\zeta$, si
 una exponencial de esta forma satisface esas ecuaciones, la parte real y
 la parte imaginaria las satisfarán por separado. Podremos, pues, como ya
-dijimos (§51), buscar las soluciones de la forma
+dijimos (§\hyperlink{par.51}{51}), buscar las soluciones de la forma
 \[
 \xi = \xi_0\,e^{-i\alpha Vt}
 \]
@@ -54,17 +54,17 @@ tenga $-\alpha^2V^2\xi_0 e^{-i\alpha Vt} = V^2\Delta\xi_0 e^{-i\alpha Vt}$,
 es decir,
 \begin{equation}
 \Delta\xi_0+\alpha^2\xi_0=0.
-\tag{1}
+\tag{1}\label{eq:v1-04:1}
 \end{equation}
 Las otras dos ecuaciones del movimiento nos darían dos nuevas ecuaciones
 de condición,
 \begin{equation}
 \Delta\eta_0+\alpha^2\eta_0=0,
-\tag{2}
+\tag{2}\label{eq:v1-04:2}
 \end{equation}
 \begin{equation}
 \Delta\zeta_0+\alpha^2\zeta_0=0.
-\tag{3}
+\tag{3}\label{eq:v1-04:3}
 \end{equation}
 Además, siendo transversales los movimientos, debemos tener
 $\Theta=d\xi/dx+d\eta/dy+d\zeta/dz=0$; y como
@@ -74,7 +74,7 @@ $d\zeta/dz=(d\zeta_0/dz)e^{-i\alpha Vt}$, la condición de transversalidad
 se convierte en
 \begin{equation}
 \frac{d\xi_0}{dx}+\frac{d\eta_0}{dy}+\frac{d\zeta_0}{dz}=0.
-\tag{4}
+\tag{4}\label{eq:v1-04:4}
 \end{equation}
 Tales son las cuatro condiciones que deben cumplir $\xi_0,\eta_0,\zeta_0$
 para que $\xi,\eta,\zeta$ satisfagan las ecuaciones de los movimientos
@@ -82,13 +82,13 @@ transversales.
 
 \section{Integración de la primera de las ecuaciones de condición}
 
-\noindent\textbf{77. Integración de la primera de las ecuaciones de
+\noindent\anclapar{77}\textbf{77. Integración de la primera de las ecuaciones de
 condición.} — En la búsqueda de las integrales de las ecuaciones de los
 movimientos transversales en el caso de las ondas esféricas, hallamos
-(§69), como solución particular de la ecuación $\Delta\xi+\alpha^2\xi=0$,
+(§\hyperlink{par.69}{69}), como solución particular de la ecuación $\Delta\xi+\alpha^2\xi=0$,
 la expresión $\xi=e^{-i\alpha(r-Vt)}/r$. Por consiguiente,
 $\xi_0=(1/r)e^{i\alpha r}$ será una solución particular de la ecuación
-de condición (1), siendo $r$ la distancia del punto $x,y,z$ al
+de condición (\hyperref[eq:v1-04:1]{1}), siendo $r$ la distancia del punto $x,y,z$ al
 origen. Esta cantidad seguirá siendo solución de la misma ecuación cuando
 $r$ designe la distancia del punto $x,y,z$ a un punto fijo cualquiera,
 pues la ecuación diferencial conserva la misma forma al tomar por origen
@@ -101,40 +101,40 @@ la suma
 \xi_0 = m_1\frac{e^{i\alpha r_1}}{r_1} + m_2\frac{e^{i\alpha r_2}}{r_2} +
 m_3\frac{e^{i\alpha r_3}}{r_3} + \dots + m_n\frac{e^{i\alpha r_n}}{r_n}
 \]
-satisfará la ecuación (1). Si se supusiera $\alpha=0$, $\xi_0$ se
+satisfará la ecuación (\hyperref[eq:v1-04:1]{1}). Si se supusiera $\alpha=0$, $\xi_0$ se
 reduciría a una suma de términos tales como $m_1/r_1$, es decir, que
 $\xi_0$ sería el potencial en el punto $M$, supuesto atraído según la ley
 de Newton por los puntos $P_1,P_2,\dots,P_n$, de masas $m_1,m_2,\dots,m_n$.
 Esta analogía nos va a permitir hallar fácilmente varias soluciones
-particulares de la ecuación (1).
+particulares de la ecuación (\hyperref[eq:v1-04:1]{1}).
 
 Consideremos, en efecto, una materia atrayente repartida de manera
 cualquiera en el espacio, pero de modo que la atracción, en lugar de regirse
 por la ley de Newton, esté representada por la función
 $\dfrac{d}{dr}\!\left(\dfrac{e^{i\alpha r}}{r}\right)$, designando $r$ la
 distancia del punto atraído al punto atrayente. Según lo anterior, el
-potencial debido a la atracción de esta materia satisfará la ecuación (1).
+potencial debido a la atracción de esta materia satisfará la ecuación (\hyperref[eq:v1-04:1]{1}).
 
-\noindent\textbf{78.} En la teoría del potencial se considera no solo la
+\noindent\anclapar{78}\textbf{78.} En la teoría del potencial se considera no solo la
 atracción de puntos aislados, sino también la atracción de volúmenes y de
 superficies. Suponiendo que los puntos $P_1,P_2,\dots,P_n$ formen un
 volumen, tendremos para $\xi_0$
 \begin{equation}
 \xi_0 = \int \frac{e^{i\alpha r}X\,d\tau}{r}.
-\tag{5}
+\tag{5}\label{eq:v1-04:5}
 \end{equation}
 La integral se extiende a todos los elementos $d\tau$ del volumen
 atrayente, y $X$ es una función cualquiera de las coordenadas del elemento
 $d\tau$. Esta función $X$ representa la densidad de la materia atrayente.
 
 Es claro que, para todo punto tomado fuera del volumen atrayente, $\xi_0$
-satisfará la ecuación (1). La analogía con la teoría ordinaria del
+satisfará la ecuación (\hyperref[eq:v1-04:1]{1}). La analogía con la teoría ordinaria del
 potencial basta para advertirnos que no ocurrirá lo mismo para un punto
 perteneciente al volumen atrayente. Demostremos que en un punto $P$ de ese
 volumen se tendrá:
 \begin{equation}
 \Delta\xi_0+\alpha^2\xi_0+4\pi X=0,
-\tag{6}
+\tag{6}\label{eq:v1-04:6}
 \end{equation}
 designando aquí $X$ el valor que toma en el punto $P$ la densidad de la
 materia atrayente. Es fácil reconocer que, si se hace $\alpha=0$, se cae
@@ -167,12 +167,12 @@ magnitud que la esfera $s$; se tiene, pues, $\Delta\xi_3=0$,
 $\Delta\xi_0=\Delta\xi_1+\Delta\xi_2$, de donde
 $\Delta\xi_0+\alpha^2\xi_0+4\pi X=0$.
 
-\noindent\textbf{79.} Consideremos ahora una superficie atrayente. El
+\noindent\anclapar{79}\textbf{79.} Consideremos ahora una superficie atrayente. El
 potencial debido a la atracción de esta superficie estará representado
 por la integral
 \begin{equation}
 \xi_0 = \int X\frac{e^{i\alpha r}}{r}\,d\omega,
-\tag{7}
+\tag{7}\label{eq:v1-04:7}
 \end{equation}
 extendida a todos los elementos $d\omega$ de la superficie atrayente; $X$
 designa una función cualquiera de las coordenadas del elemento $d\omega$,
@@ -209,7 +209,7 @@ una cantidad igual a $4\pi X$. Ahora bien, $d\xi_2/dn$ es continua.
 Luego $d\xi_0/dn=d\xi_1/dn+d\xi_2/dn$ será discontinua y sufrirá un salto
 brusco igual a $4\pi X$ al atravesar la superficie atrayente.
 
-\noindent\textbf{80.} Nos queda por extender al caso que nos ocupa la
+\noindent\anclapar{80}\textbf{80.} Nos queda por extender al caso que nos ocupa la
 teoría de la doble capa atrayente, cuyo papel es tan grande en el estudio
 del potencial newtoniano.
 
@@ -223,7 +223,7 @@ tal modo que las densidades en dos elementos correspondientes de las dos
 superficies sean iguales y de signo contrario.
 
 Al considerar el potencial debido a la atracción de una doble capa de este
-tipo, vamos a hallar nuevas soluciones particulares de la ecuación (1).
+tipo, vamos a hallar nuevas soluciones particulares de la ecuación (\hyperref[eq:v1-04:1]{1}).
 
 Designemos por $\varepsilon$ la distancia que separa las dos capas, por
 $X_1$ y $-X_1$ los valores de la densidad en los centros de gravedad $P$ y
@@ -233,17 +233,17 @@ la atracción de estos dos elementos sobre un punto $M$ situado fuera de la
 capa, y cuya distancia a uno de los elementos de superficie es $r$,
 \begin{equation}
 X_1\,d\omega\,F(r) - X_1\,d\omega\,F(r+dr) = -X_1\,d\omega\,dr\,F'(r).
-\tag{8}
+\tag{8}\label{eq:v1-04:8}
 \end{equation}
 Para hallar el valor de $dr$ bajaremos desde el centro $P$ de uno de los
 elementos una perpendicular $PQ$ sobre la recta $MP'$; la distancia $P'Q$
 será, salvo un infinitésimo de segundo orden, igual a $dr$; tendremos,
 pues, $dr=\varepsilon\cos\psi$, designando $\psi$ el ángulo de la recta
 $MP'$ con la recta $PP'$, que es normal a cada una de las capas. Llevando
-este valor a (8) obtenemos, para el potencial total,
+este valor a (\hyperref[eq:v1-04:8]{8}) obtenemos, para el potencial total,
 \begin{equation}
 \xi_0 = \int X_1\,\varepsilon\,d\omega\,\cos\psi\,F'(r).
-\tag{9}
+\tag{9}\label{eq:v1-04:9}
 \end{equation}
 
 \begin{figure}[htbp]
@@ -256,15 +256,15 @@ $M$ y el ángulo $\psi$.}
 \end{figure}
 
 Siendo arbitraria la función $X_1$, podremos, sin disminuir la generalidad
-de la solución particular (9), reemplazar $X_1\varepsilon$ por una sola
+de la solución particular (\hyperref[eq:v1-04:9]{9}), reemplazar $X_1\varepsilon$ por una sola
 letra $X_2$ que designe una función cualquiera de $x,y,z$. Además, puesto
 que hemos puesto $F(r)=e^{i\alpha r}/r$, tendremos, para la derivada,
 $F'(r)=\dfrac{e^{i\alpha r}}{r}\left(i\alpha-\dfrac1r\right)$. Por
-consiguiente, la expresión (9) de $\xi_0$ puede escribirse
+consiguiente, la expresión (\hyperref[eq:v1-04:9]{9}) de $\xi_0$ puede escribirse
 \begin{equation}
 \xi_0 = \int X_2\,\frac{e^{i\alpha r}}{r}\left(i\alpha-\frac1r\right)
 \cos\psi\,d\omega.
-\tag{10}
+\tag{10}\label{eq:v1-04:10}
 \end{equation}
 Pongamos aún: $\xi_0=\xi_1+\xi_2$,
 \[
@@ -281,8 +281,8 @@ pero que $\xi_1$ es una función discontinua. Luego $d\xi_0/dn$ es continua
 y $\xi_0$ será una función discontinua, que sufrirá un salto brusco igual
 a $4\pi X_2$ al atravesar la superficie atrayente.
 
-\noindent\textbf{81.} La combinación de las integrales (7) y (10) nos da
-la solución más general de la ecuación (1).
+\noindent\anclapar{81}\textbf{81.} La combinación de las integrales (\hyperref[eq:v1-04:7]{7}) y (\hyperref[eq:v1-04:10]{10}) nos da
+la solución más general de la ecuación (\hyperref[eq:v1-04:1]{1}).
 
 En efecto, si $X_1$ y $X_2$ son dos funciones cualesquiera de las
 coordenadas de un elemento $d\omega$ de una superficie cualquiera; si $r$
@@ -292,25 +292,25 @@ al elemento $d\omega$, la expresión
 \begin{equation}
 \xi_0 = \int X_1\frac{e^{i\alpha r}}{r}\,d\omega +
 \int X_2\cos\psi\,\frac{e^{i\alpha r}}{r}\left(i\alpha-\frac1r\right)d\omega
-\tag{11}
+\tag{11}\label{eq:v1-04:11}
 \end{equation}
-satisfará la ecuación (1). Nos queda por mostrar que esa es, en efecto, la
+satisfará la ecuación (\hyperref[eq:v1-04:1]{1}). Nos queda por mostrar que esa es, en efecto, la
 integral general.
 
 Sea $U$ una función cualquiera, finita y continua, así como todas sus
-derivadas, y que satisface la ecuación (1) fuera de una cierta superficie
+derivadas, y que satisface la ecuación (\hyperref[eq:v1-04:1]{1}) fuera de una cierta superficie
 $S$.
 
 Sea $V$ el potencial debido a un cierto volumen atrayente, cuya parte
 podrá encontrarse fuera de la superficie $S$. Tendremos
 \begin{equation}
 \Delta V+\alpha^2V=0,
-\tag{12}
+\tag{12}\label{eq:v1-04:12}
 \end{equation}
 fuera del volumen atrayente, y en un punto de ese volumen
 \begin{equation}
 \Delta V+\alpha^2V+4\pi\rho=0,
-\tag{13}
+\tag{13}\label{eq:v1-04:13}
 \end{equation}
 siendo $\rho$ la densidad de la materia atrayente.
 
@@ -318,7 +318,7 @@ El teorema de Green nos da:
 \begin{equation}
 \int\left(U\frac{dV}{dn}-V\frac{dU}{dn}\right)d\omega =
 \int(U\Delta V-V\Delta U)\,d\tau,
-\tag{14}
+\tag{14}\label{eq:v1-04:14}
 \end{equation}
 extendiéndose la primera integral a todos los elementos $d\omega$ de la
 superficie $S$ y la segunda a todos los elementos de volumen $d\tau$ del
@@ -326,8 +326,8 @@ espacio exterior a esa superficie. En el cálculo de las derivadas
 $dU/dn$ y $dV/dn$ se considera la normal al elemento $d\omega$ dirigida
 hacia el interior de la superficie $S$.
 
-Como $U$ satisface la ecuación (1) y $V$ las ecuaciones (12) y (13), la
-integral del segundo miembro de (14) se reducirá a
+Como $U$ satisface la ecuación (\hyperref[eq:v1-04:1]{1}) y $V$ las ecuaciones (\hyperref[eq:v1-04:12]{12}) y (\hyperref[eq:v1-04:13]{13}), la
+integral del segundo miembro de (\hyperref[eq:v1-04:14]{14}) se reducirá a
 \[
 -4\pi\int U\rho\,d\tau,
 \]
@@ -358,31 +358,31 @@ la función $U$ en ese punto, resulta simplemente:
 \begin{equation}
 U = -\int \frac{U}{4\pi}\frac{e^{i\alpha r}}{r}\left(i\alpha-\frac1r\right)
 \cos\psi\,d\omega + \int \frac{dU}{dn}\,\frac{e^{i\alpha r}}{4\pi r}\,d\omega.
-\tag{15}
+\tag{15}\label{eq:v1-04:15}
 \end{equation}
 Se ve así que $U$, que es una función cualquiera que satisface la
-ecuación (1), es igual a la expresión (11), con tal de tomar, para la
+ecuación (\hyperref[eq:v1-04:1]{1}), es igual a la expresión (\hyperref[eq:v1-04:11]{11}), con tal de tomar, para la
 función arbitraria $X_1$, el valor $\dfrac{dU}{4\pi\,dn}$ en el elemento
 $d\omega$, y para la función arbitraria $X_2$, el valor $-U/4\pi$ en ese
 mismo elemento.
 
-\noindent\textbf{82.} La ecuación (15) es válida si el punto $x,y,z$ es
+\noindent\anclapar{82}\textbf{82.} La ecuación (\hyperref[eq:v1-04:15]{15}) es válida si el punto $x,y,z$ es
 exterior a $S$. En caso contrario, el segundo miembro de esa ecuación se
 reduce a $0$, pues acabamos de ver que, si $x_0,y_0,z_0$ es interior a
 $S$, la integral $\int U\rho\,d\tau$ es nula.
 
-Si en la expresión (11) las funciones arbitrarias $X_1$ y $X_2$ son
+Si en la expresión (\hyperref[eq:v1-04:11]{11}) las funciones arbitrarias $X_1$ y $X_2$ son
 cualesquiera, esa expresión representará siempre, fuera de $S$, una
-función $U$ que satisfará la ecuación (1); pero no ocurrirá, en general,
+función $U$ que satisfará la ecuación (\hyperref[eq:v1-04:1]{1}); pero no ocurrirá, en general,
 que $U$ se reduzca a $-4\pi X_2$ y $dU/dn$ a $4\pi X_1$ cuando el punto
 $x,y,z$ se aproxime indefinidamente a un elemento $d\omega$ de $S$.
 
 Para que así sea, es necesario, según lo que acabamos de ver, que la
-expresión (11) sea nula cada vez que el punto $x,y,z$ sea interior a $S$.
+expresión (\hyperref[eq:v1-04:11]{11}) sea nula cada vez que el punto $x,y,z$ sea interior a $S$.
 
 Esta condición es suficiente. En efecto, si se cumple, en un punto
 infinitamente vecino de $S$, pero interior a esa superficie, los valores
-de la expresión (11) y de sus derivadas serán nulos.
+de la expresión (\hyperref[eq:v1-04:11]{11}) y de sus derivadas serán nulos.
 
 Consideremos ahora un punto infinitamente vecino del primero, pero
 exterior a $S$. Según lo que dijimos más arriba sobre la discontinuidad
@@ -398,27 +398,27 @@ U=-4\pi X_2,\qquad \frac{dU}{dn}=4\pi X_1.
 
 \section{Ecuaciones de la difracción}
 
-\noindent\textbf{83. Ecuaciones de la difracción.} — Sea $O$ una fuente
+\noindent\anclapar{83}\textbf{83. Ecuaciones de la difracción.} — Sea $O$ una fuente
 luminosa que supondremos reducida a un punto cuyos desplazamientos son
 funciones periódicas del tiempo. Este punto se convertirá en el centro de
 una serie de ondas esféricas, cada uno de cuyos puntos estará animado de
 un movimiento periódico. Las componentes del desplazamiento de uno de
 esos puntos serán las partes reales de expresiones de la
 forma\footnote{Aquí el original reinicia su numeración de ecuaciones,
-que ya había llegado a (15) en el §81; las ecuaciones (1) a (11) de los
-§§83-94 no deben confundirse con las de los §§76-82 ni con las de los
-§§95-99, que vuelven a empezar en (1) más adelante. Conservamos la
+que ya había llegado a (15) en el §\hyperlink{par.81}{81}; las ecuaciones (\hyperref[eq:v1-04:1]{1}) a (\hyperref[eq:v1-04:11]{11}) de los
+§§\hyperlink{par.83}{83}-\hyperlink{par.94}{94} no deben confundirse con las de los §§\hyperlink{par.76}{76}-\hyperlink{par.82}{82} ni con las de los
+§§\hyperlink{par.95}{95}-\hyperlink{par.99}{99}, que vuelven a empezar en (\hyperref[eq:v1-04:1]{1}) más adelante. Conservamos la
 numeración de Poincaré.~(N.~del T.)}
 \begin{equation}
 \xi=\xi_1e^{-i\alpha Vt},\qquad \eta=\eta_1e^{-i\alpha Vt},\qquad
 \zeta=\zeta_1e^{-i\alpha Vt},
-\tag{1}
+\tag{1}\label{eq:v1-04:16}
 \end{equation}
 satisfaciendo $\xi_1,\eta_1,\zeta_1$ las ecuaciones diferenciales
 \begin{equation}
 \Delta\xi_1+\alpha^2\xi_1=0,\qquad \Delta\eta_1+\alpha^2\eta_1=0,\qquad
 \Delta\zeta_1+\alpha^2\zeta_1=0,
-\tag{2}
+\tag{2}\label{eq:v1-04:17}
 \end{equation}
 \[
 \Theta_1=\frac{d\xi_1}{dx}+\frac{d\eta_1}{dy}+\frac{d\zeta_1}{dz}=0.
@@ -461,7 +461,7 @@ si no existiera la pantalla. Lo mismo ocurrirá para los puntos de la
 esfera exteriores a la pantalla. Para los puntos de la pantalla, la
 intensidad debe ser muy sensiblemente nula.
 
-\noindent\textbf{84.} He aquí, pues, las condiciones que tendremos que
+\noindent\anclapar{84}\textbf{84.} He aquí, pues, las condiciones que tendremos que
 cumplir:
 
 Fuera de la esfera $S$, las tres componentes del desplazamiento serán las
@@ -504,9 +504,9 @@ $d\xi_0/dn$ se reduce a $4\pi X_1$, se tendrá, fuera de $S$,
 \begin{equation}
 \xi_0 = \int X_2\,\frac{e^{i\alpha r}}{r}\left(i\alpha-\frac1r\right)
 \cos\psi\,d\omega + \int X_1\,\frac{e^{i\alpha r}}{r}\,d\omega,
-\tag{3}
+\tag{3}\label{eq:v1-04:18}
 \end{equation}
-mientras que, dentro de $S$, el segundo miembro de (3) se reducirá a $0$.
+mientras que, dentro de $S$, el segundo miembro de (\hyperref[eq:v1-04:18]{3}) se reducirá a $0$.
 
 Aquí nuestra superficie $S$ se reduce a una esfera con centro en $O$;
 $\xi_0$ y $d\xi_0/dn$ son muy sensiblemente nulos para los puntos de la
@@ -514,11 +514,11 @@ pantalla; para los puntos exteriores a la pantalla, $\xi_0$ es
 aproximadamente igual a $\xi_1$ y $d\xi_0/dn$ a $i\alpha\xi_1$ si se
 considera la normal a $S$ dirigida hacia el exterior, y a $-i\alpha\xi_1$
 si se considera esa normal dirigida hacia el interior, como se debe hacer
-al aplicar la fórmula (15) del §81.
+al aplicar la fórmula (\hyperref[eq:v1-04:15]{15}) del §\hyperlink{par.81}{81}.
 
 Si, pues, tomamos $X_1=i\alpha X_2=0$ para los puntos de la pantalla de
 $S$, y $X_1=i\alpha X_2=-i\alpha\xi_1/4\pi$ para los puntos exteriores a
-la pantalla, el segundo miembro de (3) diferirá muy poco de $\xi_0$ fuera
+la pantalla, el segundo miembro de (\hyperref[eq:v1-04:18]{3}) diferirá muy poco de $\xi_0$ fuera
 de $S$ y muy poco de $0$ dentro de $S$.
 
 Llegamos, pues, a la siguiente conclusión.
@@ -530,7 +530,7 @@ sensiblemente representadas por las integrales
 \xi_0=\int X_2\,d\omega\,\frac{e^{i\alpha r}}{r}
 \left(i\alpha+i\alpha\cos\psi-\frac{\cos\psi}{r}\right),\notag\\
 \eta_0=\int Y_2\,d\omega\,\frac{e^{i\alpha r}}{r}
-\left(i\alpha+i\alpha\cos\psi-\frac{\cos\psi}{r}\right),\tag{4}\\
+\left(i\alpha+i\alpha\cos\psi-\frac{\cos\psi}{r}\right),\tag{4}\label{eq:v1-04:19}\\
 \zeta_0=\int Z_2\,d\omega\,\frac{e^{i\alpha r}}{r}
 \left(i\alpha+i\alpha\cos\psi-\frac{\cos\psi}{r}\right),\notag
 \end{gather}
@@ -539,27 +539,27 @@ fórmulas, $X_2=Y_2=Z_2=0$ si el elemento $d\omega$ pertenece a la
 pantalla, y se tiene $X_2=-\xi_1/4\pi$, $Y_2=-\eta_1/4\pi$,
 $Z_2=-\zeta_1/4\pi$ si el elemento $d\omega$ no pertenece a la pantalla.
 
-\noindent\textbf{85.} Nos queda por mostrar que existen efectivamente funciones que satisfacen
-esas condiciones; tenemos, pues, que mostrar que las expresiones (4)
+\noindent\anclapar{85}\textbf{85.} Nos queda por mostrar que existen efectivamente funciones que satisfacen
+esas condiciones; tenemos, pues, que mostrar que las expresiones (\hyperref[eq:v1-04:19]{4})
 cumplen muy aproximadamente las condiciones A, B, C, D.
 
-1.\textsuperscript{o} La condición A se cumple ciertamente según lo dicho en el §82.
+1.\textsuperscript{o} La condición A se cumple ciertamente según lo dicho en el §\hyperlink{par.82}{82}.
 
 2.\textsuperscript{o} Según lo que vimos en ese mismo párrafo, las condiciones B y C
-se cumplirían exactamente si las integrales (4) fueran exactamente nulas
+se cumplirían exactamente si las integrales (\hyperref[eq:v1-04:19]{4}) fueran exactamente nulas
 dentro de $S$. Se cumplirán, pues, sensiblemente si esas integrales son
 sensiblemente nulas dentro de $S$.
 
-Tenemos, pues, que demostrar primero que las integrales (4) son
+Tenemos, pues, que demostrar primero que las integrales (\hyperref[eq:v1-04:19]{4}) son
 sensiblemente nulas dentro de $S$ y, para ello, dar un método para
 calcular aproximadamente esas integrales. Es lo que haremos en el párrafo
 siguiente.
 
 Estableceremos después que, si $\xi_0,\eta_0,\zeta_0$ están definidas por
-las fórmulas (4), se tiene muy sensiblemente
+las fórmulas (\hyperref[eq:v1-04:19]{4}), se tiene muy sensiblemente
 $\Theta_0=d\xi_0/dx+d\eta_0/dy+d\zeta_0/dz=0$.
 
-Observemos de paso que las integrales (4) representan, dentro y fuera de
+Observemos de paso que las integrales (\hyperref[eq:v1-04:19]{4}) representan, dentro y fuera de
 $S$, dos funciones distintas que no son la continuación analítica una de
 la otra. Esto se debe a la discontinuidad del potencial de una capa
 simple o de una doble capa. Por eso las integrales de Fresnel, que dan
@@ -569,16 +569,16 @@ explicación de las anomalías señaladas por Poisson.
 
 \section{Cálculo de las integrales}
 
-\noindent\textbf{86. Cálculo de las integrales (4).} — Vamos a tratar de
-calcular aproximadamente la primera integral (4), que escribiremos
+\noindent\anclapar{86}\textbf{86. Cálculo de las integrales (\hyperref[eq:v1-04:19]{4}).} — Vamos a tratar de
+calcular aproximadamente la primera integral (\hyperref[eq:v1-04:19]{4}), que escribiremos
 \begin{equation}
 \xi_0 = \int X\,\frac{e^{i\alpha r}}{r}\,d\omega,
-\tag{5}
+\tag{5}\label{eq:v1-04:20}
 \end{equation}
 poniendo, para abreviar,
 \begin{equation}
 X = X_2\left[i\alpha(1+\cos\psi)-\frac{\cos\psi}{r}\right].
-\tag{6}
+\tag{6}\label{eq:v1-04:21}
 \end{equation}
 
 Cambiemos de coordenadas. Siendo $S$
@@ -616,10 +616,10 @@ valor tomado de esta última expresión, resulta:
 \[
 d\omega = \frac{a^2r\,dr}{a(a+b)}\,d\varphi = \frac{a}{a+b}\,r\,dr\,d\varphi.
 \]
-Llevando este valor de $d\omega$ a la expresión (5) de $\xi_0$, obtenemos
+Llevando este valor de $d\omega$ a la expresión (\hyperref[eq:v1-04:20]{5}) de $\xi_0$, obtenemos
 \begin{equation}
 \xi_0 = \frac{a}{a+b}\iint X\,e^{i\alpha r}\,dr\,d\varphi,
-\tag{7}
+\tag{7}\label{eq:v1-04:22}
 \end{equation}
 tomándose la integración entre $b$ y $2a+b$ para $r$, y entre $0$ y $2\pi$
 para $\varphi$.
@@ -656,20 +656,20 @@ inferior a $-1$. Tenemos entonces
 \int X\,e^{i\alpha r}\,dr =
 \left[\frac{X\,e^{i\alpha r}}{i\alpha}\right]_{r_1}^{r_2},
 \]
-y el valor de $\xi_0$ dado por la integral (7) es, aproximadamente,
+y el valor de $\xi_0$ dado por la integral (\hyperref[eq:v1-04:22]{7}) es, aproximadamente,
 \begin{equation}
 \xi_0 = \frac{a}{a+b}\int_0^{2\pi}
 \left[\frac{X\,e^{i\alpha r}}{i\alpha}\right]_{r_1}^{r_2} d\varphi.
-\tag{8}
+\tag{8}\label{eq:v1-04:23}
 \end{equation}
 
-\noindent\textbf{87.} En la figura~\ref{fig:cap4-2}, el punto $P$ se
+\noindent\anclapar{87}\textbf{87.} En la figura~\ref{fig:cap4-2}, el punto $P$ se
 encuentra fuera de la esfera $S$; pero es evidente que, si hubiéramos
 tomado el punto $P$ dentro de la esfera, habríamos llegado a la misma
 expresión de $\xi_0$ considerando, en ese caso, como negativa la distancia
 $b$ del punto a la esfera.
 
-Vamos a mostrar, con ayuda de la expresión (8), que el valor de $\xi_0$ es
+Vamos a mostrar, con ayuda de la expresión (\hyperref[eq:v1-04:23]{8}), que el valor de $\xi_0$ es
 sensiblemente nulo en un punto interior a la esfera.
 
 Veamos, en efecto, qué representan los límites superior e inferior $r_1$
@@ -719,10 +719,10 @@ $\psi=\pi$, $X'=0$.
 En el punto diametralmente opuesto se tiene, en todos los casos, $\psi=\pi$
 y $X''=0$.
 
-Por consiguiente, si el punto $P$ es interior a $S$, la integral (8) será
+Por consiguiente, si el punto $P$ es interior a $S$, la integral (\hyperref[eq:v1-04:23]{8}) será
 generalmente despreciable.
 
-\noindent\textbf{88.} Si el punto $P$ es exterior a $S$, se tiene, en los
+\noindent\anclapar{88}\textbf{88.} Si el punto $P$ es exterior a $S$, se tiene, en los
 tres casos considerados más arriba:
 
 En el primer caso, $\xi_0=\xi_1e^{i\alpha b}\dfrac{a}{a+b}$.
@@ -759,7 +759,7 @@ Por lo demás, nada nos impide suponer que la subdivisión del contorno en
 arcos parciales se ha hecho de tal modo que, a lo largo de cada uno de
 esos arcos, $r$ sea constantemente creciente o constantemente decreciente.
 
-\noindent\textbf{89.} Evaluemos primero la integral tomada a lo largo de
+\noindent\anclapar{89}\textbf{89.} Evaluemos primero la integral tomada a lo largo de
 un arco de la primera clase.
 
 Si tomamos como variable de integración $r$, nuestra integral se escribirá:
@@ -800,15 +800,15 @@ Cada vez que no sea así, la integral $J$ será despreciable y no tendremos
 otros fenómenos que los previstos por la teoría geométrica de las
 sombras.
 
-\noindent\textbf{90.} Busquemos, pues, en qué casos $d\varphi/dr$ es
-infinito. Hallamos en el §86 $r\,dr=a(a+b)\sin\theta\,d\theta$; de donde
+\noindent\anclapar{90}\textbf{90.} Busquemos, pues, en qué casos $d\varphi/dr$ es
+infinito. Hallamos en el §\hyperlink{par.86}{86} $r\,dr=a(a+b)\sin\theta\,d\theta$; de donde
 deducimos\footnote{En el original no hay ninguna ecuación numerada (9)
-en esta serie: la numeración pasa directamente de la (8) del §86 a la
-(10). Conservamos la numeración de Poincaré.~(N.~del T.)}
+en esta serie: la numeración pasa directamente de la (8) del §\hyperlink{par.86}{86} a la
+(\hyperref[eq:v1-04:10]{10}). Conservamos la numeración de Poincaré.~(N.~del T.)}
 \begin{equation}
 \frac{d\varphi}{dr} = \frac{1}{a(a+b)}\,\frac{r}{\sin\theta}\,
 \frac{d\varphi}{d\theta}.
-\tag{10}
+\tag{10}\label{eq:v1-04:24}
 \end{equation}
 Esta igualdad nos muestra que $d\varphi/dr$ podrá volverse infinita en dos
 casos: 1.\textsuperscript{o} si $\sin\theta$ es muy pequeño; 2.\textsuperscript{o} si
@@ -845,7 +845,7 @@ miembros de la igualdad anterior, hallamos
 \]
 nueva igualdad que nos muestra que $d\theta/d\varphi$ es del mismo orden
 que $\theta$, y por tanto que $\delta$. Por consiguiente, $d\varphi/d\theta$
-es del orden de $1/\delta$, y $d\varphi/dr$, dado por la relación (10), es
+es del orden de $1/\delta$, y $d\varphi/dr$, dado por la relación (\hyperref[eq:v1-04:24]{10}), es
 del orden de $r/\delta^2$.
 
 Si el punto $P$ está a una distancia finita $r$ de la esfera, $d\varphi/dr$
@@ -868,7 +868,7 @@ finito, la región ocupada por las franjas de difracción es del mismo
 orden de magnitud que $\sqrt{\lambda}$. Sobre la esfera $S$ misma, esa
 región es del mismo orden de magnitud que $\lambda$.
 
-\noindent\textbf{91.} Examinemos el segundo caso, en el cual $d\varphi/dr$
+\noindent\anclapar{91}\textbf{91.} Examinemos el segundo caso, en el cual $d\varphi/dr$
 es una cantidad infinitamente grande; siendo infinito $d\theta/d\varphi$,
 $d\varphi/d\theta$ debe ser infinitamente pequeño. Si, pues, $r/\sin\theta$
 es una cantidad finita, será necesario, para que $d\varphi/dr$ sea del
@@ -906,13 +906,13 @@ $\sin\theta/r=\sin OMP/a$, y en el límite el ángulo $OMP$ es recto. Siendo
 finito $\sin\theta/r$, resultará aún, según lo que acabamos de ver, que
 los fenómenos no serán observables.
 
-\noindent\textbf{92.} Vamos a mostrar ahora que la condición de
+\noindent\anclapar{92}\textbf{92.} Vamos a mostrar ahora que la condición de
 transversalidad $\Theta_0=\xi_0'+\eta_0'+\zeta_0'=0$ se cumple para los
 puntos $P$ situados fuera de la esfera $S$, o sobre esa misma esfera.
 
 En efecto, $\Theta_0$ satisface la ecuación $\Delta\Theta_0+\alpha^2\Theta_0=0$.
 
-Tenemos, pues, fuera de la esfera $S$, según el §81,
+Tenemos, pues, fuera de la esfera $S$, según el §\hyperlink{par.81}{81},
 \[
 \Theta_0 = -\int \frac{\Theta_0}{4\pi}\,\frac{e^{i\alpha r}}{r}
 \left(i\alpha-\frac1r\right)\cos\psi\,d\omega +
@@ -933,11 +933,11 @@ las franjas; ahora bien, vimos que esa región es del orden de $\lambda$.
 Las integrales del segundo miembro son, pues, despreciables, y, por
 consiguiente, lo mismo ocurre con $\Theta_0$.
 
-En resumen, las integrales (4) satisfacen bien las condiciones A, B, C, D,
+En resumen, las integrales (\hyperref[eq:v1-04:19]{4}) satisfacen bien las condiciones A, B, C, D,
 y no puede haber iluminación anómala sino cuando el punto $P$ está muy
 próximo al borde de la sombra geométrica.
 
-\noindent\textbf{93. Simplificación de las expresiones $\xi_0,\eta_0,\zeta_0$.}
+\noindent\anclapar{93}\textbf{93. Simplificación de las expresiones $\xi_0,\eta_0,\zeta_0$.}
 — Vimos que, si el punto $Q$ está a una distancia finita de los bordes de
 una pantalla, la iluminación del punto $P$ es la misma que en la teoría de
 las sombras, y, en segundo lugar, que la iluminación se modifica si el
@@ -946,7 +946,7 @@ La iluminación de un punto no depende, pues, apenas más que de las
 porciones de la esfera vecinas al punto $Q$. Este punto se llama el
 \emph{polo} del punto $P$. Vamos a aprovechar esta observación para
 simplificar los valores de $\xi_0,\eta_0,\zeta_0$ dados por las
-integrales (4).
+integrales (\hyperref[eq:v1-04:19]{4}).
 
 Tomemos la primera de esas integrales,
 \[
@@ -966,7 +966,7 @@ tenemos
 \[
 \xi_0 = X_2\,i\alpha(1+\cos\psi)\int \frac{e^{i\alpha r}}{r}\,d\omega.
 \]
-Se sabe, por lo demás (§84), que $X_2=-\xi_1/4\pi$; por consiguiente,
+Se sabe, por lo demás (§\hyperlink{par.84}{84}), que $X_2=-\xi_1/4\pi$; por consiguiente,
 reemplazando, en la expresión de $\xi_0$, $X_2$ y $\cos\psi$ por los
 valores de esas cantidades en el polo $Q$, tendremos
 \[
@@ -985,7 +985,7 @@ y por último, mediante una última transformación,
 \int e^{i\alpha(r-b)}\,d\omega.
 \]
 
-\noindent\textbf{94.} Busquemos el valor de esta última integral. Tenemos,
+\noindent\anclapar{94}\textbf{94.} Busquemos el valor de esta última integral. Tenemos,
 en el triángulo $MOP$ (figura~\ref{fig:cap4-2}),
 $r^2=(a+b)^2+a^2-2a(a+b)\cos\theta$; y, como solo tenemos que considerar
 puntos vecinos del polo $Q$, para los cuales $\theta$ es muy pequeño,
@@ -1033,19 +1033,19 @@ $\alpha$ por ese valor,
 \begin{equation}
 \xi_0 = -\frac{ia\xi_1e^{i\alpha b}}{2(a+b)}
 \int e^{\frac{i\pi}{2}(u^2+v^2)}\,du\,dv.
-\tag{11}
+\tag{11}\label{eq:v1-04:25}
 \end{equation}
 
 \section{Intensidad luminosa en un punto}
 
-\noindent\textbf{95. Intensidad luminosa en un punto.} — Según lo dicho en
-el §76, la componente según el eje $x$ del desplazamiento de un punto $P$
+\noindent\anclapar{95}\textbf{95. Intensidad luminosa en un punto.} — Según lo dicho en
+el §\hyperlink{par.76}{76}, la componente según el eje $x$ del desplazamiento de un punto $P$
 situado fuera de la esfera $S$ es $\xi=$ parte real de $\xi_0e^{-i\alpha Vt}$,
-donde $\xi_0$ se reemplaza por la expresión (11) que acabamos de hallar.
+donde $\xi_0$ se reemplaza por la expresión (\hyperref[eq:v1-04:25]{11}) que acabamos de hallar.
 Tendríamos para las otras dos componentes las cantidades
 $\eta=$ parte real de $\eta_0e^{-i\alpha Vt}$,
 $\zeta=$ parte real de $\zeta_0e^{-i\alpha Vt}$, deduciéndose $\eta_0$ y
-$\zeta_0$ de $\xi_0$ al reemplazar, en la expresión (11), $\xi_1$ por
+$\zeta_0$ de $\xi_0$ al reemplazar, en la expresión (\hyperref[eq:v1-04:25]{11}), $\xi_1$ por
 $\eta_1$ o $\zeta_1$. La intensidad luminosa en el punto $P$ será, pues,
 proporcional a
 $\rho\!\left[\!\left(\dfrac{d\xi}{dt}\right)^2+\!
@@ -1060,18 +1060,18 @@ consiguiente, la intensidad es proporcional a la suma de los cuadrados de
 los módulos de las tres cantidades análogas a
 $\left(-i\alpha V\xi_0+\dfrac{d\xi_0}{dt}\right)$.
 
-Pero, en el valor (11) de $\xi_0$, la única cantidad que depende del
+Pero, en el valor (\hyperref[eq:v1-04:25]{11}) de $\xi_0$, la única cantidad que depende del
 tiempo es $\xi_1$, de modo que la intensidad es igual a la suma de los
 cuadrados de los módulos de tres cantidades, de las cuales la
 primera es\footnote{El original inicia aquí la tercera serie de numeración
-de ecuaciones del capítulo; las (1) a (7) de los §§95-99 no
-deben confundirse con las de los §§76-82 ni con las de los §§83-94.
+de ecuaciones del capítulo; las (1) a (7) de los §§\hyperlink{par.95}{95}-\hyperlink{par.99}{99} no
+deben confundirse con las de los §§\hyperlink{par.76}{76}-\hyperlink{par.82}{82} ni con las de los §§\hyperlink{par.83}{83}-\hyperlink{par.94}{94}.
 Conservamos la numeración de Poincaré.~(N.~del T.)}
 \begin{equation}
 \left(-i\alpha V\xi_1+\frac{d\xi_1}{dt}\right)
 \frac{ia\,e^{i\alpha b}}{2(a+b)}
 \int e^{\frac{i\pi}{2}(u^2+v^2)}\,du\,dv,
-\tag{1}
+\tag{1}\label{eq:v1-04:26}
 \end{equation}
 y de las cuales las otras dos se deducen de esta reemplazando $\xi_1$ por
 $\eta_1$ y $\zeta_1$.
@@ -1081,7 +1081,7 @@ considerar la intensidad relativa de los puntos situados en un mismo
 plano. Estando esos puntos siempre vecinos entre sí y a cierta distancia
 de la pantalla, podemos admitir que las distancias $b$ de cada uno de
 ellos a la esfera que contiene la pantalla son las mismas. De ello
-resulta que, en cada uno de los términos (1), cuya suma de cuadrados es
+resulta que, en cada uno de los términos (\hyperref[eq:v1-04:26]{1}), cuya suma de cuadrados es
 proporcional a la intensidad, el factor $\dfrac{ia\,e^{i\alpha b}}{2(a+b)}$
 es el mismo para esos puntos, si solo se considera luz homogénea. Además,
 como esos puntos se observan en el mismo instante y los valores de
@@ -1092,9 +1092,9 @@ los distintos puntos observados será, pues, proporcional, en el mismo
 instante, al cuadrado del módulo de la integral,
 \begin{equation}
 \int e^{\frac{i\pi}{2}(u^2+v^2)}\,du\,dv,
-\tag{2}
+\tag{2}\label{eq:v1-04:27}
 \end{equation}
-que aparece como factor en el término (1) y en los dos que de él se
+que aparece como factor en el término (\hyperref[eq:v1-04:26]{1}) y en los dos que de él se
 deducen. Nos bastará, pues, para hallar la intensidad luminosa en los
 diversos puntos del plano donde se hacen las observaciones, estudiar las
 variaciones del módulo de esta integral.
@@ -1102,7 +1102,7 @@ variaciones del módulo de esta integral.
 \section{Expresión de la integral en el caso de una rendija de bordes
 paralelos}
 
-\noindent\textbf{96. Expresión de la integral (2) en el caso de una
+\noindent\anclapar{96}\textbf{96. Expresión de la integral (\hyperref[eq:v1-04:27]{2}) en el caso de una
 rendija de bordes paralelos.} — Supondremos que uno de los ejes a los que
 corresponden los parámetros $u$ y $v$ sea paralelo a los bordes de la
 rendija; sea ese el eje de las $u$, por ejemplo. Si nos remitimos a la
@@ -1112,7 +1112,7 @@ $v$, se ve que $u$ es del orden de $\delta/\sqrt{\lambda}$. Teniendo la
 rendija una longitud, si no ilimitada, al menos muy grande respecto de las
 cantidades del orden de $\sqrt{\lambda}$, los valores de $u$ serán siempre
 muy grandes para los puntos que se observan. Por consiguiente, se pueden,
-en la integral (2), considerar como infinitos los límites de $u$.
+en la integral (\hyperref[eq:v1-04:27]{2}), considerar como infinitos los límites de $u$.
 Designaremos por $v_1$ y $v_2$ los límites de $v$, que tienen en general
 valores finitos, siendo pequeña la anchura de la rendija. Podemos poner
 esta integral, cuyos límites son constantes, bajo la forma
@@ -1131,12 +1131,12 @@ trigonométricas, en
 \int_{v_1}^{v_2} e^{\frac{i\pi}{2}v^2}\,dv =
 \int_{v_1}^{v_2}\cos\frac{\pi v^2}{2}\,dv +
 i\int_{v_1}^{v_2}\sin\frac{\pi v^2}{2}\,dv.
-\tag{3}
+\tag{3}\label{eq:v1-04:28}
 \end{equation}
 
 \section{Representación gráfica de la integral de Fresnel}
 
-\noindent\textbf{97. Representación gráfica de la integral (3).} — Las
+\noindent\anclapar{97}\textbf{97. Representación gráfica de la integral (\hyperref[eq:v1-04:28]{3}).} — Las
 dos integrales del segundo miembro son conocidas con el nombre de
 \emph{integrales de Fresnel}; vamos a estudiarlas. Para simplificar los
 cálculos, supondremos nulo el límite inferior de estas integrales; será
@@ -1169,7 +1169,7 @@ ese ángulo,\footnote{Poincaré designa este ángulo por $\alpha$; lo
 llamamos $\omega$ para no confundirlo con $\alpha=2\pi/\lambda$.~(N.~del T.)} tenemos
 \begin{equation}
 \omega = \frac{\pi}{2}v^2.
-\tag{4}
+\tag{4}\label{eq:v1-04:29}
 \end{equation}
 El radio de curvatura en un punto viene dado por
 $\dfrac{ds}{d\omega}=\dfrac{dv}{\pi v\,dv}=\dfrac{1}{\pi v}$; en el
@@ -1210,7 +1210,7 @@ para $v=\infty$, tenemos $x=\dfrac12$, $y=\dfrac12$.
 Tales son las coordenadas del punto asintótico $A$. Se obtendrá la parte
 de la curva correspondiente a valores negativos de $v$ por simetría.
 
-\noindent\textbf{98.} Para definir mejor la curva, podemos buscar cómo
+\noindent\anclapar{98}\textbf{98.} Para definir mejor la curva, podemos buscar cómo
 varía la distancia $AM$ del punto asintótico $A$ a un punto cualquiera $M$
 de la parte de la curva correspondiente a los valores positivos de $v$.
 
@@ -1234,14 +1234,14 @@ $M$ estarán, pues, dadas por la parte real y la parte imaginaria de la
 integral
 \begin{equation}
 J = \int_v^\infty e^{\frac{i\pi}{2}v^2}\,dv.
-\tag{5}
+\tag{5}\label{eq:v1-04:30}
 \end{equation}
 Vamos a buscar otra expresión de $J$. Para ello nos serviremos de nuevo
 de la integral $\displaystyle\int_0^\infty e^{-z^2}\,dz=\frac12\sqrt\pi$.
 Si ponemos $z=vw$, donde $v$ se supone positivo, tendremos,
 $\displaystyle\int_0^\infty e^{-v^2w^2}\,v\,dw=\frac12\sqrt\pi$.
 
-El producto de esta integral por la integral (5) dará
+El producto de esta integral por la integral (\hyperref[eq:v1-04:30]{5}) dará
 \[
 \int_v^\infty\!\int_0^\infty e^{v^2\left(\frac{i\pi}{2}-w^2\right)}
 v\,dv\,dw = \frac{J}{2}\sqrt\pi.
@@ -1270,12 +1270,12 @@ paralelamente a los ejes $ox$ y $oy$ son las partes real e imaginaria de
 \begin{equation}
 J = \frac{e^{\frac{i\pi}{2}v^2}}{\sqrt\pi}
 \int_0^\infty \frac{2e^{-v^2w^2}}{2w^2-i\pi}\,dw.
-\tag{6}
+\tag{6}\label{eq:v1-04:31}
 \end{equation}
 
-\noindent\textbf{99.} Si ahora hacemos girar los ejes alrededor del
+\noindent\anclapar{99}\textbf{99.} Si ahora hacemos girar los ejes alrededor del
 punto $M$ en un ángulo igual a $\dfrac{\pi}{2}v^2$, es decir, según la
-relación (4), en un ángulo igual al que forma la tangente a la curva en
+relación (\hyperref[eq:v1-04:29]{4}), en un ángulo igual al que forma la tangente a la curva en
 $M$ con el eje $ox$, tendremos un nuevo sistema de ejes formado por la
 tangente y la normal a la curva en el punto $M$. Designemos por $x'$ e
 $y'$ las coordenadas de un punto en este nuevo sistema, y por $x_1$ e
@@ -1302,10 +1302,10 @@ Esta última relación nos muestra que el imaginario $x'+iy'$ en el nuevo
 sistema de ejes es igual a su valor $x_1+iy_1$ en el antiguo, multiplicado
 por el factor $e^{-\frac{i\pi v^2}{2}}$. Ahora bien, para el punto
 asintótico $A$ se tiene $x_1+iy_1=J$; por consiguiente, tendremos
-$x'+iy'=Je^{-\frac{i\pi v^2}{2}}$, y la igualdad (6) nos muestra que
+$x'+iy'=Je^{-\frac{i\pi v^2}{2}}$, y la igualdad (\hyperref[eq:v1-04:31]{6}) nos muestra que
 \begin{equation}
 x'+iy' = \int_0^\infty \frac{2e^{-v^2w^2}}{\sqrt\pi\left(2w^2-i\pi\right)}\,dw.
-\tag{7}
+\tag{7}\label{eq:v1-04:32}
 \end{equation}
 Multiplicando los dos términos de la fracción colocada bajo el signo de
 integración por la cantidad imaginaria conjugada del denominador,
@@ -1334,7 +1334,7 @@ punto $A$ a la normal sería nula, lo cual no puede ser según lo anterior.
 Se puede ver que, para los puntos de la curva vecinos del punto $A$, la
 recta $AM$ es sensiblemente normal a la curva. Para esos puntos, $v$ es
 muy grande, y la exponencial $e^{-v^2w^2}$ es muy pequeña, a menos que
-$w$ no sea pequeño; se podrá, pues, en la integral (7), despreciar los
+$w$ no sea pequeño; se podrá, pues, en la integral (\hyperref[eq:v1-04:32]{7}), despreciar los
 elementos que no corresponden a un valor pequeño de $w$. Pero, si $w$ es
 pequeño, el denominador $2w^2-i\pi$ se reduce sensiblemente a $-i\pi$, de
 modo que el valor de $x'+iy'$ es aproximadamente
@@ -1350,8 +1350,8 @@ La forma de la curva queda entonces suficientemente bien determinada.
 
 \section{Difracción producida por una rendija estrecha}
 
-\noindent\textbf{100. Difracción producida por una rendija estrecha.} —
-Hemos visto en el §96 que la intensidad luminosa en un punto exterior es
+\noindent\anclapar{100}\textbf{100. Difracción producida por una rendija estrecha.} —
+Hemos visto en el §\hyperlink{par.96}{96} que la intensidad luminosa en un punto exterior es
 proporcional al cuadrado del módulo de la integral
 \[
 \int_{v_1}^{v_2} e^{\frac{i\pi}{2}v^2}\,dv.
@@ -1425,8 +1425,8 @@ muy complicada.
 
 \section{Difracción por el borde de una pantalla}
 
-\noindent\textbf{101. Difracción por el borde de una pantalla.} — En este
-caso, el límite $v_2$ de la integral (3) del §96 es infinito y la
+\noindent\anclapar{101}\textbf{101. Difracción por el borde de una pantalla.} — En este
+caso, el límite $v_2$ de la integral (\hyperref[eq:v1-04:28]{3}) del §\hyperlink{par.96}{96} es infinito y la
 intensidad luminosa en un punto $P$ es proporcional al cuadrado del
 módulo de
 \[
@@ -1517,14 +1517,14 @@ sombra geométrica.
 
 \section{Difracción por una pequeña pantalla circular}
 
-\noindent\textbf{102. Difracción por una pequeña pantalla circular.} —
+\noindent\anclapar{102}\textbf{102. Difracción por una pequeña pantalla circular.} —
 Supongamos que una pequeña pantalla circular ocupa una parte de la esfera
 $S$. Para obtener las variaciones de la intensidad luminosa en los
 distintos puntos de un plano situado a una distancia $b$ del centro de la
 pantalla, deberemos, como antes, estudiar las variaciones de la integral
 \begin{equation}
 \iint e^{\frac{i\pi}{2}(u^2+v^2)}\,du\,dv,
-\tag{1}
+\tag{1}\label{eq:v1-04:33}
 \end{equation}
 extendida a todos los puntos del plano tangente a la esfera en $Q$, que
 están fuera de la pantalla.\footnote{A partir de aquí, y durante el resto
@@ -1554,12 +1554,12 @@ de coordenadas en $\rho\,d\rho\,d\varphi$; por consiguiente, la integral
 que da la intensidad es
 \begin{equation}
 \int_a^\infty\int_0^{2\pi} e^{\frac{i\pi}{2}\rho^2}\,\rho\,d\rho\,d\varphi.
-\tag{2}
+\tag{2}\label{eq:v1-04:34}
 \end{equation}
 Integrando respecto de $\varphi$, se tiene
 \begin{equation}
 2\pi\int_a^\infty e^{\frac{i\pi}{2}\rho^2}\,\rho\,d\rho;
-\tag{3}
+\tag{3}\label{eq:v1-04:35}
 \end{equation}
 y haciendo la integración respecto de $\rho$, se obtiene
 \[
@@ -1569,7 +1569,7 @@ y haciendo la integración respecto de $\rho$, se obtiene
 Para el límite $\rho=\infty$, el valor de la exponencial imaginaria es
 indeterminado. Tomaremos para este valor cero, pues nuestras fórmulas
 solo se aplican al caso en que $\rho$ es pequeño, y los elementos de la
-integral (3) que corresponden a valores muy grandes de $\rho$ no deben
+integral (\hyperref[eq:v1-04:35]{3}) que corresponden a valores muy grandes de $\rho$ no deben
 considerarse. Tendremos, pues, simplemente,
 \[
 \iint e^{\frac{i\pi}{2}(u^2+v^2)}\,du\,dv = 2i\,e^{\frac{i\pi}{2}a^2}.
@@ -1585,7 +1585,7 @@ el centro de la sombra geométrica dada por una pequeña pantalla circular.
 
 \begin{notahistorica}
 Este es el célebre \emph{punto de Poisson} (también llamado punto de
-Arago), ya mencionado en el Capítulo III a propósito de la controversia
+Arago), ya mencionado en el \hyperref[cap:huygens]{Capítulo III} a propósito de la controversia
 entre Fresnel y Poisson sobre el principio de Huygens: una predicción que
 Poisson creía absurda y que Arago confirmó experimentalmente, en una de
 las demostraciones más contundentes de la naturaleza ondulatoria de la
@@ -1594,7 +1594,7 @@ luz.
 
 Se concibe fácilmente que este fenómeno no se produzca sino con una
 pequeña pantalla, pues, en caso contrario, nuestras fórmulas ya no son
-aplicables. En efecto, hemos visto (§95) que la intensidad en un punto
+aplicables. En efecto, hemos visto (§\hyperlink{par.95}{95}) que la intensidad en un punto
 depende de los valores de $\xi_1$ y de $\dfrac{d\xi_1}{dt}$ en los
 distintos puntos de la esfera $S$, valores que hemos supuesto constantes;
 lo cual no puede ser cierto sino si consideramos una porción muy pequeña
@@ -1602,8 +1602,8 @@ de la esfera $S$.
 
 \section{Difracción por una pequeña abertura circular}
 
-\noindent\textbf{103. Difracción por una pequeña abertura circular.} —
-En este caso, los límites de la integral (3) del párrafo precedente son
+\noindent\anclapar{103}\textbf{103. Difracción por una pequeña abertura circular.} —
+En este caso, los límites de la integral (\hyperref[eq:v1-04:35]{3}) del párrafo precedente son
 $0$ y $a$. Tenemos, pues, para la intensidad en un punto cuyo polo ocupa
 el centro de la abertura, una cantidad proporcional al módulo de
 \[
@@ -1618,7 +1618,7 @@ circulares.
 
 \section{Difracción en luz paralela}
 
-\noindent\textbf{104. Difracción en luz paralela.} — Un caso
+\noindent\anclapar{104}\textbf{104. Difracción en luz paralela.} — Un caso
 particularmente interesante de la difracción es aquel en que se observan
 los fenómenos a gran distancia de una pantalla colocada muy lejos de la
 fuente luminosa. Podremos entonces considerar el radio de la esfera que
@@ -1661,13 +1661,13 @@ esta integral
 llamando $r_0$ a la distancia del punto $P$ a un punto arbitrario $O$ del
 plano $Q$.
 
-\noindent\textbf{105.} Por las mismas consideraciones que las expuestas
-en el §95, llegaríamos a mostrar que la intensidad luminosa de los
+\noindent\anclapar{105}\textbf{105.} Por las mismas consideraciones que las expuestas
+en el §\hyperlink{par.95}{95}, llegaríamos a mostrar que la intensidad luminosa de los
 distintos puntos de un plano paralelo a $R$ es proporcional al cuadrado
 del módulo de la integral
 \begin{equation}
 \int e^{i\alpha(r-r_0)}\,d\omega.
-\tag{1}
+\tag{1}\label{eq:v1-04:36}
 \end{equation}
 Transformemos esta integral. Desde el punto $M$ bajemos sobre $OP$ la
 perpendicular $MM'$ y designemos por $P$ el ángulo $OPM$ y por $r$ la
@@ -1692,7 +1692,7 @@ y por consiguiente,
 \[
 r_0-r = lx+my.
 \]
-Llevando esta expresión de $r_0-r$ a la integral (1), se convierte en
+Llevando esta expresión de $r_0-r$ a la integral (\hyperref[eq:v1-04:36]{1}), se convierte en
 \[
 \int e^{-i\alpha(lx+my)}\,d\omega;
 \]
@@ -1700,13 +1700,13 @@ pero, como solo tenemos que considerar el cuadrado del módulo de esta
 integral, podemos tomar
 \begin{equation}
 \int e^{i\alpha(lx+my)}\,d\omega,
-\tag{2}
+\tag{2}\label{eq:v1-04:37}
 \end{equation}
 cuyo módulo es el mismo.
 
 \section{Franjas producidas por una abertura con centro de simetría}
 
-\noindent\textbf{106. Franjas producidas por una abertura con centro de
+\noindent\anclapar{106}\textbf{106. Franjas producidas por una abertura con centro de
 simetría.} — En general los mínimos de intensidad luminosa no son nulos,
 pues el módulo de nuestra integral solo podría anularse si la parte real
 y la parte imaginaria se anularan a la vez, lo que en general no ocurrirá;
@@ -1737,7 +1737,7 @@ intensidad son rigurosamente nulos.
 
 \section{Difracción por aberturas semejantes}
 
-\noindent\textbf{107. Difracción por aberturas semejantes.} — Designemos
+\noindent\anclapar{107}\textbf{107. Difracción por aberturas semejantes.} — Designemos
 por $\delta$ el ángulo de la dirección $OP$ (figura~\ref{fig:cap4-10}) con
 la perpendicular en $O$ al plano de la abertura. Vamos a mostrar que si
 reemplazamos esta abertura por una abertura semejante cuya razón de
@@ -1796,7 +1796,7 @@ inversa de las dimensiones de las aberturas.
 
 \section{Teorema de Bridge}
 
-\noindent\textbf{108. Teorema de Bridge.} —
+\noindent\anclapar{108}\textbf{108. Teorema de Bridge.} —
 
 \begin{enunciado}{Teorema de Bridge}
 Cuando una pantalla está perforada por varias aberturas idénticas y
@@ -1810,7 +1810,7 @@ La intensidad en un punto $P$ es proporcional al cuadrado del módulo de
 la integral
 \begin{equation}
 \int e^{i\alpha(lx+my)}\,d\omega,
-\tag{1}
+\tag{1}\label{eq:v1-04:38}
 \end{equation}
 extendida a todas las porciones iluminadas de la pantalla. Esta integral
 será la suma de integrales de la misma forma extendidas a la superficie
@@ -1819,14 +1819,14 @@ de manera semejante, si a un punto de coordenadas $x$ e $y$ de una de
 ellas corresponde un punto de coordenadas $x+a$ e $y+b$ de otra,
 tendremos todos los puntos de esta última dando a $x$ e $y$ todos los
 valores que estas cantidades pueden tomar en la primera abertura. Por
-consiguiente, el término de la integral (1) que corresponde a una
+consiguiente, el término de la integral (\hyperref[eq:v1-04:38]{1}) que corresponde a una
 abertura cualquiera es igual a
 \[
 \int e^{i\alpha(l(a+x)+m(b+y))}\,d\omega
 = e^{i\alpha(la+mb)}\int e^{i\alpha(lx+my)}\,d\omega,
 \]
 estando estas integrales extendidas a toda la superficie de una de las
-aberturas. La integral (1) tendrá, pues, por valor el producto
+aberturas. La integral (\hyperref[eq:v1-04:38]{1}) tendrá, pues, por valor el producto
 \[
 \left(1+e^{i\alpha(la+mb)}+\ldots\right)\int e^{i\alpha(lx+my)}\,d\omega,
 \]
@@ -1844,7 +1844,7 @@ Bridge queda, pues, demostrado.
 
 \section{Teorema de Babinet}
 
-\noindent\textbf{109. Teorema de Babinet.} —
+\noindent\anclapar{109}\textbf{109. Teorema de Babinet.} —
 
 \begin{enunciado}{Teorema de Babinet}
 Dos pantallas complementarias, es decir, tales que a los vacíos de una
@@ -1893,7 +1893,7 @@ valor. La intensidad luminosa es, pues, la misma en esos puntos.
 
 \section{Difracción por aberturas alargadas}
 
-\noindent\textbf{110. Difracción por aberturas alargadas.} — Supongamos
+\noindent\anclapar{110}\textbf{110. Difracción por aberturas alargadas.} — Supongamos
 que reemplazamos la abertura de una pantalla por otra obtenida
 multiplicando las ordenadas de cada punto de la primera por la misma
 cantidad $K$ sin cambiar las abscisas. En tal transformación un cuadrado
@@ -1971,7 +1971,7 @@ decir, en un plano perpendicular a la longitud de la rendija.
 
 \section{Difracción por una rendija o pantalla rectangular}
 
-\noindent\textbf{111. Difracción por una rendija o pantalla rectangular.}
+\noindent\anclapar{111}\textbf{111. Difracción por una rendija o pantalla rectangular.}
 — Designemos por $2a$ y $2b$ las dimensiones de la rendija. Para obtener
 la intensidad luminosa dada en un punto $P$ por esta abertura, debemos
 considerar la integral
@@ -1996,7 +1996,7 @@ Tendremos que buscar el módulo del producto
 Para simplificar nuestras expresiones, pongamos
 \begin{equation}
 \alpha l=u\qquad \alpha m=v;
-\tag{1}
+\tag{1}\label{eq:v1-04:39}
 \end{equation}
 tendremos
 \[
@@ -2021,13 +2021,13 @@ o también
 Tendremos, pues, para la intensidad luminosa, una cantidad proporcional a
 \begin{equation}
 \left(\frac{\sin au}{au}\right)^2 \times \left(\frac{\sin bv}{bv}\right)^2.
-\tag{2}
+\tag{2}\label{eq:v1-04:40}
 \end{equation}
 Esta intensidad se volverá nula cuando uno de los senos sea nulo, es
 decir, para
 \begin{equation}
 au=K\pi,\qquad\text{o}\qquad bv=K'\pi,
-\tag{3}
+\tag{3}\label{eq:v1-04:41}
 \end{equation}
 donde $K$ y $K'$ son enteros cualesquiera, pero que no pueden suponerse
 nulos. En efecto, para $K=0$ o $K'=0$, el valor de los dos factores
@@ -2040,13 +2040,13 @@ situado sobre el eje $oz$ (figura~\ref{fig:cap4-10}), es decir, sobre una
 perpendicular al plano de la rendija elevada por el centro de esta
 rendija. En todo punto de esta recta la intensidad es máxima.
 
-\noindent\textbf{112.} Los valores de $l$ y de $m$ que corresponden a los
+\noindent\anclapar{112}\textbf{112.} Los valores de $l$ y de $m$ que corresponden a los
 mínimos de intensidad se obtienen reemplazando en las ecuaciones de
-condición (3) $u$ y $v$ por sus valores (1); estos valores son
+condición (\hyperref[eq:v1-04:41]{3}) $u$ y $v$ por sus valores (\hyperref[eq:v1-04:39]{1}); estos valores son
 \[
 l=\frac{K\pi}{a\alpha},\qquad m=\frac{K'\pi}{b\alpha}.
 \]
-Hemos visto (§110) que si se toman en el plano donde se observan los
+Hemos visto (§\hyperlink{par.110}{110}) que si se toman en el plano donde se observan los
 fenómenos dos ejes paralelos a los ejes $x$ y $y$ y que se cortan sobre
 $oz$, las coordenadas $x_1$ e $y_1$ de un punto son proporcionales a $l$ y
 a $m$. Por consiguiente, los puntos cuya intensidad es nula están
@@ -2055,7 +2055,7 @@ equidistantes entre sí. El fenómeno tendrá, pues, el aspecto de una serie
 de mallas rectangulares luminosas, cuyo centro presenta un máximo de
 iluminación. Estos máximos decrecen muy rápidamente en cuanto nos
 alejamos de los ejes, es decir, en cuanto $u$ o $v$ aumenta, puesto que
-la expresión (2) a la cual es proporcional la intensidad contiene en el
+la expresión (\hyperref[eq:v1-04:40]{2}) a la cual es proporcional la intensidad contiene en el
 denominador el producto $u^2v^2$. Así, apenas se ve más que una cruz
 luminosa en la dirección de los ejes, formada por los puntos que
 corresponden a $K=0$ o $K'=0$.
@@ -2064,7 +2064,7 @@ El teorema de Babinet nos indica que se tendrá el mismo fenómeno tomando
 una pequeña pantalla rectangular.
 
 Si una de las dimensiones de la rendija tiene un tamaño considerable, no
-se tendrán, según el §110, fenómenos observables más que en el plano
+se tendrán, según el §\hyperlink{par.110}{110}, fenómenos observables más que en el plano
 perpendicular a la mayor dimensión de la rendija. Se verá una serie de
 bandas de intensidad nula separadas por bandas luminosas cuyo brillo
 decrece muy rápidamente a partir de la banda central. El cálculo muestra
@@ -2076,7 +2076,7 @@ Los mismos fenómenos se observarían con un hilo.
 \section{Caso de \texorpdfstring{$n$}{n} puntos luminosos irregularmente
 dispuestos en un plano}
 
-\noindent\textbf{113. Caso de $n$ puntos luminosos irregularmente
+\noindent\anclapar{113}\textbf{113. Caso de $n$ puntos luminosos irregularmente
 dispuestos en un plano.} — Llamando $a$ y $b$ a las coordenadas de uno
 cualquiera de estos puntos, que supondremos de la misma intensidad, la
 intensidad luminosa en un punto del espacio es proporcional al cuadrado
@@ -2107,9 +2107,9 @@ iluminante.
 
 \section{Caso de \texorpdfstring{$n$}{n} aberturas}
 
-\noindent\textbf{114. Caso de $n$ aberturas.} — Consideremos $n$ aberturas
+\noindent\anclapar{114}\textbf{114. Caso de $n$ aberturas.} — Consideremos $n$ aberturas
 iguales, dispuestas de manera semejante pero colocadas irregularmente en
-el plano. Según el teorema de Bridge (§108), la intensidad será el
+el plano. Según el teorema de Bridge (§\hyperlink{par.108}{108}), la intensidad será el
 producto de dos factores, uno proporcional a la intensidad dada por una
 sola rendija, y el otro proporcional a la intensidad dada por $n$ puntos
 colocados en el plano como lo están las aberturas. Cuando estas aberturas
@@ -2127,7 +2127,7 @@ hace la experiencia en luz homogénea.
 
 \section{Caso de dos puntos de igual intensidad}
 
-\noindent\textbf{115. Caso de dos puntos de igual intensidad.} — Tomemos
+\noindent\anclapar{115}\textbf{115. Caso de dos puntos de igual intensidad.} — Tomemos
 por eje de las $x$ una recta que pase por estos puntos, y por eje de las
 $y$ una perpendicular trazada por el medio de la distancia que separa los
 dos puntos. Las coordenadas de uno de los puntos serán $a$ y $0$, las del
@@ -2154,7 +2154,7 @@ u = \frac{K\pi}{a}.
 
 \section{Caso de dos aberturas o de dos pantallas circulares}
 
-\noindent\textbf{116. Caso de dos aberturas o de dos pantallas
+\noindent\anclapar{116}\textbf{116. Caso de dos aberturas o de dos pantallas
 circulares.} — Designando por $I$ la intensidad luminosa en un punto
 cuando se tiene una sola abertura, y por $2a$ la distancia de los centros
 de las dos aberturas, la intensidad dada por las dos aberturas será
@@ -2168,8 +2168,8 @@ rectilíneas.
 
 \section{Caso de dos rendijas rectangulares}
 
-\noindent\textbf{117. Caso de dos rendijas rectangulares.} — Según el
-§111, la intensidad resultante de una rendija de ancho $2b$ y cuya altura
+\noindent\anclapar{117}\textbf{117. Caso de dos rendijas rectangulares.} — Según el
+§\hyperlink{par.111}{111}, la intensidad resultante de una rendija de ancho $2b$ y cuya altura
 es relativamente grande es proporcional a
 \[
 \left(\frac{\sin bu}{bu}\right)^2.
@@ -2191,7 +2191,7 @@ estas últimas siempre se encontrará cierto número de las primeras.
 \section{Caso de \texorpdfstring{$n$}{n} puntos en línea recta y
 equidistantes}
 
-\noindent\textbf{118. Caso de $n$ puntos en línea recta y equidistantes.}
+\noindent\anclapar{118}\textbf{118. Caso de $n$ puntos en línea recta y equidistantes.}
 — Designemos por $2a$ la distancia de dos puntos consecutivos; tomemos
 por eje de las $x$ la recta que pasa por todos los puntos y por origen el
 primero de los puntos. Las abscisas serán
@@ -2202,7 +2202,7 @@ y la integral cuyo cuadrado del módulo es proporcional a la intensidad se
 convertirá en
 \begin{equation}
 1+e^{2iau}+e^{4iau}+\cdots+e^{2(n-1)iau}.
-\tag{1}
+\tag{1}\label{eq:v1-04:42}
 \end{equation}
 Los términos de esta suma forman una progresión geométrica cuya razón es
 $e^{2iau}$; el valor de esta suma es, pues,
@@ -2222,7 +2222,7 @@ expresión que se puede escribir
 La intensidad en un punto será proporcional al cuadrado de esta cantidad:
 \begin{equation}
 \frac{\sin^2 nau}{\sin^2 au}.
-\tag{2}
+\tag{2}\label{eq:v1-04:43}
 \end{equation}
 
 Estudiemos esta función. Es periódica, pues si aumentamos $u$ en
@@ -2243,13 +2243,13 @@ $K=0$; se tiene en este caso
 \frac{\sin^2 nau}{\sin^2 au} = \frac{n^2a^2u^2}{a^2u^2} = n^2.
 \]
 La intensidad es proporcional a $n^2$; es un máximo absoluto de esta
-intensidad, pues cada término de la suma (1) teniendo por módulo una
+intensidad, pues cada término de la suma (\hyperref[eq:v1-04:42]{1}) teniendo por módulo una
 cantidad a lo sumo igual a 1, el módulo de la suma es a lo sumo igual a
 $n$ y por consiguiente la intensidad tiene por valor máximo una cantidad
 proporcional a $n^2$. Llamaremos máximos principales a los que
 corresponden a una intensidad proporcional a $n^2$.
 
-Entre dos de estos máximos la función (2) se anula $n-1$ veces, y entre
+Entre dos de estos máximos la función (\hyperref[eq:v1-04:43]{2}) se anula $n-1$ veces, y entre
 dos ceros consecutivos pasa por un máximo al menos; tendremos, pues, al
 menos $n-2$ máximos secundarios. No puede además haber más, pues la
 función es un polinomio entero de grado $n-1$ en $\cos au$; su derivada
@@ -2279,17 +2279,17 @@ pequeño.
 
 \section{Redes de difracción}
 
-\noindent\textbf{119. Redes.} — En una red tenemos $n$ rendijas de igual
+\noindent\anclapar{119}\textbf{119. Redes.} — En una red tenemos $n$ rendijas de igual
 ancho $2b$, paralelas y colocadas a una distancia $2a$ unas de otras. El
 factor de intensidad de una sola rendija siendo
 \begin{equation}
 \frac{\sin^2 bu}{b^2u^2},
-\tag{1}
+\tag{1}\label{eq:v1-04:44}
 \end{equation}
 el de $n$ puntos equidistantes,
 \begin{equation}
 \frac{\sin^2 nau}{\sin^2 au},
-\tag{2}
+\tag{2}\label{eq:v1-04:45}
 \end{equation}
 la intensidad dada por la red será proporcional al producto de estos dos
 factores. Como las rendijas tienen una altura grande respecto de su
@@ -2298,14 +2298,14 @@ de las rendijas.
 
 Deberíamos, pues, observar los máximos debidos a los dos factores, pero
 como $n$ es generalmente muy grande, solo serán visibles los máximos
-principales debidos al factor (2). Para estos máximos, se tiene
+principales debidos al factor (\hyperref[eq:v1-04:45]{2}). Para estos máximos, se tiene
 \[
 u=\frac{K\pi}{a},
 \]
 y la intensidad es proporcional a
 \begin{equation}
 n^2\,\dfrac{\sin^2\dfrac{Kb\pi}{a}}{\dfrac{K^2\pi^2b^2}{a^2}}.
-\tag{3}
+\tag{3}\label{eq:v1-04:46}
 \end{equation}
 Esta cantidad, conteniendo $K^2$ en el denominador, los máximos
 principales disminuirán de intensidad a medida que nos alejemos de la
@@ -2340,7 +2340,7 @@ $a-b$ en $\sin\dfrac{Kb\pi}{a}$, obtenemos
 \sin\frac{K(a-b)\pi}{a} = \sin\left(K\pi-\frac{Kb\pi}{a}\right)
 = \pm\sin\frac{Kb\pi}{a}.
 \]
-Por consiguiente, la fórmula (3) se convierte en
+Por consiguiente, la fórmula (\hyperref[eq:v1-04:46]{3}) se convierte en
 \[
 n^2\,\dfrac{\sin^2\dfrac{bK\pi}{a}}{\dfrac{K^2\pi^2(a-b)^2}{a^2}}.
 \]
@@ -2349,7 +2349,7 @@ principales; resultado conforme al teorema de Babinet.
 
 \section{Fenómenos de difracción en luz blanca}
 
-\noindent\textbf{120. Fenómenos de difracción en luz blanca.} — En
+\noindent\anclapar{120}\textbf{120. Fenómenos de difracción en luz blanca.} — En
 nuestro estudio, siempre hemos supuesto $\lambda$ constante, es decir,
 que suponíamos la luz homogénea. Si operamos con luz blanca, la posición
 de los máximos de intensidad dependerá de $\lambda$; tendremos, pues,

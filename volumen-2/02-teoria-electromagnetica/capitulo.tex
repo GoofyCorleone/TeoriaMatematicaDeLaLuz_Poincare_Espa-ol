@@ -11,7 +11,7 @@ la teoría elástica}
 
 \section{Notación y ecuaciones de Maxwell}
 
-\noindent\textbf{12.} Emplearé en todo lo que sigue las notaciones de
+\noindent\anclapar{12}\textbf{12.} Emplearé en todo lo que sigue las notaciones de
 Maxwell, que recuerdo sucintamente, remitiendo para más detalles a la
 propia obra del sabio inglés y a mi tratado titulado \emph{Électricité et
 Optique}.
@@ -39,7 +39,7 @@ a corrientes alternativas semejantes, de igual período que las vibraciones
 del éter. Estos períodos son alrededor de $10^5$ veces más cortos que los
 de las corrientes observadas por Hertz.
 
-\noindent\textbf{13.} Maxwell admite que existen, no solo corrientes de
+\noindent\anclapar{13}\textbf{13.} Maxwell admite que existen, no solo corrientes de
 conducción como las que se propagan en los cuerpos buenos conductores,
 sino también corrientes de desplazamiento que se producen en los
 dieléctricos e incluso en el vacío.
@@ -55,12 +55,12 @@ de la corriente de inducción; $df/dt,dg/dt,dh/dt$ las de la corriente de
 desplazamiento. $f,g,h$ serán las componentes del desplazamiento eléctrico.
 
 En general:
-\begin{equation}
+\begin{equation}\label{eq:v2-02:1}
 u=p+\frac{df}{dt}\qquad v=q+\frac{dg}{dt}\qquad w=r+\frac{dh}{dt}
 \end{equation}
 
 Pero en los dieléctricos, como no hay conducción: $p=q=r=0$, y
-\begin{equation}
+\begin{equation}\label{eq:v2-02:2}
 u=\frac{df}{dt}\qquad v=\frac{dg}{dt}\qquad w=\frac{dh}{dt}
 \end{equation}
 
@@ -68,8 +68,8 @@ Las componentes de la corriente están ligadas a las componentes de la
 fuerza magnética por las relaciones:\footnote{En la segunda de estas
 relaciones el original imprime $4\pi u$; es una errata evidente por
 $4\pi v$, como muestran la permutación cíclica y la segunda de las
-ecuaciones~(7) del §14.~(N.~del T.)}
-\begin{equation}
+ecuaciones~(\hyperref[eq:v2-02:7]{7}) del §\hyperlink{par.14}{14}.~(N.~del T.)}
+\begin{equation}\label{eq:v2-02:3}
 4\pi u=\frac{d\gamma}{dy}-\frac{d\beta}{dz}\qquad
 4\pi v=\frac{d\alpha}{dz}-\frac{d\gamma}{dx}\qquad
 4\pi w=\frac{d\beta}{dx}-\frac{d\alpha}{dy}
@@ -77,7 +77,7 @@ ecuaciones~(7) del §14.~(N.~del T.)}
 
 La fuerza electromotriz que se ejerce en un punto cualquiera tiene por
 componentes $\mathrm{X},\mathrm{Y},\mathrm{Z}$.
-\begin{equation}
+\begin{equation}\label{eq:v2-02:4}
 \mathrm{X}=-\frac{d\mathrm{F}}{dt}-\frac{d\varphi}{dx}\qquad
 \mathrm{Y}=-\frac{d\mathrm{G}}{dt}-\frac{d\varphi}{dy}\qquad
 \mathrm{Z}=-\frac{d\mathrm{H}}{dt}-\frac{d\varphi}{dz}
@@ -99,7 +99,7 @@ relación:
 \]
 
 Se demuestra además que:
-\begin{equation}
+\begin{equation}\label{eq:v2-02:5}
 a=\mu\alpha=\frac{d\mathrm{H}}{dy}-\frac{d\mathrm{G}}{dz}\qquad
 b=\mu\beta=\frac{d\mathrm{F}}{dz}-\frac{d\mathrm{H}}{dx}\qquad
 c=\mu\gamma=\frac{d\mathrm{G}}{dx}-\frac{d\mathrm{F}}{dy}
@@ -122,7 +122,7 @@ desplazamiento es, pues, proporcional a $d\mathrm{X}/dt$; esto explica su
 corta duración, pues se anula tan pronto como la fuerza electromotriz se
 vuelve constante.
 
-Diferenciemos la primera de las ecuaciones (5) respecto de $t$.
+Diferenciemos la primera de las ecuaciones (\hyperref[eq:v2-02:5]{5}) respecto de $t$.
 \[
 \mu\frac{d\alpha}{dt}=\frac{d^2\mathrm{H}}{dy\,dt}-\frac{d^2\mathrm{G}}{dz\,dt};
 \]
@@ -135,7 +135,7 @@ por otra parte:
 \]
 
 Sumemos estas tres ecuaciones miembro a miembro, resulta:
-\begin{equation}
+\begin{equation}\label{eq:v2-02:6}
 \mu\frac{d\alpha}{dt}=-\left(\frac{d\mathrm{Z}}{dy}-\frac{d\mathrm{Y}}{dz}\right)\qquad
 \mu\frac{d\beta}{dt}=-\left(\frac{d\mathrm{X}}{dz}-\frac{d\mathrm{Z}}{dx}\right)\qquad
 \mu\frac{d\gamma}{dt}=-\left(\frac{d\mathrm{Y}}{dx}-\frac{d\mathrm{X}}{dy}\right)
@@ -144,7 +144,7 @@ siendo las dos últimas ecuaciones obtenidas por permutación.
 
 \section{Ecuaciones de Hertz}
 
-\noindent\textbf{14.} Es posible hallar todavía una forma de ecuaciones más
+\noindent\anclapar{14}\textbf{14.} Es posible hallar todavía una forma de ecuaciones más
 apropiada para la comparación que tenemos en vista.
 
 Habíamos puesto:
@@ -156,7 +156,7 @@ con:
 u=p+\frac{df}{dt}\qquad\text{y}\qquad 4\pi f=\mathrm{K}\mathrm{X}.
 \]
 Se deduce:
-\begin{equation}
+\begin{equation}\label{eq:v2-02:7}
 4\pi u=\mathrm{K}\frac{d\mathrm{X}}{dt}=\frac{d\gamma}{dy}-\frac{d\beta}{dz}\qquad
 \mathrm{K}\frac{d\mathrm{Y}}{dt}=\frac{d\alpha}{dz}-\frac{d\gamma}{dx}\qquad
 \mathrm{K}\frac{d\mathrm{Z}}{dt}=\frac{d\beta}{dx}-\frac{d\alpha}{dy}
@@ -170,34 +170,34 @@ $(\alpha,\beta,\gamma)$.
 Habíamos encontrado en la teoría elástica las ecuaciones:
 \begin{equation}
 \frac{1}{\mu}\frac{du}{dt}=\frac{d\zeta}{dy}-\frac{d\eta}{dz},\quad\text{etc.}
-\tag{IV}
+\tag{IV}\label{eq:v2-02:8}
 \end{equation}
 \begin{equation}
 \rho\frac{d\xi}{dt}=-\left(\frac{dw}{dy}-\frac{dv}{dz}\right),\quad\text{etc.}
-\tag{V}
+\tag{V}\label{eq:v2-02:9}
 \end{equation}
 
 La analogía de forma de los dos sistemas es evidente, solo que no hay que
 compararlos directamente, porque la expresión de la energía no se
 presenta bajo la misma forma. Así pues, para hacer esta comparación,
-modificaremos las ecuaciones (IV) y (V) de la manera siguiente.
+modificaremos las ecuaciones (\hyperref[eq:v2-02:8]{IV}) y (\hyperref[eq:v2-02:9]{V}) de la manera siguiente.
 
 Pongamos:
 \[
 \xi'=\frac{d\xi}{dt},\;\ldots,\;\text{etc.}\qquad u'=\frac{du}{dt},\;\ldots,\;\text{etc.}
 \]
 
-Diferenciemos las ecuaciones (IV) respecto del tiempo; resulta:
+Diferenciemos las ecuaciones (\hyperref[eq:v2-02:8]{IV}) respecto del tiempo; resulta:
 \begin{equation}
 \frac{1}{\mu}\frac{du'}{dt}=\frac{d\zeta'}{dy}-\frac{d\eta'}{dz}\qquad
 \frac{1}{\mu}\frac{dv'}{dt}=\frac{d\xi'}{dz}-\frac{d\zeta'}{dx}\qquad
 \frac{1}{\mu}\frac{dw'}{dt}=\frac{d\eta'}{dx}-\frac{d\xi'}{dy}
-\tag{8}
+\tag{8}\label{eq:v2-02:10}
 \end{equation}
 
 \section{Comparación de estas ecuaciones con las de la teoría elástica}
 
-\noindent\textbf{15.} Estas ecuaciones pueden compararse con las de la
+\noindent\anclapar{15}\textbf{15.} Estas ecuaciones pueden compararse con las de la
 teoría electromagnética de dos maneras:
 
 \emph{Primer modo de comparación.} — Se puede pasar del sistema
@@ -222,7 +222,7 @@ razones, a admitir que, en una oscilación luminosa o en una oscilación
 hertziana, la fuerza eléctrica es perpendicular al plano de polarización,
 mientras que la fuerza magnética es paralela a ese plano.
 
-\noindent\textbf{16.} La teoría electromagnética está fundada en
+\noindent\anclapar{16}\textbf{16.} La teoría electromagnética está fundada en
 experiencias bastante seguras para conservar su lugar; son las teorías
 elásticas las que deben conciliarse con ella y no ser más que una
 traducción suya.
@@ -238,7 +238,7 @@ el coeficiente de elasticidad del éter sería constante.
 
 \emph{Esta interpretación es la de Fresnel.}
 
-\noindent\textbf{17.} En el segundo modo, $\xi',\eta',\zeta'$ corresponden
+\noindent\anclapar{17}\textbf{17.} En el segundo modo, $\xi',\eta',\zeta'$ corresponden
 a $(\alpha,\beta,\gamma)$, es decir que la velocidad corresponde a la
 fuerza magnética, que es paralela al plano de polarización: el
 desplazamiento del éter sería, pues, también paralelo al plano de
@@ -246,7 +246,7 @@ polarización; $1/\mu$ corresponde a $\mathrm{K}$ y sería variable como
 él; $\rho$ corresponde a $\mu$ y sería, pues, constante:\footnote{El
 original dice «$1/\mu$ correspond à K et serait variable comme; lui $a$
 correspond à $1/\mu$ et serait donc constant», frase desordenada por una
-errata de composición: según el segundo modo de comparación (§15),
+errata de composición: según el segundo modo de comparación (§\hyperlink{par.15}{15}),
 $\mathrm{K}$ se cambia en $1/\mu$ y la permeabilidad magnética $\mu$ en
 $\rho$, de modo que debe leerse «comme lui; $\rho$ correspond à $\mu$»,
 como exige además la conclusión que sigue (densidad del éter
@@ -255,13 +255,13 @@ elasticidad variable.
 
 \emph{Esta interpretación es la de Neumann.}
 
-\noindent\textbf{18.} Vamos a comparar en particular la expresión de la
+\noindent\anclapar{18}\textbf{18.} Vamos a comparar en particular la expresión de la
 energía dada por la teoría de Fresnel y la que da la teoría
 electromagnética.
 
 Según Fresnel, la energía se compone de la energía cinética,\footnote{Las
 cantidades $\xi_1,\eta_1,\zeta_1$, que el original no define aquí, son las
-componentes de la velocidad, designadas en el §14 por
+componentes de la velocidad, designadas en el §\hyperlink{par.14}{14} por
 $\xi',\eta',\zeta'$.~(N.~del T.)}
 \[
 \int\frac{1}{2}(\xi_1^2+\eta_1^2+\zeta_1^2)\,d\tau,
@@ -271,7 +271,7 @@ y de la energía potencial $\int\mathrm{W}\,d\tau$, poniendo:
 \mathrm{W}=\alpha_1^2+\alpha_2^2+\alpha_3^2+\frac{\beta_1^2}{2}
 +\frac{\beta_2^2}{2}+\frac{\beta_3^2}{2}-\theta^2,
 \]
-aplicando al caso actual la fórmula dada en el §3 y
+aplicando al caso actual la fórmula dada en el §\hyperlink{par.3}{3} y
 observando que:
 \[
 \mu=1\quad\text{y}\quad \lambda+2\mu=0,\;\text{o}\;\lambda=-2,
@@ -396,7 +396,7 @@ dificultades.
 
 \section{Propagación de las ondas planas}
 
-\noindent\textbf{19. Propagación de las ondas planas.} — Consideremos una
+\noindent\anclapar{19}\textbf{19. Propagación de las ondas planas.} — Consideremos una
 onda que se propaga hacia los $z$ positivos, siendo el desplazamiento
 paralelo a $\mathrm{O}x$ (onda transversal): en este caso:
 \[
@@ -451,7 +451,7 @@ perturbada.}
 \label{fig:vol2-cap2-1}
 \end{figure}
 
-\noindent\textbf{20.} Esta regla es todavía aplicable a una serie de
+\noindent\anclapar{20}\textbf{20.} Esta regla es todavía aplicable a una serie de
 corrientes paralelas a $\mathrm{O}x$, como en el caso que nos ocupa.
 
 Sea un punto $m$ exterior a los dos planos (figura~\ref{fig:vol2-cap2-1}):

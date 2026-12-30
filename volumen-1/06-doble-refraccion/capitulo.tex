@@ -9,7 +9,7 @@
 \chapter{Doble refracción}
 \label{cap:doble-refraccion}
 
-\noindent\textbf{144.} El fenómeno de la doble refracción, observado por
+\noindent\anclapar{144}\textbf{144.} El fenómeno de la doble refracción, observado por
 primera vez hacia mediados del siglo~\textsc{xvii} en el espato de
 Islandia, fue reconocido después en todas las sustancias cristalizadas que
 no pertenecen al sistema cúbico. Biot, que estudió muy particularmente la
@@ -47,23 +47,23 @@ del \emph{elipsoide de polarización}.
 
 \section{Transformación de las ecuaciones del movimiento}
 
-\noindent\textbf{145. Transformación de las ecuaciones del movimiento.} —
+\noindent\anclapar{145}\textbf{145. Transformación de las ecuaciones del movimiento.} —
 Mediante una elección conveniente de la unidad de masa, la densidad $\rho$
 de una molécula de un medio elástico puede hacerse igual a $1$. En estas
 condiciones, las ecuaciones generales del movimiento establecidas en el
-§32 se convierten en
+§\hyperlink{par.32}{32} se convierten en
 \begin{gather}
 \frac{d^2\xi}{dt^2}=-\sum\frac{d}{dx}\cdot\frac{d\mathrm{W}_2}{d\xi'_x},\notag\\
 \frac{d^2\eta}{dt^2}=-\sum\frac{d}{dx}\cdot\frac{d\mathrm{W}_2}{d\eta'_x},\notag\\
 \frac{d^2\zeta}{dt^2}=-\sum\frac{d}{dx}\cdot\frac{d\mathrm{W}_2}{d\zeta'_x}.
-\tag{1}
+\tag{1}\label{eq:v1-06:1}
 \end{gather}
 
 Busquemos satisfacer estas ecuaciones mediante valores de $\xi,\eta,\zeta$
 de la forma
 \begin{equation}
 \xi=A e^{P},\qquad \eta=Be^{P},\qquad \zeta=Ce^{P},
-\tag{2}
+\tag{2}\label{eq:v1-06:2}
 \end{equation}
 donde se tiene
 \[
@@ -72,7 +72,7 @@ P=\frac{2i\pi}{\lambda}(\alpha x+\beta y+\gamma z - Vt).
 Tendremos así un movimiento que se propaga por ondas planas normales a la
 recta que tiene por cosenos directores $\alpha,\beta,\gamma$. Reemplazando
 en las ecuaciones del movimiento las derivadas parciales de
-$\xi,\eta,\zeta$ por sus valores tomados de las igualdades (2),
+$\xi,\eta,\zeta$ por sus valores tomados de las igualdades (\hyperref[eq:v1-06:2]{2}),
 obtendremos tres ecuaciones de condición entre las cantidades $A,B,C$ y la
 velocidad de propagación $V$ del movimiento. Es posible dar a estas
 ecuaciones una forma simple.
@@ -96,7 +96,7 @@ respecto de $\alpha,\beta,\gamma$.
 Derivando respecto de $A$ esta función $\mathrm{W}_2$, obtendremos
 \begin{equation}
 \frac{d\mathrm{W}_2}{dA}=-\frac{1}{2}\left(\frac{2i\pi}{\lambda}\right)^2 e^{2P}\frac{d\Pi}{dA}.
-\tag{3}
+\tag{3}\label{eq:v1-06:3}
 \end{equation}
 Por lo demás, la derivada de $\mathrm{W}_2$ respecto de $A$ puede escribirse
 \[
@@ -107,19 +107,19 @@ diversas derivadas parciales de $\xi,\eta,\zeta$ por sus valores, tendremos
 \[
 \frac{d\mathrm{W}_2}{dA}=\frac{2i\pi}{\lambda}\,e^{P}\sum\alpha\,\frac{d\mathrm{W}_2}{d\xi'_x}.
 \]
-Igualando este valor de $\dfrac{d\mathrm{W}_2}{dA}$ al valor (3), y suprimiendo el
+Igualando este valor de $\dfrac{d\mathrm{W}_2}{dA}$ al valor (\hyperref[eq:v1-06:3]{3}), y suprimiendo el
 factor $\frac{2i\pi}{\lambda}e^{P}$ común a los dos miembros de la
 igualdad obtenida, quedará
 \begin{equation}
 \sum\alpha\,\frac{d\mathrm{W}_2}{d\xi'_x}=-\frac{1}{2}\,\frac{2i\pi}{\lambda}\,e^{P}\,\frac{d\Pi}{dA}.
-\tag{4}
+\tag{4}\label{eq:v1-06:4}
 \end{equation}
 
 De esta igualdad vamos a deducir una nueva expresión del segundo miembro
-de las ecuaciones (1) del movimiento. La derivada $\dfrac{d\mathrm{W}_2}{d\xi'_x}$
+de las ecuaciones (\hyperref[eq:v1-06:1]{1}) del movimiento. La derivada $\dfrac{d\mathrm{W}_2}{d\xi'_x}$
 es una función homogénea y lineal respecto de las derivadas parciales de
 las $\xi$; si entonces reemplazamos ahí estas derivadas parciales por sus
-valores tomados de las relaciones (2), tendremos en factor la cantidad
+valores tomados de las relaciones (\hyperref[eq:v1-06:2]{2}), tendremos en factor la cantidad
 $\frac{2i\pi}{\lambda}e^{P}$. Podemos entonces poner
 \[
 \frac{d\mathrm{W}_2}{d\xi'_x}=\frac{2i\pi}{\lambda}\,e^{P}\,\varphi,
@@ -140,12 +140,12 @@ y por consiguiente
 \sum\frac{d}{dx}\cdot\frac{d\mathrm{W}_2}{d\xi'_x}=\frac{2i\pi}{\lambda}\sum\alpha\,\frac{d\mathrm{W}_2}{d\xi'_x}.
 \]
 Reemplazando en el segundo miembro de esta expresión la cantidad colocada
-bajo el signo $\sum$ por su valor (4), obtenemos
+bajo el signo $\sum$ por su valor (\hyperref[eq:v1-06:4]{4}), obtenemos
 \[
 \sum\frac{d}{dx}\cdot\frac{d\mathrm{W}_2}{d\xi'_x}=-\frac{1}{2}\left(\frac{2i\pi}{\lambda}\right)^2 e^{P}\,\frac{d\Pi}{dA};
 \]
 esto es, salvo el signo, el valor del segundo miembro de la primera de las
-ecuaciones (1). Por otro lado, la primera de las igualdades (2) nos da
+ecuaciones (\hyperref[eq:v1-06:1]{1}). Por otro lado, la primera de las igualdades (\hyperref[eq:v1-06:2]{2}) nos da
 \[
 \frac{d^2\xi}{dt^2}=Ae^{P}V^2\left(\frac{2i\pi}{\lambda}\right)^2;
 \]
@@ -159,12 +159,12 @@ o,
 AV^2=\frac{1}{2}\,\frac{d\Pi}{dA}.
 \]
 Las otras dos ecuaciones del movimiento nos darían ecuaciones análogas;
-por consiguiente las ecuaciones (1) pueden ser reemplazadas por el grupo
+por consiguiente las ecuaciones (\hyperref[eq:v1-06:1]{1}) pueden ser reemplazadas por el grupo
 \begin{equation}
 AV^2=\frac{1}{2}\frac{d\Pi}{dA},\qquad
 BV^2=\frac{1}{2}\frac{d\Pi}{dB},\qquad
 CV^2=\frac{1}{2}\frac{d\Pi}{dC}.
-\tag{5}
+\tag{5}\label{eq:v1-06:5}
 \end{equation}
 
 Se podría resolver analíticamente el sistema de las tres ecuaciones
@@ -176,7 +176,7 @@ adoptaremos.
 
 \section{Elipsoide de polarización}
 
-\noindent\textbf{146. Elipsoide de polarización.} — Si consideramos
+\noindent\anclapar{146}\textbf{146. Elipsoide de polarización.} — Si consideramos
 $A,B,C$ como las coordenadas de un punto, la ecuación cuyo primer miembro
 es homogéneo y de segundo grado respecto de $A,B,C$,
 \[
@@ -193,25 +193,25 @@ coordenadas de ese punto, $A,B,C$ deberán satisfacer las ecuaciones
 AS=\frac{1}{2}\frac{d\Pi}{dA},\qquad
 BS=\frac{1}{2}\frac{d\Pi}{dB},\qquad
 CS=\frac{1}{2}\frac{d\Pi}{dC}.
-\tag{6}
+\tag{6}\label{eq:v1-06:6}
 \end{equation}
 
 La eliminación de $A,B,C$ entre estas tres ecuaciones, que son lineales y
 homogéneas respecto de estas cantidades, conduce, como se sabe, a una
 ecuación en $S$ de tercer grado. A cada una de las raíces de esta ecuación
 corresponde un sistema de valores de $A,B,C$, obtenido llevando el valor
-de $S$ a las ecuaciones (6). Ahora bien, estas ecuaciones no difieren de
-las ecuaciones (5) más que en que $V^2$ ha sido reemplazado por
+de $S$ a las ecuaciones (\hyperref[eq:v1-06:6]{6}). Ahora bien, estas ecuaciones no difieren de
+las ecuaciones (\hyperref[eq:v1-06:5]{5}) más que en que $V^2$ ha sido reemplazado por
 $S$. Por consiguiente, la
-resolución de las ecuaciones (5) nos conduciría a tres valores de $V$ y a
+resolución de las ecuaciones (\hyperref[eq:v1-06:5]{5}) nos conduciría a tres valores de $V$ y a
 tres sistemas de valores de $A,B,C$. Llevando estos valores a las
-igualdades (2), obtendríamos tres sistemas de valores de $\xi,\eta,\zeta$
+igualdades (\hyperref[eq:v1-06:2]{2}), obtendríamos tres sistemas de valores de $\xi,\eta,\zeta$
 satisfaciendo las ecuaciones del movimiento.
 
 Los valores de $\xi,\eta,\zeta$ así obtenidos corresponden a tres
 direcciones de desplazamientos cuyos cosenos directores son
 proporcionales a $\xi,\eta,\zeta$, y por consiguiente a los tres sistemas
-de valores de $A,B,C$. Estos valores, soluciones de las ecuaciones (6),
+de valores de $A,B,C$. Estos valores, soluciones de las ecuaciones (\hyperref[eq:v1-06:6]{6}),
 son proporcionales a los cosenos directores de los ejes del elipsoide de
 polarización: por consiguiente, las direcciones correspondientes de los
 desplazamientos son perpendiculares entre sí.
@@ -220,7 +220,7 @@ En resumen, \emph{la vibración es paralela a uno de los ejes del elipsoide
 de polarización, y la velocidad de propagación $V=\sqrt{S}$ es
 inversamente proporcional a la longitud de ese eje.}
 
-\noindent\textbf{147.} De lo que precede resulta que, para que una onda
+\noindent\anclapar{147}\textbf{147.} De lo que precede resulta que, para que una onda
 plana se propague en un medio elástico anisótropo, permaneciendo plana y
 perpendicular a la misma dirección $\alpha,\beta,\gamma$, es necesario que
 los desplazamientos de las moléculas del plano de la onda sean paralelos a
@@ -265,19 +265,19 @@ Por el estudio de las diversas teorías de la doble refracción, veremos que
 estas hipótesis fundamentales, completadas a veces por hipótesis
 secundarias, permiten explicar el fenómeno de la doble refracción.
 
-\noindent\textbf{148.} En los medios isótropos, la refracción de la luz no
+\noindent\anclapar{148}\textbf{148.} En los medios isótropos, la refracción de la luz no
 da lugar más que a un solo rayo refractado; busquemos en qué se convierte,
 en este caso particular, el elipsoide de polarización.
 
-Hemos visto (§24) que en los medios isótropos la función $\mathrm{W}_2$ se reduce a
+Hemos visto (§\hyperlink{par.24}{24}) que en los medios isótropos la función $\mathrm{W}_2$ se reduce a
 \[
 \mathrm{W}_2=\lambda\mathrm{K}+\mu\mathrm{H}+\nu\Theta^2.
 \]
-El polinomio $\mathrm{K}$, desapareciendo de las ecuaciones del movimiento (§33),
+El polinomio $\mathrm{K}$, desapareciendo de las ecuaciones del movimiento (§\hyperlink{par.33}{33}),
 podemos, sin cambiar los resultados, suponer que $\mathrm{K}$ no entra en la
 expresión de $\mathrm{W}_2$. Admitamos entonces que se tenga $\lambda=0$ y que,
 además, para tener en cuenta la transversalidad de las vibraciones, $\mu$
-y $\nu$ estén ligadas (§46) por la relación
+y $\nu$ estén ligadas (§\hyperlink{par.46}{46}) por la relación
 \[
 \mu+\nu=0.
 \]
@@ -314,7 +314,7 @@ experiencia.
 
 \section{Teoría de Fresnel}
 
-\noindent\textbf{149.} Convencido, por el estudio de los fenómenos de
+\noindent\anclapar{149}\textbf{149.} Convencido, por el estudio de los fenómenos de
 interferencia de la luz polarizada, de la transversalidad de las
 vibraciones luminosas en el aire, Fresnel intentó, apoyándose en este
 resultado experimental, explicar los fenómenos de doble refracción
@@ -339,7 +339,7 @@ del gran físico.
 
 \subsection{Explicación mecánica de la doble refracción}
 
-\noindent\textbf{150. Explicación mecánica de la doble refracción.} — Si
+\noindent\anclapar{150}\textbf{150. Explicación mecánica de la doble refracción.} — Si
 se imprimen a una molécula de un medio elástico desplazamientos iguales en
 todas las direcciones, cada uno de ellos da origen a una fuerza elástica
 inversamente proporcional a la raíz cuadrada del radio vector, dirigido
@@ -391,7 +391,7 @@ uniaxes.
 
 \subsection{Hipótesis de Fresnel}
 
-\noindent\textbf{151. Hipótesis de Fresnel.} — Tal es, en resumen, la
+\noindent\anclapar{151}\textbf{151. Hipótesis de Fresnel.} — Tal es, en resumen, la
 teoría de Fresnel. Es, en todos los puntos, conforme a las leyes
 experimentales; pero vemos que reposa en dos hipótesis que exigen ser
 examinadas más de cerca. Estas dos hipótesis pueden enunciarse así:
@@ -420,7 +420,7 @@ Este elipsoide fijo de polarización no es otra cosa, como lo veremos más
 adelante, que el elipsoide de elasticidad de Fresnel.
 
 En cuanto a la segunda, es una consecuencia inmediata de la
-incompresibilidad del éter. Ya hemos dicho (§48) que, en sus cálculos,
+incompresibilidad del éter. Ya hemos dicho (§\hyperlink{par.48}{48}) que, en sus cálculos,
 Fresnel admitía, a menudo implícitamente, ya que la resistencia del éter a
 la compresión era nula, ya que era infinita. En este curso nos hemos
 situado, hasta ahora, en la primera hipótesis; busquemos ahora cuáles son
@@ -430,7 +430,7 @@ es incompresible.
 
 \subsection{Ecuaciones del movimiento en un medio incompresible}
 
-\noindent\textbf{152. Ecuaciones del movimiento en un medio incompresible.}
+\noindent\anclapar{152}\textbf{152. Ecuaciones del movimiento en un medio incompresible.}
 — La incompresibilidad impuesta al éter supone ligaduras entre sus
 diversas moléculas; debemos, pues, aplicar la teoría de los sistemas
 materiales con ligaduras.
@@ -449,7 +449,7 @@ que, para una elección conveniente de la función arbitraria $\Lambda$,
 debe quedar satisfecha idénticamente, cualesquiera que sean los
 desplazamientos virtuales $\delta\xi,\delta\eta,\delta\zeta$. Se puede
 entonces suponer que se tiene $\delta\eta=\delta\zeta=0$. En este caso,
-$\delta \mathrm{U}$ puede, como ya vimos (§29), ser reemplazado por la suma
+$\delta \mathrm{U}$ puede, como ya vimos (§\hyperlink{par.29}{29}), ser reemplazado por la suma
 \[
 \delta \mathrm{U}=\int \mathrm{P}_x\,\delta\xi\,d\omega+\int\delta \mathrm{W}\,d\tau,
 \]
@@ -462,10 +462,10 @@ tiene $\Theta=\xi'_x+\eta'_y+\zeta'_z$, se convierte entonces en
 \int \mathrm{P}_x\,\delta\xi\,d\omega+\int\delta \mathrm{W}\,d\tau
 -\int\rho\,\frac{d^2\xi}{dt^2}\,\delta\xi\,d\tau
 +\int\Lambda\,\delta\xi'_x\,d\tau=0.
-\tag{1}
+\tag{1}\label{eq:v1-06:7}
 \end{equation}
 
-Deberemos, como lo hicimos en el §30, transformar las
+Deberemos, como lo hicimos en el §\hyperlink{par.30}{30}, transformar las
 integrales del primer miembro de manera que no contengan más términos en
 $\delta\xi'_x$. En esta transformación obtendremos integrales dobles
 extendidas a la superficie $S$ e integrales triples extendidas al volumen
@@ -494,7 +494,7 @@ o, puesto que, según nuestras convenciones, la integral doble es nula,
 \[
 \int\Lambda\,\delta\xi'_x\,d\tau=-\int\frac{d\Lambda}{dx}\,\delta\xi\,d\tau.
 \]
-Por consiguiente, la ecuación (1) puede escribirse
+Por consiguiente, la ecuación (\hyperref[eq:v1-06:7]{1}) puede escribirse
 \[
 \int\delta\xi\,d\tau\sum\frac{d}{dx}\frac{d\mathrm{W}}{d\xi'_x}
 +\int\rho\,\frac{d^2\xi}{dt^2}\,\delta\xi\,d\tau
@@ -508,7 +508,7 @@ o
 Puesto que debe quedar satisfecha cualquiera que sea $\delta\xi$, el
 coeficiente de esta cantidad en el elemento diferencial debe ser nulo. Se
 tiene así una de las ecuaciones del movimiento. Si hacemos $\rho=1$ y si
-observamos que ya hemos hallado (§32) la igualdad
+observamos que ya hemos hallado (§\hyperlink{par.32}{32}) la igualdad
 \[
 \sum\frac{d}{dx}\frac{d\mathrm{W}}{d\xi'_x}=\sum\frac{d}{dx}\frac{d\mathrm{W}_2}{d\xi'_x},
 \]
@@ -516,12 +516,12 @@ tendremos, para las ecuaciones del movimiento,
 \begin{equation}
 \frac{d^2\xi}{dt^2}=-\sum\frac{d}{dx}\frac{d\mathrm{W}_2}{d\xi'_x}-\frac{d\Lambda}{dx},
 \qquad\text{(y análogas para $\eta,\zeta$).}
-\tag{2}
+\tag{2}\label{eq:v1-06:8}
 \end{equation}
 
 \subsection{Propagación de una onda plana}
 
-\noindent\textbf{153. Propagación de una onda plana.} — Consideremos una
+\noindent\anclapar{153}\textbf{153. Propagación de una onda plana.} — Consideremos una
 onda plana paralela al plano $\alpha x+\beta y+\gamma z=0$. Las
 componentes de los desplazamientos de las moléculas de esta onda serán de
 la forma
@@ -532,7 +532,7 @@ donde
 \[
 P=\frac{2i\pi}{\lambda}(\alpha x+\beta y+\gamma z-Vt).
 \]
-Ya hemos visto precedentemente (§145) que, para valores de $\xi,\eta,\zeta$
+Ya hemos visto precedentemente (§\hyperlink{par.145}{145}) que, para valores de $\xi,\eta,\zeta$
 de esta forma, se tiene
 \begin{gather*}
 \mathrm{W}_2=-\frac{1}{2}\left(\frac{2i\pi}{\lambda}\right)^2 e^{2P}\Pi,\\
@@ -540,7 +540,7 @@ de esta forma, se tiene
 \frac{d^2\xi}{dt^2}=Ae^{P}V^2\left(\frac{2i\pi}{\lambda}\right)^2.
 \end{gather*}
 Nos vemos conducidos, pues, para satisfacer las ecuaciones del movimiento
-(2), a poner
+(\hyperref[eq:v1-06:8]{2}), a poner
 \[
 \Lambda=H\,\frac{2i\pi}{\lambda}\,e^{P},
 \]
@@ -549,14 +549,14 @@ esta igualdad
 \[
 \frac{d\Lambda}{dx}=\alpha H\left(\frac{2i\pi}{\lambda}\right)^2 e^{P}.
 \]
-Si llevamos los valores de estas diversas cantidades a las ecuaciones (2),
+Si llevamos los valores de estas diversas cantidades a las ecuaciones (\hyperref[eq:v1-06:8]{2}),
 tendremos, suprimiendo el factor $\left(\frac{2i\pi}{\lambda}\right)^2 e^{P}$
 común a los dos miembros,
 \begin{equation}
 AV^2=\frac{1}{2}\frac{d\Pi}{dA}-\alpha H,\qquad
 BV^2=\frac{1}{2}\frac{d\Pi}{dB}-\beta H,\qquad
 CV^2=\frac{1}{2}\frac{d\Pi}{dC}-\gamma H.
-\tag{3}
+\tag{3}\label{eq:v1-06:9}
 \end{equation}
 Estas tres ecuaciones, junto con la ecuación de ligadura $\Theta=0$,
 permitirán determinar $H$ y las cantidades proporcionales a $A,B,C$. La
@@ -568,14 +568,14 @@ parciales de $\xi,\eta,\zeta$ por sus valores, en
 de donde
 \begin{equation}
 A\alpha+B\beta+C\gamma=0.
-\tag{4}
+\tag{4}\label{eq:v1-06:10}
 \end{equation}
 Esta ecuación expresa que la vibración tiene lugar en el plano de la onda;
 debíamos esperar esta consecuencia, siendo la transversalidad de las
 vibraciones expresada por la identidad $\Theta=0$.
 
-Si se comparan las ecuaciones de condición (3) con las ecuaciones (5) del
-§145, se ve que no difieren de estas más que por la
+Si se comparan las ecuaciones de condición (\hyperref[eq:v1-06:3]{3}) con las ecuaciones (\hyperref[eq:v1-06:5]{5}) del
+§\hyperlink{par.145}{145}, se ve que no difieren de estas más que por la
 introducción de las cantidades $\alpha H,\beta H,\gamma H$. Estas
 cantidades son, pues, a un factor constante cerca, las componentes de la
 fuerza de ligadura; por consiguiente, los cosenos directores de esta
@@ -584,9 +584,9 @@ es, pues, normal al plano de la onda, y esta consecuencia matemática de la
 incompresibilidad del éter habría podido reemplazar la segunda de las
 hipótesis de Fresnel.
 
-\noindent\textbf{154.} Los valores de la velocidad de propagación de la
-onda plana se obtendrán eliminando $A,B,C,H$ entre las ecuaciones (3) y la
-ecuación (4). Si admitimos, con Fresnel, que la fuerza elástica resultante
+\noindent\anclapar{154}\textbf{154.} Los valores de la velocidad de propagación de la
+onda plana se obtendrán eliminando $A,B,C,H$ entre las ecuaciones (\hyperref[eq:v1-06:9]{3}) y la
+ecuación (\hyperref[eq:v1-06:10]{4}). Si admitimos, con Fresnel, que la fuerza elástica resultante
 del desplazamiento de una onda plana es independiente de la dirección de
 la onda, la función de fuerzas $\mathrm{W}_2$ no debe depender de
 $\alpha,\beta,\gamma$, y, por consiguiente, el polinomio $\Pi$ debe
@@ -605,7 +605,7 @@ y por consiguiente
 \frac{1}{2}\frac{d\Pi}{dC}=cC.
 \]
 
-Llevando estos valores a las ecuaciones (3), obtenemos\footnote{El
+Llevando estos valores a las ecuaciones (\hyperref[eq:v1-06:9]{3}), obtenemos\footnote{El
 original imprime «$BV^2=bA-\beta H$» en la segunda de estas tres
 ecuaciones; es una errata evidente, pues $\frac12\,d\Pi/dB=bB$, y la
 fórmula para $B$ que sigue solo es correcta con $bB$.~(N.~del T.)}
@@ -613,7 +613,7 @@ fórmula para $B$ que sigue solo es correcta con $bB$.~(N.~del T.)}
 AV^2=aA-\alpha H,\notag\\
 BV^2=bB-\beta H,\notag\\
 CV^2=cC-\gamma H;
-\tag{5}
+\tag{5}\label{eq:v1-06:11}
 \end{gather}
 de donde
 \[
@@ -625,26 +625,26 @@ $\alpha,\beta,\gamma$, y si las sumamos, encontramos
 \[
 A\alpha+B\beta+C\gamma=-H\left(\frac{\alpha^2}{V^2-a}+\frac{\beta^2}{V^2-b}+\frac{\gamma^2}{V^2-c}\right),
 \]
-y, si tenemos en cuenta la ecuación de condición (4), tenemos
+y, si tenemos en cuenta la ecuación de condición (\hyperref[eq:v1-06:10]{4}), tenemos
 \[
 \frac{\alpha^2}{V^2-a}+\frac{\beta^2}{V^2-b}+\frac{\gamma^2}{V^2-c}=0.
 \]
 Esta ecuación determinará $V$; se tendrán, pues, dos valores para la
 velocidad de propagación.
 
-\noindent\textbf{155.} Es fácil encontrar una expresión de $V$ en función de $A,B,C$. Basta
-multiplicar sucesivamente cada una de las ecuaciones (5) por $A,B$ y $C$ y
+\noindent\anclapar{155}\textbf{155.} Es fácil encontrar una expresión de $V$ en función de $A,B,C$. Basta
+multiplicar sucesivamente cada una de las ecuaciones (\hyperref[eq:v1-06:11]{5}) por $A,B$ y $C$ y
 sumar. Se obtiene así
 \[
 (A^2+B^2+C^2)\,V^2=aA^2+bB^2+cC^2.
 \]
-Ahora bien, las ecuaciones (5), junto con la ecuación (4), no determinan
+Ahora bien, las ecuaciones (\hyperref[eq:v1-06:11]{5}), junto con la ecuación (\hyperref[eq:v1-06:10]{4}), no determinan
 más que cantidades proporcionales a $A,B,C$; podemos, pues, satisfacer
 estas ecuaciones y, por consiguiente, las ecuaciones del movimiento,
 mediante valores de $A,B,C$ que satisfagan la relación
 \begin{equation}
 \Pi=aA^2+bB^2+cC^2=1.
-\tag{6}
+\tag{6}\label{eq:v1-06:12}
 \end{equation}
 Se tiene entonces
 \[
@@ -659,17 +659,17 @@ aA^2+bB^2+cC^2=1
 \]
 no es otro que el elipsoide de elasticidad de Fresnel.
 
-\noindent\textbf{156.} Terminaremos el estudio de la teoría de Fresnel
+\noindent\anclapar{156}\textbf{156.} Terminaremos el estudio de la teoría de Fresnel
 observando que no es necesario suponer el éter incompresible, y que se
 puede llegar a las mismas consecuencias de otra manera. Basta suponer que
 la ecuación del elipsoide de polarización tiene una forma particular.
 
-Si multiplicamos la primera de las ecuaciones (5) por $\alpha$, la segunda
+Si multiplicamos la primera de las ecuaciones (\hyperref[eq:v1-06:11]{5}) por $\alpha$, la segunda
 por $\beta$, la tercera por $\gamma$, y si sumamos, obtenemos
 \[
 V^2(A\alpha+B\beta+C\gamma)=Aa\alpha+Bb\beta+Cc\gamma-H;
 \]
-y, como, según la condición (4), el primer miembro de esta relación es
+y, como, según la condición (\hyperref[eq:v1-06:10]{4}), el primer miembro de esta relación es
 igual a cero, sacamos de ahí
 \[
 H=Aa\alpha+Bb\beta+Cc\gamma.
@@ -677,17 +677,17 @@ H=Aa\alpha+Bb\beta+Cc\gamma.
 Admitamos que la ecuación del elipsoide de polarización sea
 \begin{equation}
 \Pi=(aA^2+bB^2+cC^2)(\alpha^2+\beta^2+\gamma^2)-2H(A\alpha+B\beta+C\gamma)=1,
-\tag{7}
+\tag{7}\label{eq:v1-06:13}
 \end{equation}
 donde $H$ tiene por valor la expresión precedente. Llevando este valor de
-$\Pi$ a las ecuaciones (5) del §145, deducidas de las
+$\Pi$ a las ecuaciones (\hyperref[eq:v1-06:5]{5}) del §\hyperlink{par.145}{145}, deducidas de las
 ecuaciones del movimiento en un medio elástico no sometido a ligaduras,
 obtendremos
 \begin{gather}
 AV^2=aA-\alpha H-\frac{dH}{dA}(A\alpha+B\beta+C\gamma),\notag\\
 BV^2=bB-\beta H-\frac{dH}{dB}(A\alpha+B\beta+C\gamma),\notag\\
 CV^2=cC-\gamma H-\frac{dH}{dC}(A\alpha+B\beta+C\gamma);
-\tag{8}
+\tag{8}\label{eq:v1-06:14}
 \end{gather}
 deduciremos de estas ecuaciones, multiplicándolas respectivamente por
 $\alpha,\beta,\gamma$ y sumando los productos,
@@ -703,24 +703,24 @@ V^2(A\alpha+B\beta+C\gamma)=
 Una solución de esta ecuación es
 \begin{equation}
 A\alpha+B\beta+C\gamma=0,
-\tag{9}
+\tag{9}\label{eq:v1-06:15}
 \end{equation}
 ecuación que es la misma que hemos deducido de la condición $\Theta=0$ que
 expresa la incompresibilidad. Cuando esta ecuación está satisfecha, las
-ecuaciones (8) se reducen a las ecuaciones (5). Recobramos así las
-ecuaciones (4) y (5) obtenidas suponiendo el éter incompresible. Otra
-consecuencia de la ecuación (9) es que la normal al plano de la onda es
+ecuaciones (\hyperref[eq:v1-06:14]{8}) se reducen a las ecuaciones (\hyperref[eq:v1-06:11]{5}). Recobramos así las
+ecuaciones (\hyperref[eq:v1-06:10]{4}) y (\hyperref[eq:v1-06:11]{5}) obtenidas suponiendo el éter incompresible. Otra
+consecuencia de la ecuación (\hyperref[eq:v1-06:15]{9}) es que la normal al plano de la onda es
 perpendicular a las direcciones de vibración que satisfacen las
 ecuaciones del movimiento. Como, de manera general, estas vibraciones
 tienen por direcciones los ejes del elipsoide de polarización, el plano de
 la onda es un plano de simetría del elipsoide de polarización determinado
-por la ecuación (7).
+por la ecuación (\hyperref[eq:v1-06:13]{7}).
 
 \section{Teoría de Cauchy}
 
 \subsection{Planos de simetría óptica en los cristales birrefringentes}
 
-\noindent\textbf{157. Planos de simetría óptica en los cristales
+\noindent\anclapar{157}\textbf{157. Planos de simetría óptica en los cristales
 birrefringentes.} — Cauchy admite que, en todo medio anisótropo, el éter
 contenido en él admite tres planos de simetría rectangulares. La forma
 exterior de cierto número de sustancias cristalizadas nos muestra que tal
@@ -765,15 +765,15 @@ A^2(\lambda\alpha^2+\mu\beta^2+\nu\gamma^2)
 +B^2(\lambda'\alpha^2+\mu'\beta^2+\nu'\gamma^2)
 +C^2(\lambda''\alpha^2+\mu''\beta^2+\nu''\gamma^2)&\notag\\
 +2p\beta\gamma BC+2q\gamma\alpha CA+2r\alpha\beta AB&=1.
-\tag{1}
+\tag{1}\label{eq:v1-06:16}
 \end{align}
 
 \subsection{Consecuencias de la hipótesis de las fuerzas centrales}
 
-\noindent\textbf{158. Consecuencias de la hipótesis de las fuerzas
+\noindent\anclapar{158}\textbf{158. Consecuencias de la hipótesis de las fuerzas
 centrales.} — Para Cauchy todas las fuerzas son centrales; así, en su
 teoría de la doble refracción, admite implícitamente que es así. Hicimos
-notar (§17) que, en la hipótesis de las fuerzas centrales, el número de los
+notar (§\hyperlink{par.17}{17}) que, en la hipótesis de las fuerzas centrales, el número de los
 coeficientes numéricos de la función $\mathrm{W}_2$ se encuentra reducido; debemos,
 pues, esperar tener en este caso cierto número de relaciones entre los
 doce coeficientes numéricos del elipsoide de polarización. Busquemos estas
@@ -848,21 +848,21 @@ de términos de estas dos formas, y también en $\Pi$. Por permutaciones
 circulares podemos deducir otras dos. Estando ligados por tres relaciones
 los doce coeficientes numéricos del primer miembro de la ecuación del
 elipsoide de polarización, solo nueve de estos coeficientes son
-arbitrarios. Las tres relaciones entre los coeficientes de la ecuación (1)
+arbitrarios. Las tres relaciones entre los coeficientes de la ecuación (\hyperref[eq:v1-06:16]{1})
 son
 \begin{gather}
 \lambda'-\frac{r}{2}=\lambda''-\frac{q}{2},\notag\\
 \mu''-\frac{p}{2}=\mu-\frac{r}{2},
-\tag{2}\\
+\tag{2}\label{eq:v1-06:17}\\
 \nu-\frac{q}{2}=\nu'-\frac{p}{2}.\notag
 \end{gather}
 
 \subsection[Vibraciones cuasi-transversales y vibraciones\texorpdfstring{\protect\newline}{}{} cuasi-longitudinales]{Vibraciones cuasi-transversales y vibraciones\\ cuasi-longitudinales}
 
-\noindent\textbf{159. Vibraciones cuasi-transversales y vibraciones
+\noindent\anclapar{159}\textbf{159. Vibraciones cuasi-transversales y vibraciones
 cuasi-longitudinales.} — Debiendo las vibraciones de una onda plana que se
 propaga en un medio anisótropo estar dirigidas según los ejes del
-elipsoide de polarización (§147), es necesario, para que sean
+elipsoide de polarización (§\hyperlink{par.147}{147}), es necesario, para que sean
 rigurosamente transversales o longitudinales respecto al plano de la onda,
 que este plano sea uno de los planos principales del elipsoide de
 polarización. Esta condición se cumplirá si la normal al plano de la onda
@@ -873,7 +873,7 @@ A\mathrm S=\frac{1}{2}\frac{d\Pi}{dA},\qquad
 B\mathrm S=\frac{1}{2}\frac{d\Pi}{dB},\qquad
 C\mathrm S=\frac{1}{2}\frac{d\Pi}{dC}.
 \]
-Tomando de la ecuación (1) del elipsoide de polarización de Cauchy los
+Tomando de la ecuación (\hyperref[eq:v1-06:16]{1}) del elipsoide de polarización de Cauchy los
 valores de los segundos miembros de estas últimas ecuaciones, y
 reemplazando luego $A$ por $\alpha$, $B$ por $\beta$ y $C$ por $\gamma$,
 obtenemos, tras reducir,
@@ -895,7 +895,7 @@ tiene, pues,
 \mu+r=\mu'=\mu''+p,\qquad
 \nu+q=\nu'+p=\nu''.
 \]
-Ahora bien, estas relaciones, junto con las relaciones (2) deducidas de la
+Ahora bien, estas relaciones, junto con las relaciones (\hyperref[eq:v1-06:17]{2}) deducidas de la
 hipótesis de las fuerzas centrales, exigen que se tenga
 \[
 p=q=r,
@@ -915,7 +915,7 @@ Estas últimas relaciones conducen a las igualdades
 =\lambda''\alpha^2+\mu''\beta^2+\nu''\gamma^2-p\gamma^2.
 \]
 Es fácil asegurarse de que estas son precisamente las condiciones a las
-que conduce la aplicación, a la ecuación (1), de las fórmulas conocidas
+que conduce la aplicación, a la ecuación (\hyperref[eq:v1-06:16]{1}), de las fórmulas conocidas
 que expresan que un elipsoide es de revolución alrededor de un eje que
 tiene por cosenos directores $\alpha,\beta,\gamma$. Por consiguiente, las
 vibraciones no pueden ser rigurosamente transversales o longitudinales más
@@ -945,7 +945,7 @@ evanescente.
 
 \subsection{Velocidades de propagación de las ondas}
 
-\noindent\textbf{160. Velocidades de propagación de las ondas.} —
+\noindent\anclapar{160}\textbf{160. Velocidades de propagación de las ondas.} —
 Encontrándose verificada por las experiencias más delicadas la teoría de
 Fresnel, toda teoría de la doble refracción debe conducir a las mismas
 consecuencias que la de Fresnel; en particular, se debe llegar a los
@@ -994,7 +994,7 @@ de propagación.
 
 \subsection{Ecuación del elipsoide de polarización de Cauchy}
 
-\noindent\textbf{161. Ecuación del elipsoide de polarización de Cauchy.}
+\noindent\anclapar{161}\textbf{161. Ecuación del elipsoide de polarización de Cauchy.}
 — En resumen, Cauchy admite la existencia de tres planos de simetría
 óptica, supone las fuerzas centrales y somete su elipsoide de polarización
 a pasar por la elipse de intersección del plano de la onda y del
@@ -1034,7 +1034,7 @@ se convierte en
 \begin{equation}
 \Pi=(\alpha^2+\beta^2+\gamma^2)(aA^2+bB^2+cC^2)
 +(\alpha A+\beta B+\gamma C)(a_1\alpha A+b_1\beta B+c_1\gamma C)=1.
-\tag{1}
+\tag{1}\label{eq:v1-06:18}
 \end{equation}
 Si admitimos ahora que las fuerzas son centrales, tendremos entre los
 coeficientes de esta ecuación tres relaciones, de las que la primera es
@@ -1045,9 +1045,9 @@ coeficientes de esta ecuación tres relaciones, de las que la primera es
 ella da\footnote{El original imprime $b-4(a_1+b_1)=c-4(a_1+c_1)$, y
 análogamente en las dos relaciones siguientes y en su forma resumida
 $a-4a_1=b-4b_1=c-4c_1$. Es una errata: el coeficiente de $\alpha\beta AB$
-en (1) es $a_1+b_1$, y, con la convención del §158
+en (\hyperref[eq:v1-06:16]{1}) es $a_1+b_1$, y, con la convención del §\hyperlink{par.158}{158}
 (la misma que da $r/2$ a partir del término $2r\alpha\beta AB$ en las
-relaciones (2) de ese número), el «coef.\ de $4\alpha\beta AB$» es su
+relaciones (\hyperref[eq:v1-06:17]{2}) de ese número), el «coef.\ de $4\alpha\beta AB$» es su
 cuarta parte, $\frac14(a_1+b_1)$. La conclusión que sigue no se altera.~(N.~del T.)}
 \[
 b-\frac{a_1+b_1}{4}=c-\frac{a_1+c_1}{4}.
@@ -1065,12 +1065,12 @@ Tales son las condiciones introducidas por la hipótesis de las fuerzas
 centrales; sería fácil mostrar que, cuando se cumplen, el plano de la onda
 no es un plano de simetría del elipsoide.
 
-\noindent\textbf{162.} Si abandonamos la hipótesis de las fuerzas
+\noindent\anclapar{162}\textbf{162.} Si abandonamos la hipótesis de las fuerzas
 centrales, el plano de la onda podrá volverse un plano de simetría del
 elipsoide de polarización. Es necesario para ello que la perpendicular al
 plano de la onda sea un eje principal, es decir, que
 $\alpha,\beta,\gamma$ satisfagan las ecuaciones de las direcciones
-principales del elipsoide (1) del párrafo precedente. La primera de estas
+principales del elipsoide (\hyperref[eq:v1-06:18]{1}) del párrafo precedente. La primera de estas
 ecuaciones es
 \[
 A\mathrm S=\frac{1}{2}\frac{d\Pi}{dA}
@@ -1097,7 +1097,7 @@ a+\frac{a_1}{2}=b+\frac{b_1}{2}=c+\frac{c_1}{2}.
 En particular, si se tiene
 \begin{equation}
 a+\frac{a_1}{2}=b+\frac{b_1}{2}=c+\frac{c_1}{2}=0,
-\tag{2}
+\tag{2}\label{eq:v1-06:19}
 \end{equation}
 el plano de la onda será un plano principal del elipsoide de polarización,
 y las vibraciones serán rigurosamente transversales y longitudinales. Las
@@ -1109,11 +1109,11 @@ cuadrada de
 \[
 \mathrm S=\Bigl(c+\frac{c_1}{2}\Bigr)(\alpha^2+\beta^2+\gamma^2)+\frac{1}{2}(a_1\alpha^2+b_1\beta^2+c_1\gamma^2);
 \]
-cantidad que, en virtud de las relaciones (2), se reduce a
+cantidad que, en virtud de las relaciones (\hyperref[eq:v1-06:19]{2}), se reduce a
 \[
 \mathrm S=\frac{1}{2}(a_1\alpha^2+b_1\beta^2+c_1\gamma^2).
 \]
-Ahora bien, siendo $a,b,c$ positivos, resulta de las relaciones (2) que
+Ahora bien, siendo $a,b,c$ positivos, resulta de las relaciones (\hyperref[eq:v1-06:19]{2}) que
 $a_1,b_1,c_1$ son negativos; $\mathrm S$ será negativo, la velocidad de
 propagación de las vibraciones longitudinales es imaginaria, y el rayo
 longitudinal es evanescente.
@@ -1125,7 +1125,7 @@ Fresnel.
 
 \subsection{Hipótesis de Neumann}
 
-\noindent\textbf{163. Hipótesis de Neumann.} — Las hipótesis propias de
+\noindent\anclapar{163}\textbf{163. Hipótesis de Neumann.} — Las hipótesis propias de
 esta teoría, encontradas casi simultáneamente por Lamé, Neumann y
 Mac-Cullagh, son las siguientes:
 
@@ -1151,56 +1151,56 @@ de la onda si se satisfacen, para $A'=\alpha$, $B'=\beta$, $C'=\gamma$, las
 ecuaciones
 \begin{equation}
 \frac{d\Pi}{dA'}=0,\qquad \frac{d\Pi}{dB'}=0,\qquad \frac{d\Pi}{dC'}=0,
-\tag{1}
+\tag{1}\label{eq:v1-06:20}
 \end{equation}
 que expresan que uno de los ejes del elipsoide es nulo.
 
 \subsection{Ecuación del cilindro de polarización}
 
-\noindent\textbf{164. Ecuación del cilindro de polarización.} — Si
+\noindent\anclapar{164}\textbf{164. Ecuación del cilindro de polarización.} — Si
 ponemos
 \begin{equation}
 A=C'\beta-B'\gamma,\qquad B=A'\gamma-C'\alpha,\qquad C=B'\alpha-A'\beta,
-\tag{2}
+\tag{2}\label{eq:v1-06:21}
 \end{equation}
 el primer miembro de la ecuación
 \begin{equation}
 \Pi=aA^2+bB^2+cC^2+2d\mathrm{BC}+2e\mathrm{CA}+2f\mathrm{AB}=1,
-\tag{3}
+\tag{3}\label{eq:v1-06:22}
 \end{equation}
 será homogéneo y de segundo grado respecto a $\alpha,\beta,\gamma$; vamos a
 demostrar que es la ecuación del cilindro de polarización de Neumann.
 
 Mostraremos primero que, si el polinomio $\Pi$ tiene esta forma, las
-ecuaciones (1) se satisfacen cuando se reemplaza $A',B',C'$ por
+ecuaciones (\hyperref[eq:v1-06:20]{1}) se satisfacen cuando se reemplaza $A',B',C'$ por
 $\alpha,\beta,\gamma$. Tenemos, en efecto,
 \[
 \frac{1}{2}\frac{d\Pi}{dA'}=(aA+eC+fB)\frac{d\mathrm A}{dA'}
 +(bB+dC+fA)\frac{d\mathrm B}{dA'}+(cC+dB+eA)\frac{d\mathrm C}{dA'}.
 \]
-Ahora bien, si en las relaciones (2) hacemos $A'=\alpha$, $B'=\beta$,
+Ahora bien, si en las relaciones (\hyperref[eq:v1-06:21]{2}) hacemos $A'=\alpha$, $B'=\beta$,
 $C'=\gamma$, se encuentra $A=B=C=0$; por consiguiente, al hacer esta
 sustitución en la ecuación precedente, los coeficientes de las derivadas
 que entran en el segundo miembro serán nulos, y se tendrá
 $d\Pi/dA'=0$. Se demostraría de manera análoga que las otras dos de las
-ecuaciones (1) se satisfacen igualmente. La ecuación (3) representa, pues,
+ecuaciones (\hyperref[eq:v1-06:20]{1}) se satisfacen igualmente. La ecuación (\hyperref[eq:v1-06:22]{3}) representa, pues,
 un cilindro cuyas generatrices son paralelas a la dirección
 $\alpha,\beta,\gamma$.
 
 Para completar la demostración es necesario demostrar que, recíprocamente,
 si $\Pi=1$ es la ecuación de un cilindro cuyas generatrices son normales
-al plano de la onda, esta ecuación puede ponerse bajo la forma (3), siendo
-$A,B,C$ definidos por las relaciones (2). Dejaremos al lector el cuidado
+al plano de la onda, esta ecuación puede ponerse bajo la forma (\hyperref[eq:v1-06:22]{3}), siendo
+$A,B,C$ definidos por las relaciones (\hyperref[eq:v1-06:21]{2}). Dejaremos al lector el cuidado
 de demostrar esta recíproca.
 
 Podemos tomar los ejes de coordenadas de manera que desaparezcan los
-términos rectangulares de la ecuación (3), que entonces se reduce a
+términos rectangulares de la ecuación (\hyperref[eq:v1-06:22]{3}), que entonces se reduce a
 \begin{equation}
 \Pi=aA^2+bB^2+cC^2=1.
-\tag{4}
+\tag{4}\label{eq:v1-06:23}
 \end{equation}
 Los nuevos ejes de coordenadas son entonces los planos de simetría óptica
-del medio. En efecto, si nos remitimos a las ecuaciones (2), se ve que el
+del medio. En efecto, si nos remitimos a las ecuaciones (\hyperref[eq:v1-06:21]{2}), se ve que el
 cambio de $A'$ en $-A'$ y de $\alpha$ en $-\alpha$ no cambia el valor de
 $A$, y no hace más que cambiar los signos de $B$ y de $C$; como estas
 cantidades no entran en $\Pi$ más que por sus cuadrados, este polinomio
@@ -1213,7 +1213,7 @@ Cauchy.
 
 \subsection{Propagación de una onda plana}
 
-\noindent\textbf{165. Propagación de una onda plana.} — Las ecuaciones
+\noindent\anclapar{165}\textbf{165. Propagación de una onda plana.} — Las ecuaciones
 de condición que dan las direcciones de vibración y las velocidades de
 propagación de una onda plana son aquí
 \[
@@ -1256,7 +1256,7 @@ convierten en
 \mathrm B\mathrm V^2=b\mathrm B-\beta \mathrm H,\qquad
 \mathrm C\mathrm V^2=c\mathrm C-\gamma \mathrm H.
 \]
-Estas son las ecuaciones que ya encontramos (§154) al exponer la teoría
+Estas son las ecuaciones que ya encontramos (§\hyperlink{par.154}{154}) al exponer la teoría
 de Fresnel; nos muestran, pues, que las cantidades $\mathrm A,\mathrm
 B,\mathrm C$ son proporcionales a los cosenos directores de la vibración
 de Fresnel, y que además las velocidades de propagación tienen los mismos
@@ -1264,7 +1264,7 @@ valores en las dos teorías.
 
 En estas dos teorías las vibraciones tienen lugar en el plano de la onda;
 es fácil ver que son rectangulares. En efecto, si multiplicamos las
-relaciones (2) sucesivamente por $A',B',C'$, y si sumamos, obtenemos
+relaciones (\hyperref[eq:v1-06:21]{2}) sucesivamente por $A',B',C'$, y si sumamos, obtenemos
 \[
 \mathrm{AA}'+\mathrm{BB}'+\mathrm{CC}'
 =A'C'\beta-A'B'\gamma+A'B'\gamma-B'C'\alpha+B'C'\alpha-A'C'\beta=0.
@@ -1277,7 +1277,7 @@ vibración es paralela o normal al plano de polarización.
 
 \subsection{Ecuaciones de Lamé}
 
-\noindent\textbf{166. Ecuaciones de Lamé.} — Las ecuaciones del
+\noindent\anclapar{166}\textbf{166. Ecuaciones de Lamé.} — Las ecuaciones del
 movimiento de una molécula de una onda plana en un medio elástico que
 satisface las hipótesis de Neumann pueden ponerse bajo una forma
 interesante introduciendo las cantidades $u,v,w$ definidas por las
@@ -1296,14 +1296,14 @@ se convierten en
 \begin{gather}
 u=\frac{2i\pi}{\lambda}e^{\mathrm P}(C'\beta-B'\gamma)=\frac{2i\pi}{\lambda}\mathrm Ae^{\mathrm P},\notag\\
 v=\frac{2i\pi}{\lambda}e^{\mathrm P}(A'\gamma-C'\alpha)=\frac{2i\pi}{\lambda}\mathrm Be^{\mathrm P},
-\tag{5}\\
+\tag{5}\label{eq:v1-06:24}\\
 w=\frac{2i\pi}{\lambda}e^{\mathrm P}(B'\alpha-A'\beta)=\frac{2i\pi}{\lambda}\mathrm Ce^{\mathrm P}.\notag
 \end{gather}
 Por otra parte, se tiene
 \begin{gather}
 \frac{d^2\xi}{dt^2}=\Bigl(\frac{2i\pi}{\lambda}\Bigr)^2e^{\mathrm P}A'\mathrm V^2,\notag\\
 \frac{d^2\eta}{dt^2}=\Bigl(\frac{2i\pi}{\lambda}\Bigr)^2e^{\mathrm P}B'\mathrm V^2,
-\tag{6}\\
+\tag{6}\label{eq:v1-06:25}\\
 \frac{d^2\zeta}{dt^2}=\Bigl(\frac{2i\pi}{\lambda}\Bigr)^2e^{\mathrm P}C'\mathrm V^2.\notag
 \end{gather}
 Ahora bien, la primera de las ecuaciones de condición halladas en el
@@ -1320,26 +1320,26 @@ $x,y,z$, que esta ecuación puede escribirse
 \Bigl(\frac{2i\pi}{\lambda}\Bigr)^2e^{\mathrm P}A'\mathrm V^2=b\frac{dv}{dz}-c\frac{dw}{dy}.
 \]
 Resulta de estas transformaciones y de las análogas que podrían
-efectuarse sobre los segundos miembros de las ecuaciones (6) que estas
+efectuarse sobre los segundos miembros de las ecuaciones (\hyperref[eq:v1-06:25]{6}) que estas
 ecuaciones se reducen a
 \begin{equation}
 \frac{d^2\xi}{dt^2}=b\frac{dv}{dz}-c\frac{dw}{dy},\qquad
 \frac{d^2\eta}{dt^2}=c\frac{dw}{dx}-a\frac{du}{dz},\qquad
 \frac{d^2\zeta}{dt^2}=a\frac{du}{dy}-b\frac{dv}{dx}.
-\tag{7}
+\tag{7}\label{eq:v1-06:26}
 \end{equation}
 Estas ecuaciones se cumplirán para los desplazamientos $\xi,\eta,\zeta$
 de las moléculas de una onda plana que vibra según las hipótesis de
 Neumann. Bajo esta forma fueron halladas por Lamé las ecuaciones del
 movimiento de esas moléculas.
 
-Observemos que, según las ecuaciones (5), $u,v,w$ son las componentes del
+Observemos que, según las ecuaciones (\hyperref[eq:v1-06:24]{5}), $u,v,w$ son las componentes del
 desplazamiento de una molécula de una onda plana en la teoría de Fresnel,
-cuando $\xi,\eta,\zeta$, que satisfacen las ecuaciones (7), son los
+cuando $\xi,\eta,\zeta$, que satisfacen las ecuaciones (\hyperref[eq:v1-06:26]{7}), son los
 valores de las componentes del desplazamiento en la teoría de Neumann. De
 ahí resulta un método cómodo para hallar las ecuaciones del movimiento de
 una molécula en la teoría de Fresnel. En efecto, si de la derivada respecto
-a $y$ de la tercera de las ecuaciones (7) restamos la derivada respecto a
+a $y$ de la tercera de las ecuaciones (\hyperref[eq:v1-06:26]{7}) restamos la derivada respecto a
 $z$ de la segunda, obtenemos
 \[
 \frac{d}{dy}\frac{d^2\zeta}{dt^2}-\frac{d}{dz}\frac{d^2\eta}{dt^2}
@@ -1359,25 +1359,25 @@ Se encontrarían por una marcha análoga otras dos ecuaciones que, con la
 precedente, determinarían los valores de $u,v,w$ para una molécula de una
 onda plana. La sustitución de $u=Ae^{\mathrm P}$, $v=Be^{\mathrm P}$,
 $w=Ce^{\mathrm P}$ en estas ecuaciones debe evidentemente conducir a las
-ecuaciones que hemos deducido de las hipótesis de Fresnel (§154) y que
-hemos reencontrado anteriormente (§165); es esto lo que es fácil de
+ecuaciones que hemos deducido de las hipótesis de Fresnel (§\hyperlink{par.154}{154}) y que
+hemos reencontrado anteriormente (§\hyperlink{par.165}{165}); es esto lo que es fácil de
 asegurar.
 
 \section{Teoría de M.~Sarrau}
 
 \subsection{Ecuaciones del movimiento}
 
-\noindent\textbf{167. Ecuaciones del movimiento.} — M.~Sarrau toma como
+\noindent\anclapar{167}\textbf{167. Ecuaciones del movimiento.} — M.~Sarrau toma como
 base de su teoría las mismas hipótesis que Briot en su teoría de la
 dispersión, hipótesis que ya enunciamos en el capítulo precedente
-(§130).\footnote{El original remite aquí al §140, que expone la teoría de
-M.~Boussinesq; las hipótesis de Briot se enuncian en el §130.~(N.~del T.)}
+(§\hyperlink{par.130}{130}).\footnote{El original remite aquí al §140, que expone la teoría de
+M.~Boussinesq; las hipótesis de Briot se enuncian en el §\hyperlink{par.130}{130}.~(N.~del T.)}
 En esta teoría, las ecuaciones del movimiento son
 \begin{equation}
 \rho\frac{d^2\xi}{dt^2}=\Delta\xi-\frac{d\Theta}{dx},\qquad
 \rho\frac{d^2\eta}{dt^2}=\Delta\eta-\frac{d\Theta}{dy},\qquad
 \rho\frac{d^2\zeta}{dt^2}=\Delta\zeta-\frac{d\Theta}{dz},
-\tag{1}
+\tag{1}\label{eq:v1-06:27}
 \end{equation}
 donde $\rho$ es una función periódica de las coordenadas que, desarrollada
 en serie trigonométrica, puede escribirse
@@ -1393,10 +1393,10 @@ largos.
 
 \subsection{Propagación de una onda plana}
 
-\noindent\textbf{168. Propagación de una onda plana.} — Si ponemos
+\noindent\anclapar{168}\textbf{168. Propagación de una onda plana.} — Si ponemos
 \begin{equation}
 \xi=\mathrm Le^{\mathrm P},\qquad \eta=\mathrm Me^{\mathrm P},\qquad \zeta=\mathrm Ne^{\mathrm P},
-\tag{2}
+\tag{2}\label{eq:v1-06:28}
 \end{equation}
 donde
 \[
@@ -1416,8 +1416,8 @@ términos de primer grado se obtiene la explicación de la polarización
 rotatoria, y hemos mostrado que, conservando los de segundo grado, se
 explica el fenómeno de la dispersión. En la teoría de la doble refracción
 se pueden despreciar todas las potencias de $\mu$. Busquemos qué dan, en
-esta hipótesis, las ecuaciones (1) cuando en ellas se reemplaza
-$\xi,\eta,\zeta$ por sus valores (2), admitiendo, puesto que $\rho$ es una
+esta hipótesis, las ecuaciones (\hyperref[eq:v1-06:27]{1}) cuando en ellas se reemplaza
+$\xi,\eta,\zeta$ por sus valores (\hyperref[eq:v1-06:28]{2}), admitiendo, puesto que $\rho$ es una
 función periódica de las coordenadas, que $\mathrm L,\mathrm M,\mathrm N$
 son igualmente funciones periódicas.
 
@@ -1430,11 +1430,11 @@ Obtendremos, para $\Theta$,
 y, si para simplificar ponemos
 \begin{equation}
 \frac{d\mathrm L}{dx}+\frac{d\mathrm M}{dy}+\frac{d\mathrm N}{dz}=\mathrm T,
-\tag{3}
+\tag{3}\label{eq:v1-06:29}
 \end{equation}
 \begin{equation}
 \alpha \mathrm L+\beta \mathrm M+\gamma \mathrm N=\mathrm Q,
-\tag{4}
+\tag{4}\label{eq:v1-06:30}
 \end{equation}
 tendremos
 \[
@@ -1465,20 +1465,20 @@ Por último, hallaremos para $d^2\xi/dt^2$
 \frac{d^2\xi}{dt^2}=-\mu^2\mathrm V^2\mathrm Le^{\mathrm P}.
 \]
 Llevando estos valores de $d\Theta/dx$, $\Delta\xi$, $d^2\xi/dt^2$ a la
-primera de las ecuaciones (1), esta ecuación se convierte en
+primera de las ecuaciones (\hyperref[eq:v1-06:27]{1}), esta ecuación se convierte en
 \begin{equation}
 -\mu^2\mathrm V^2\rho \mathrm L=\Delta \mathrm L-\frac{d\mathrm T}{dx}
 +i\mu\Bigl(2\frac{d\mathrm L}{dn}-\alpha \mathrm T-\frac{d\mathrm Q}{dx}\Bigr)-\mu^2(\mathrm L-\alpha \mathrm Q).
-\tag{5}
+\tag{5}\label{eq:v1-06:31}
 \end{equation}
 Si despreciamos los términos que contienen en factor las potencias de
 $\mu$, esta ecuación se reduce a
 \begin{equation}
 \Delta \mathrm L-\frac{d\mathrm T}{dx}=0.
-\tag{6}
+\tag{6}\label{eq:v1-06:32}
 \end{equation}
 
-\noindent\textbf{169.} Se puede dar a esta ecuación, y a las dos que se
+\noindent\anclapar{169}\textbf{169.} Se puede dar a esta ecuación, y a las dos que se
 deducirían de la misma manera de las dos últimas ecuaciones del
 movimiento, otra forma introduciendo las cantidades $l,m,n$ definidas por
 las relaciones siguientes
@@ -1486,9 +1486,9 @@ las relaciones siguientes
 l=\frac{d\mathrm N}{dy}-\frac{d\mathrm M}{dz},\qquad
 m=\frac{d\mathrm L}{dz}-\frac{d\mathrm N}{dx},\qquad
 n=\frac{d\mathrm M}{dx}-\frac{d\mathrm L}{dy}.
-\tag{I}
+\tag{I}\label{eq:v1-06:33}
 \end{equation}
-En efecto, si desarrollamos la ecuación (6), se convierte en
+En efecto, si desarrollamos la ecuación (\hyperref[eq:v1-06:32]{6}), se convierte en
 \[
 \frac{d^2\mathrm L}{dx^2}+\frac{d^2\mathrm L}{dy^2}+\frac{d^2\mathrm L}{dz^2}
 -\frac{d^2\mathrm L}{dx^2}-\frac{d^2\mathrm M}{dxdy}-\frac{d^2\mathrm N}{dxdz}=0,
@@ -1499,9 +1499,9 @@ o
 \]
 Puesta bajo esta forma, es fácil ver que esta ecuación no es otra que la
 siguiente\footnote{El original imprime $\frac{dm}{dx}$; es una errata por
-$\frac{dm}{dz}$: con las definiciones (I), $\frac{dm}{dz}
+$\frac{dm}{dz}$: con las definiciones (\hyperref[eq:v1-06:33]{I}), $\frac{dm}{dz}
 =\frac{d^2\mathrm L}{dz^2}-\frac{d^2\mathrm N}{dxdz}$, como lo confirma la
-primera de las ecuaciones (II).~(N.~del T.)}
+primera de las ecuaciones (\hyperref[eq:v1-06:34]{II}).~(N.~del T.)}
 \[
 -\frac{dn}{dy}+\frac{dm}{dz}=0.
 \]
@@ -1511,12 +1511,12 @@ ecuaciones
 \frac{dn}{dy}-\frac{dm}{dz}=0,\qquad
 \frac{dl}{dz}-\frac{dn}{dx}=0,\qquad
 \frac{dm}{dx}-\frac{dl}{dy}=0,
-\tag{II}
+\tag{II}\label{eq:v1-06:34}
 \end{equation}
 estando formada cada una de ellas con $l,m,n$ de la misma manera que estas
 cantidades se forman con $\mathrm L,\mathrm M,\mathrm N$.
 
-De la ecuación (5) podemos extraer una relación entre los valores medios
+De la ecuación (\hyperref[eq:v1-06:31]{5}) podemos extraer una relación entre los valores medios
 de las cantidades que en ella entran. Siendo $\mathrm L,\mathrm M$ y
 $\mathrm N$ funciones periódicas, y siendo nulo el valor medio de la
 derivada de una función periódica, obtendremos
@@ -1524,16 +1524,16 @@ derivada de una función periódica, obtendremos
 \mathrm V^2[\rho \mathrm L]_0=[\mathrm L-\alpha \mathrm Q]_0,
 \]
 representando las cantidades afectadas de un índice $0$ los valores medios
-de estas cantidades. Reemplazando $\mathrm Q$ por su valor (4), y
+de estas cantidades. Reemplazando $\mathrm Q$ por su valor (\hyperref[eq:v1-06:30]{4}), y
 escribiendo inmediatamente las dos ecuaciones análogas que se deducen de
 la precedente por permutación, se obtiene un nuevo grupo de relaciones:
 \begin{gather}
 \mathrm V^2[\rho \mathrm L]_0=\mathrm L_0-\alpha(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0),\notag\\
 \mathrm V^2[\rho \mathrm M]_0=\mathrm M_0-\beta(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0),
-\tag{III}\\
+\tag{III}\label{eq:v1-06:35}\\
 \mathrm V^2[\rho \mathrm N]_0=\mathrm N_0-\gamma(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0).\notag
 \end{gather}
-Por último, las ecuaciones (1) del movimiento nos dan una última relación.
+Por último, las ecuaciones (\hyperref[eq:v1-06:27]{1}) del movimiento nos dan una última relación.
 La sacamos de ellas derivando cada una respecto a $x,y,z$ respectivamente
 y sumando:
 \[
@@ -1546,7 +1546,7 @@ o, siendo idénticamente nulo el segundo miembro,
 \frac{d}{dx}\rho\frac{d^2\xi}{dt^2}+\frac{d}{dy}\rho\frac{d^2\eta}{dt^2}+\frac{d}{dz}\rho\frac{d^2\zeta}{dt^2}=0.
 \]
 Ahora bien, para los valores de $\xi,\eta,\zeta$ definidos por las
-relaciones (2), se tiene
+relaciones (\hyperref[eq:v1-06:28]{2}), se tiene
 \[
 \frac{d^2\xi}{dt^2}=-\mu^2\mathrm V^2\mathrm Le^{\mathrm P};
 \]
@@ -1563,11 +1563,11 @@ Si, como hemos dicho, despreciamos los términos que contienen $\mu$,
 tendremos simplemente
 \begin{equation}
 \frac{d}{dx}\rho \mathrm L+\frac{d}{dy}\rho \mathrm M+\frac{d}{dz}\rho \mathrm N=0.
-\tag{IV}
+\tag{IV}\label{eq:v1-06:36}
 \end{equation}
 Tenemos, pues, para determinar $\mathrm V$, las funciones $\mathrm
 L,\mathrm M,\mathrm N$ y los valores medios de estas funciones, los tres
-grupos de ecuaciones (I), (II), (III) y la identidad (IV). A primera
+grupos de ecuaciones (\hyperref[eq:v1-06:33]{I}), (\hyperref[eq:v1-06:34]{II}), (\hyperref[eq:v1-06:35]{III}) y la identidad (\hyperref[eq:v1-06:36]{IV}). A primera
 vista el problema parece indeterminado, puesto que la función $\rho$ es
 desconocida; veremos sin embargo que puede resolverse si no se buscan más
 que las cantidades susceptibles de una medida experimental; pero,
@@ -1577,7 +1577,7 @@ $l,m,n$ y determinar los valores de estas cantidades.
 
 \subsection{Propiedades de las funciones periódicas}
 
-\noindent\textbf{170. Propiedades de las funciones periódicas.} —
+\noindent\anclapar{170}\textbf{170. Propiedades de las funciones periódicas.} —
 1.\textsuperscript{o} Si $u$ y $v$ son dos funciones periódicas de $z$, se
 tiene la relación siguiente entre los valores medios
 \[
@@ -1638,8 +1638,8 @@ $\Delta\varphi=0$, esta función se reduce a una constante.
 
 \subsection{Valores de las cantidades \texorpdfstring{$l,m,n$}{l, m, n}}
 
-\noindent\textbf{171. Valores de las cantidades $l,m,n$.} — El grupo de
-ecuaciones (II) expresa que
+\noindent\anclapar{171}\textbf{171. Valores de las cantidades $l,m,n$.} — El grupo de
+ecuaciones (\hyperref[eq:v1-06:34]{II}) expresa que
 \[
 l\,dx+m\,dy+n\,dz
 \]
@@ -1648,7 +1648,7 @@ que esta cantidad es la diferencial, tendremos
 \[
 l=\frac{d\varphi}{dx},\qquad m=\frac{d\varphi}{dy},\qquad n=\frac{d\varphi}{dz}.
 \]
-Derivando la primera de las ecuaciones del grupo (I) respecto a $x$, la
+Derivando la primera de las ecuaciones del grupo (\hyperref[eq:v1-06:33]{I}) respecto a $x$, la
 segunda respecto a $y$, y la tercera respecto a $z$, y sumando después,
 obtendremos
 \[
@@ -1660,7 +1660,7 @@ o, reemplazando $l,m,n$ por las expresiones precedentes,
 \]
 Mostremos que $\varphi$ es una función periódica. Siendo $\mathrm
 L,\mathrm M,\mathrm N$, por hipótesis, funciones periódicas, $l,m,n$ serán,
-según las ecuaciones (I), funciones periódicas de valor medio nulo; por
+según las ecuaciones (\hyperref[eq:v1-06:33]{I}), funciones periódicas de valor medio nulo; por
 consiguiente, las derivadas parciales de la función $\varphi$ serán de la
 forma
 \[
@@ -1697,13 +1697,13 @@ Integrando obtendremos
 \]
 $\varphi$ es, pues, una función periódica, y, puesto que satisface a
 $\Delta\varphi=0$, debe, según la propiedad de las funciones periódicas
-demostrada anteriormente (§170), reducirse a una constante. De ello
+demostrada anteriormente (§\hyperlink{par.170}{170}), reducirse a una constante. De ello
 resulta que $l,m,n$, que son las derivadas parciales de $\varphi$, tienen
 por valor $0$.
 
-\noindent\textbf{172. Investigación de las cantidades $\mathrm L,\mathrm
+\noindent\anclapar{172}\textbf{172. Investigación de las cantidades $\mathrm L,\mathrm
 M,\mathrm N$.} — Siendo nulas las cantidades $l,m,n$, el grupo de
-ecuaciones (I) nos da las relaciones
+ecuaciones (\hyperref[eq:v1-06:33]{I}) nos da las relaciones
 \[
 \frac{d\mathrm N}{dy}-\frac{d\mathrm M}{dz}=0,\qquad
 \frac{d\mathrm L}{dz}-\frac{d\mathrm N}{dx}=0,\qquad
@@ -1717,9 +1717,9 @@ es una diferencial exacta. Designando por $\psi$ la función de la que
 esta cantidad es la diferencial exacta, tendremos
 \begin{equation}
 \mathrm L\,dx+\mathrm M\,dy+\mathrm N\,dz=d\psi,
-\tag{1}
+\tag{1}\label{eq:v1-06:37}
 \end{equation}
-ecuación que puede reemplazar los grupos (I) y (II). Si conociéramos esta
+ecuación que puede reemplazar los grupos (\hyperref[eq:v1-06:33]{I}) y (\hyperref[eq:v1-06:34]{II}). Si conociéramos esta
 función $\psi$ deduciríamos de ella inmediatamente los valores de
 $\mathrm L,\mathrm M,\mathrm N$, que son las derivadas parciales de $\psi$
 respecto a $x,y,z$. Vamos a mostrar que, para valores dados de los valores
@@ -1735,7 +1735,7 @@ Observemos que, siendo $\mathrm L_0,\mathrm M_0,\mathrm N_0$ constantes,
 es una diferencial exacta. Por consiguiente se tiene
 \begin{equation}
 (\mathrm L-\mathrm L_0)\,dx+(\mathrm M-\mathrm M_0)\,dy+(\mathrm N-\mathrm N_0)\,dz=d\chi,
-\tag{2}
+\tag{2}\label{eq:v1-06:38}
 \end{equation}
 representando $d\chi$ la diferencial de una cierta función $\chi$ que
 debe ser periódica. En efecto, las derivadas parciales $\mathrm
@@ -1745,7 +1745,7 @@ M,\mathrm N$ son periódicas; además, el valor medio de cada una de estas
 derivadas es evidentemente nulo. La función $\chi$ debe, pues, ser
 periódica.
 
-La integración de las ecuaciones (1) y (2) da
+La integración de las ecuaciones (\hyperref[eq:v1-06:37]{1}) y (\hyperref[eq:v1-06:38]{2}) da
 \[
 \psi=\mathrm L_0x+\mathrm M_0y+\mathrm N_0z+\chi;
 \]
@@ -1757,12 +1757,12 @@ Por consiguiente, para demostrar que no puede
 existir más que una función $\psi$, nos basta demostrar que no puede
 haber más que una sola función periódica $\chi$.
 
-Para esta demostración consideremos la ecuación (IV). Reemplazando en
+Para esta demostración consideremos la ecuación (\hyperref[eq:v1-06:36]{IV}). Reemplazando en
 ella $\mathrm L,\mathrm M,\mathrm N$ por $d\psi/dx,d\psi/dy,d\psi/dz$, se
 convierte en
 \begin{equation}
 \frac{d}{dx}\rho\frac{d\psi}{dx}+\frac{d}{dy}\rho\frac{d\psi}{dy}+\frac{d}{dz}\rho\frac{d\psi}{dz}=0.
-\tag{3}
+\tag{3}\label{eq:v1-06:39}
 \end{equation}
 Si admitimos que existen dos funciones $\psi_1$ y $\psi_2$ que satisfacen
 esta ecuación, la diferencia $\psi_1-\psi_2$ deberá igualmente satisfacerla.
@@ -1772,7 +1772,7 @@ $\psi_1$ y $\psi_2$; debe, pues, reducirse a una constante. Por
 consiguiente las dos funciones $\psi_1$ y $\psi_2$ no difieren más que por
 una constante.
 
-\noindent\textbf{173.} Mostremos que existe una función $\psi$ que satisface la relación (3).
+\noindent\anclapar{173}\textbf{173.} Mostremos que existe una función $\psi$ que satisface la relación (\hyperref[eq:v1-06:39]{3}).
 
 Consideremos la función
 \[
@@ -1790,7 +1790,7 @@ M,\delta \mathrm N$ de $\mathrm L,\mathrm M,\mathrm N$ satisfacen, en
 virtud de las propiedades de los mínimos, a la relación
 \begin{equation}
 [\rho(\mathrm L\,\delta \mathrm L+\mathrm M\,\delta \mathrm M+\mathrm N\,\delta \mathrm N)]_0=0.
-\tag{4}
+\tag{4}\label{eq:v1-06:40}
 \end{equation}
 Ahora bien, el valor de $\psi$
 \[
@@ -1813,13 +1813,13 @@ y, por tanto,
 [\rho \mathrm N\,\delta \mathrm N]_0&=\Bigl[\rho \mathrm N\frac{d}{dz}\delta\chi\Bigr]_0.
 \end{align*}
 Al sumar miembro a miembro estas relaciones se obtiene una igualdad cuyo
-primer miembro es nulo según la relación (4); se tiene, pues,
+primer miembro es nulo según la relación (\hyperref[eq:v1-06:40]{4}); se tiene, pues,
 \[
 \Bigl[\rho \mathrm L\frac{d}{dx}\delta\chi\Bigr]_0+\Bigl[\rho \mathrm M\frac{d}{dy}\delta\chi\Bigr]_0
 +\Bigl[\rho \mathrm N\frac{d}{dz}\delta\chi\Bigr]_0=0.
 \]
 Si transformamos cada uno de los términos de esta igualdad apoyándonos en
-la propiedad de las funciones periódicas demostrada anteriormente (§170),
+la propiedad de las funciones periódicas demostrada anteriormente (§\hyperlink{par.170}{170}),
 obtendremos
 \[
 \Bigl[\delta\chi\frac{d}{dx}\rho \mathrm L\Bigr]_0+\Bigl[\delta\chi\frac{d}{dy}\rho \mathrm M\Bigr]_0
@@ -1829,7 +1829,7 @@ Debiendo cumplirse esta igualdad cualquiera que sea el valor dado a
 $\delta\chi$, se debe tener
 \begin{equation}
 \frac{d}{dx}\rho \mathrm L+\frac{d}{dy}\rho \mathrm M+\frac{d}{dz}\rho \mathrm N=0.
-\tag{5}
+\tag{5}\label{eq:v1-06:41}
 \end{equation}
 Existe, pues, una función $\chi$ y, por consiguiente, una función $\psi$,
 tales que los valores de $\mathrm L,\mathrm M,\mathrm N$ que de ella se
@@ -1849,7 +1849,7 @@ la forma más general de la función $\psi$ será
 \[
 \psi=\mathrm L_0\psi_1+\mathrm M_0\psi_2+\mathrm N_0\psi_3.
 \]
-En efecto, puesto que $\psi_1,\psi_2,\psi_3$ satisfacen a la ecuación (5),
+En efecto, puesto que $\psi_1,\psi_2,\psi_3$ satisfacen a la ecuación (\hyperref[eq:v1-06:41]{5}),
 la función $\psi$ debe satisfacerla igualmente. Además, los valores medios
 de las derivadas parciales de $\psi$ son en efecto iguales a $\mathrm
 L_0,\mathrm M_0,\mathrm N_0$, pues se tiene
@@ -1866,7 +1866,7 @@ $\mathrm N_0$.
 
 \subsection{Valores de las velocidades de propagación}
 
-\noindent\textbf{174. Valores de las velocidades de propagación.} — La
+\noindent\anclapar{174}\textbf{174. Valores de las velocidades de propagación.} — La
 relación
 \[
 \psi=\mathrm L_0x+\mathrm M_0y+\mathrm N_0z+\chi
@@ -1902,7 +1902,7 @@ $\rho(\mathrm L^2+\mathrm M^2+\mathrm N^2)$ se convierte en
 2[\rho \mathrm L\,\delta \mathrm L_0]_0+2\Bigl[\rho\Bigl(\mathrm L\frac{d}{dx}\delta\chi
 +\mathrm M\frac{d}{dy}\delta\chi+\mathrm N\frac{d}{dz}\delta\chi\Bigr)\Bigr]_0.
 \]
-El segundo término de esta suma es nulo puesto que la relación (5) debe
+El segundo término de esta suma es nulo puesto que la relación (\hyperref[eq:v1-06:41]{5}) debe
 cumplirse. Por consiguiente, igualando los dos valores del incremento, se
 obtiene
 \[
@@ -1914,11 +1914,11 @@ de donde
 \]
 Se tendría para los valores medios de $\rho \mathrm M$ y de $\rho \mathrm
 N$ las cantidades $\mathrm M_0/b,\mathrm N_0/c$. Llevando estas cantidades
-a las ecuaciones del grupo (III), estas ecuaciones se convierten en
+a las ecuaciones del grupo (\hyperref[eq:v1-06:35]{III}), estas ecuaciones se convierten en
 \begin{gather}
 \frac{\mathrm V^2\mathrm L_0}{a}=\mathrm L_0-\alpha(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0),\notag\\
 \frac{\mathrm V^2\mathrm M_0}{b}=\mathrm M_0-\beta(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0),
-\tag{V}\\
+\tag{V}\label{eq:v1-06:42}\\
 \frac{\mathrm V^2\mathrm N_0}{c}=\mathrm N_0-\gamma(\alpha \mathrm L_0+\beta \mathrm M_0+\gamma \mathrm N_0),\notag
 \end{gather}
 de donde podremos sacar cantidades proporcionales a $\mathrm L_0,\mathrm
@@ -1934,7 +1934,7 @@ considerar el grupo de ecuaciones que precede. Es fácil ponerlas bajo una
 forma ya conocida poniendo
 \begin{equation}
 \mathrm L_0=\mathrm Aa,\qquad \mathrm M_0=\mathrm Bb,\qquad \mathrm N_0=\mathrm Cc,
-\tag{6}
+\tag{6}\label{eq:v1-06:43}
 \end{equation}
 y
 \[
@@ -1945,7 +1945,7 @@ obtenemos entonces
 \mathrm V^2\mathrm A=a\mathrm A-\alpha \mathrm H,\qquad
 \mathrm V^2\mathrm B=b\mathrm B-\beta \mathrm H,\qquad
 \mathrm V^2\mathrm C=c\mathrm C-\gamma \mathrm H.
-\tag{VI}
+\tag{VI}\label{eq:v1-06:44}
 \end{equation}
 Estas son las ecuaciones que hemos deducido de las hipótesis de Fresnel;
 conducen a la ecuación siguiente:
@@ -1956,9 +1956,9 @@ que da las velocidades de propagación de una onda plana.
 
 \subsection{Dirección de las vibraciones de una onda plana}
 
-\noindent\textbf{175. Dirección de las vibraciones de una onda plana.} —
+\noindent\anclapar{175}\textbf{175. Dirección de las vibraciones de una onda plana.} —
 Si $\mathrm A,\mathrm B,\mathrm C$ son las componentes de la vibración de
-Fresnel, las de la vibración de M.~Sarrau serán, según las relaciones (6),
+Fresnel, las de la vibración de M.~Sarrau serán, según las relaciones (\hyperref[eq:v1-06:43]{6}),
 \[
 \mathrm Aa,\qquad \mathrm Bb,\qquad \mathrm Cc.
 \]
@@ -1976,7 +1976,7 @@ están en el plano de la onda; la tercera, que estas dos vibraciones son
 rectangulares. Van a permitirnos hallar la dirección de la vibración
 según M.~Sarrau.
 
-Multipliquemos las ecuaciones (VI) por $\mathrm A',\mathrm B',\mathrm C'$
+Multipliquemos las ecuaciones (\hyperref[eq:v1-06:44]{VI}) por $\mathrm A',\mathrm B',\mathrm C'$
 y sumemos; tendremos
 \[
 \mathrm V^2\sum \mathrm{AA}'=\sum a\mathrm{AA}'-\mathrm H\sum \alpha \mathrm A',
@@ -2007,7 +2007,7 @@ indicar cuál de estas tres teorías debe ser definitivamente aceptada.
 
 \subsection{Ecuaciones del movimiento}
 
-\noindent\textbf{176. Ecuaciones del movimiento.} — Hemos expuesto, a
+\noindent\anclapar{176}\textbf{176. Ecuaciones del movimiento.} — Hemos expuesto, a
 propósito de la dispersión, las hipótesis particulares de M.~Boussinesq, y
 hemos visto que las ecuaciones del movimiento de una molécula de éter
 son\footnote{A partir de aquí la numeración de las ecuaciones vuelve a
@@ -2052,21 +2052,21 @@ se convertirán en
 \frac1a\frac{d^2\xi}{dt^2}=\Delta\xi-\frac{d\Theta}{dx},\qquad
 \frac1b\frac{d^2\eta}{dt^2}=\Delta\eta-\frac{d\Theta}{dy},\qquad
 \frac1c\frac{d^2\zeta}{dt^2}=\Delta\zeta-\frac{d\Theta}{dz}.
-\tag{1}
+\tag{1}\label{eq:v1-06:45}
 \end{equation}
 
 \subsection{Propagación de una onda plana}
 
-\noindent\textbf{177. Propagación de una onda plana.} — Sean
+\noindent\anclapar{177}\textbf{177. Propagación de una onda plana.} — Sean
 $\xi,\eta,\zeta$ las componentes de las vibraciones de una onda plana;
 podemos poner
 \begin{equation}
 \xi=\mathrm L_0e^{\mathrm P},\qquad \eta=\mathrm M_0e^{\mathrm P},\qquad
 \zeta=\mathrm N_0e^{\mathrm P}.
-\tag{2}
+\tag{2}\label{eq:v1-06:46}
 \end{equation}
 Si calculamos entonces cuáles son los valores de las cantidades que entran
-en las ecuaciones (1), encontramos
+en las ecuaciones (\hyperref[eq:v1-06:45]{1}), encontramos
 \[
 \frac{d^2\xi}{dt^2}=-\frac{4\pi^2}{\lambda^2}\mathrm V^2\mathrm L_0e^{\mathrm P},\qquad
 \frac{d\xi}{dx}=+\frac{2i\pi}{\lambda}\alpha\mathrm L_0e^{\mathrm P},\qquad
@@ -2084,7 +2084,7 @@ y solo con este signo se obtienen las ecuaciones que siguen.~(N.~del T.)}
 \Delta\xi=-\frac{4\pi^2}{\lambda^2}\mathrm L_0e^{\mathrm P}.
 \]
 Llevando estos valores de $d^2\xi/dt^2$, $d\Theta/dx$, $\Delta\xi$ a la
-primera de las ecuaciones del movimiento (1), obtendremos una nueva
+primera de las ecuaciones del movimiento (\hyperref[eq:v1-06:45]{1}), obtendremos una nueva
 ecuación a la cual uniremos las dos que de ella se deducen, y tendremos
 \begin{gather*}
 \frac{\mathrm V^2\mathrm L_0}{a}=\mathrm L_0-\alpha(\alpha\mathrm L_0+\beta\mathrm M_0+\gamma\mathrm N_0),\\
@@ -2092,50 +2092,50 @@ ecuación a la cual uniremos las dos que de ella se deducen, y tendremos
 \frac{\mathrm V^2\mathrm N_0}{c}=\mathrm N_0-\gamma(\alpha\mathrm L_0+\beta\mathrm M_0+\gamma\mathrm N_0).
 \end{gather*}
 Estas ecuaciones son precisamente las que hemos deducido de las hipótesis
-de M.~Sarrau (§174);\footnote{El original remite aquí al §175; las ecuaciones (V) se encuentran en el §174.~(N.~del T.)} la teoría de M.~Boussinesq debe, pues, conducir a las
+de M.~Sarrau (§\hyperlink{par.174}{174});\footnote{El original remite aquí al §175; las ecuaciones (\hyperref[eq:v1-06:42]{V}) se encuentran en el §\hyperlink{par.174}{174}.~(N.~del T.)} la teoría de M.~Boussinesq debe, pues, conducir a las
 mismas consecuencias que la de M.~Sarrau.
 
 \subsection{Relaciones entre las componentes de las vibraciones de
 Fresnel, de Neumann y de M.~Sarrau}
 
-\noindent\textbf{178. Relaciones entre las componentes de las vibraciones
-de Fresnel, de Neumann, de M.~Sarrau.} — Se puede dar a las ecuaciones (1)
+\noindent\anclapar{178}\textbf{178. Relaciones entre las componentes de las vibraciones
+de Fresnel, de Neumann, de M.~Sarrau.} — Se puede dar a las ecuaciones (\hyperref[eq:v1-06:45]{1})
 del movimiento otra forma poniendo
 \begin{gather}
 \mathrm X=\frac{d\zeta}{dy}-\frac{d\eta}{dz},\notag\\
 \mathrm Y=\frac{d\xi}{dz}-\frac{d\zeta}{dx},
-\tag{I}\\
+\tag{I}\label{eq:v1-06:47}\\
 \mathrm Z=\frac{d\eta}{dx}-\frac{d\xi}{dy},\notag
 \end{gather}
 y
 \begin{gather}
 u=\frac{d\mathrm Z}{dy}-\frac{d\mathrm Y}{dz},\notag\\
 v=\frac{d\mathrm X}{dz}-\frac{d\mathrm Z}{dx},
-\tag{II}\\
+\tag{II}\label{eq:v1-06:48}\\
 w=\frac{d\mathrm Y}{dx}-\frac{d\mathrm X}{dy}.\notag
 \end{gather}
 La sustitución en $u,v,w$ de los valores de $\mathrm X,\mathrm Y,\mathrm Z$
-dados por el grupo (I) conduce a
+dados por el grupo (\hyperref[eq:v1-06:47]{I}) conduce a
 \[
 u=-\Delta\xi+\frac{d\Theta}{dx}
 \]
-y dos igualdades análogas; por consiguiente las ecuaciones (1) se
+y dos igualdades análogas; por consiguiente las ecuaciones (\hyperref[eq:v1-06:45]{1}) se
 convierten en\footnote{El original imprime «les équations (I)
 deviennent» y, a continuación, $\frac{d^2\xi}{dt^2}=au$,
 $\frac{d^2\eta}{dt^2}=bu$, $\frac{d^2\zeta}{dt^2}=cu$. Hay ahí tres
-erratas. La referencia es a las ecuaciones del movimiento (1), no al
-grupo (I), que solo define $\mathrm X,\mathrm Y,\mathrm Z$. Los segundos
+erratas. La referencia es a las ecuaciones del movimiento (\hyperref[eq:v1-06:45]{1}), no al
+grupo (\hyperref[eq:v1-06:47]{I}), que solo define $\mathrm X,\mathrm Y,\mathrm Z$. Los segundos
 miembros de las dos últimas deben ser $bv$ y $cw$, como lo exigen el
 párrafo siguiente, donde $\xi,\eta,\zeta$ quedan ligados a las tres
-cantidades $u,v,w$, y la forma $au^2+bv^2+cw^2$ del §179. Por último, el signo: puesto que
-$\Delta\xi-\frac{d\Theta}{dx}=-u$, la primera de las ecuaciones (1) da
+cantidades $u,v,w$, y la forma $au^2+bv^2+cw^2$ del §\hyperlink{par.179}{179}. Por último, el signo: puesto que
+$\Delta\xi-\frac{d\Theta}{dx}=-u$, la primera de las ecuaciones (\hyperref[eq:v1-06:45]{1}) da
 $\frac{d^2\xi}{dt^2}=-au$; es también el signo que el propio autor emplea
-en las ecuaciones (IV) del §179,
+en las ecuaciones (\hyperref[eq:v1-06:51]{IV}) del §\hyperlink{par.179}{179},
 $\frac{d^2\xi}{dt^2}=-\frac12\frac{d\mathrm F}{du}=-au$.~(N.~del T.)}
 \begin{equation}
 \frac{d^2\xi}{dt^2}=-au,\qquad \frac{d^2\eta}{dt^2}=-bv,\qquad
 \frac{d^2\zeta}{dt^2}=-cw.
-\tag{III}
+\tag{III}\label{eq:v1-06:49}
 \end{equation}
 Vamos a mostrar que, siendo $\xi,\eta,\zeta$ las componentes de la
 vibración de M.~Sarrau, $\mathrm X,\mathrm Y,\mathrm Z$ son proporcionales
@@ -2143,7 +2143,7 @@ a las de la vibración de Neumann, y $u,v,w$ a las de la vibración de
 Fresnel.
 
 Si en $\mathrm X,\mathrm Y,\mathrm Z$ reemplazamos las derivadas parciales
-de $\xi,\eta,\zeta$ por sus valores tomados de las relaciones (2),
+de $\xi,\eta,\zeta$ por sus valores tomados de las relaciones (\hyperref[eq:v1-06:46]{2}),
 obtenemos para una de estas cantidades, $\mathrm X$,
 \[
 \mathrm X=\frac{2i\pi}{\lambda}e^{\mathrm P}(\beta\mathrm N_0-\gamma\mathrm M_0);
@@ -2153,7 +2153,7 @@ y si ponemos
 \mathrm A'=\beta\mathrm N_0-\gamma\mathrm M_0,\qquad
 \mathrm B'=\gamma\mathrm L_0-\alpha\mathrm N_0,\qquad
 \mathrm C'=\alpha\mathrm M_0-\beta\mathrm L_0,
-\tag{3}
+\tag{3}\label{eq:v1-06:50}
 \end{equation}
 tendremos para $\mathrm X,\mathrm Y,\mathrm Z$
 \[
@@ -2163,7 +2163,7 @@ tendremos para $\mathrm X,\mathrm Y,\mathrm Z$
 \]
 es decir, que $\mathrm X,\mathrm Y,\mathrm Z$ son respectivamente
 proporcionales a $\mathrm A',\mathrm B',\mathrm C'$. Ahora bien, de las
-relaciones precedentes (3) deducimos inmediatamente las dos siguientes,
+relaciones precedentes (\hyperref[eq:v1-06:50]{3}) deducimos inmediatamente las dos siguientes,
 \[
 \mathrm A'\alpha+\mathrm B'\beta+\mathrm C'\gamma=0,\qquad
 \mathrm A'\mathrm L_0+\mathrm B'\mathrm M_0+\mathrm C'\mathrm N_0=0.
@@ -2212,37 +2212,37 @@ dirección $\mathrm A,\mathrm B,\mathrm C$ está en el plano de la onda, la
 segunda, que esta dirección es normal a la vibración de Neumann.
 
 En la teoría electromagnética de la luz se reencuentran los tres grupos
-de ecuaciones (I), (II), (III); en esta teoría, $d\xi/dt,d\eta/dt,d\zeta/dt$
-son las componentes de la \emph{fuerza electromotriz}, $\mathrm X,\mathrm Y,\mathrm Z$\footnote{El original imprime aquí $x,y,z$; se trata evidentemente de las cantidades $\mathrm X,\mathrm Y,\mathrm Z$ del grupo (I).~(N.~del T.)} las de la
+de ecuaciones (\hyperref[eq:v1-06:47]{I}), (\hyperref[eq:v1-06:48]{II}), (\hyperref[eq:v1-06:49]{III}); en esta teoría, $d\xi/dt,d\eta/dt,d\zeta/dt$
+son las componentes de la \emph{fuerza electromotriz}, $\mathrm X,\mathrm Y,\mathrm Z$\footnote{El original imprime aquí $x,y,z$; se trata evidentemente de las cantidades $\mathrm X,\mathrm Y,\mathrm Z$ del grupo (\hyperref[eq:v1-06:47]{I}).~(N.~del T.)} las de la
 \emph{fuerza magnética}, y $u,v,w$ las del \emph{desplazamiento eléctrico}.
 
 \subsection{Cambios de ejes de coordenadas}
 
-\noindent\textbf{179. Cambios de ejes de coordenadas.} — Las ecuaciones
+\noindent\anclapar{179}\textbf{179. Cambios de ejes de coordenadas.} — Las ecuaciones
 del movimiento en las diversas teorías de la doble refracción se han
 establecido tomando como ejes de coordenadas los ejes particulares, los
 ejes de simetría óptica del medio. Las ecuaciones del movimiento puestas
-bajo la forma (III) presentan la gran ventaja de prestarse fácilmente a un
+bajo la forma (\hyperref[eq:v1-06:49]{III}) presentan la gran ventaja de prestarse fácilmente a un
 cambio de ejes y de dar fácilmente los cosenos directores de la vibración
 de M.~Sarrau. Las relaciones que existen entre las direcciones de las
 vibraciones de Fresnel, de Neumann y de M.~Sarrau, siendo independientes
 de la elección de los ejes de coordenadas con tal de que sean
-rectangulares, los grupos de relaciones (I) y (II) permitirán siempre
+rectangulares, los grupos de relaciones (\hyperref[eq:v1-06:47]{I}) y (\hyperref[eq:v1-06:48]{II}) permitirán siempre
 hallar los cosenos directores de las vibraciones de Neumann y de Fresnel
 cuando se conozcan las componentes $\xi,\eta,\zeta$ de la vibración de
-M.~Sarrau. Busquemos, pues, en qué se convierten las ecuaciones (III) cuando
+M.~Sarrau. Busquemos, pues, en qué se convierten las ecuaciones (\hyperref[eq:v1-06:49]{III}) cuando
 se hace un cambio de ejes.
 
 Pongamos
 \[
 au^2+bv^2+cw^2=\mathrm F(u,v,w).
 \]
-Las ecuaciones (III) pueden entonces escribirse
+Las ecuaciones (\hyperref[eq:v1-06:49]{III}) pueden entonces escribirse
 \begin{equation}
 \frac{d^2\xi}{dt^2}=-\frac12\frac{d\mathrm F}{du},\qquad
 \frac{d^2\eta}{dt^2}=-\frac12\frac{d\mathrm F}{dv},\qquad
 \frac{d^2\zeta}{dt^2}=-\frac12\frac{d\mathrm F}{dw}.
-\tag{IV}
+\tag{IV}\label{eq:v1-06:51}
 \end{equation}
 La ecuación del plano tangente al elipsoide $\mathrm F=1$ en el punto $\mathrm
 P$ de coordenadas $-u,-v,-w$ es
@@ -2270,12 +2270,12 @@ por una construcción independiente de los ejes.~(N.~del T.)} El punto
 $\mathrm S$ deduciéndose del punto $\mathrm P$ por una construcción
 geométrica independiente de la dirección de los ejes, los valores de
 $d^2\xi/dt^2,d^2\eta/dt^2,d^2\zeta/dt^2$ tendrán siempre la misma forma
-cualesquiera que sean los ejes. Las ecuaciones (IV) serán siempre
+cualesquiera que sean los ejes. Las ecuaciones (\hyperref[eq:v1-06:51]{IV}) serán siempre
 verdaderas, pero $\mathrm F$ tendrá por expresión, en el caso más general,
 \[
 \mathrm F=au^2+bv^2+cw^2+2dvw+2euw+2fuv.
 \]
-Desarrollando los segundos miembros de las ecuaciones (IV), se obtiene
+Desarrollando los segundos miembros de las ecuaciones (\hyperref[eq:v1-06:51]{IV}), se obtiene
 entonces
 \[
 \frac{d^2\xi}{dt^2}=-(au+fv+ew),\qquad
@@ -2299,7 +2299,7 @@ $\mathrm{OS}=1/\mathrm{OT}$.}
 
 \subsection{Superficie de onda}
 
-\noindent\textbf{180. Superficie de onda.} — Si suponemos el éter
+\noindent\anclapar{180}\textbf{180. Superficie de onda.} — Si suponemos el éter
 primitivamente en reposo y que, en el origen de los tiempos, se perturban
 las moléculas contenidas en una esfera de radio muy pequeño, las moléculas
 en movimiento al cabo de la unidad de tiempo pertenecerán a una cierta
@@ -2355,7 +2355,7 @@ $Q_1Q_1'$, que según el principio de Huygens debe confundirse con $QQ'$.}
 
 \subsection{Dirección del rayo luminoso}
 
-\noindent\textbf{181. Dirección del rayo luminoso.} — He aquí cómo se
+\noindent\anclapar{181}\textbf{181. Dirección del rayo luminoso.} — He aquí cómo se
 puede, apoyándose en el principio de Huygens, determinar la dirección del
 rayo luminoso. Sea $P$ (figura~\ref{fig:cap6-3}) la posición del plano de
 la onda en un instante cualquiera, y $P'$ la nueva posición del plano de
@@ -2381,7 +2381,7 @@ plano tangente paralelo al plano de la onda.
 \end{enunciado}
 
 Vamos a aplicar esta regla sin preocuparnos por las objeciones que suscita
-el principio de Huygens. Daremos, por lo demás, más adelante (§189) una
+el principio de Huygens. Daremos, por lo demás, más adelante (§\hyperlink{par.189}{189}) una
 demostración rigurosa.
 
 \begin{figure}[ht]
@@ -2392,7 +2392,7 @@ plano $P$, su imagen $A'B'$ en el plano $P'$, y el rayo $OO'$.}
 \label{fig:cap6-3}
 \end{figure}
 
-\noindent\textbf{182.} Sean $\alpha,\beta,\gamma$ los cosenos directores
+\noindent\anclapar{182}\textbf{182.} Sean $\alpha,\beta,\gamma$ los cosenos directores
 de la normal a una onda plana, $V$ la velocidad de propagación de esta
 onda, y $x,y,z$ las coordenadas del punto donde la superficie de onda es
 encontrada por el rayo luminoso que pasa por el origen. Perteneciendo
@@ -2400,46 +2400,46 @@ este punto al plano ocupado por la onda al cabo de la unidad de tiempo,
 sus coordenadas satisfacen la ecuación
 \begin{equation}
 \alpha x+\beta y+\gamma z=\mathrm V;
-\tag{1}
+\tag{1}\label{eq:v1-06:52}
 \end{equation}
 como pertenece igualmente a la envolvente de este plano, se tiene también
 \begin{equation}
 x\,d\alpha+y\,d\beta+z\,d\gamma=d\mathrm V.
-\tag{2}
+\tag{2}\label{eq:v1-06:53}
 \end{equation}
 En cuanto a la velocidad de propagación $V$, sabemos que en todas las
 teorías de la doble refracción que hemos expuesto, está dada por la
 ecuación
 \begin{equation}
 \frac{\alpha^2}{\mathrm V^2-a}+\frac{\beta^2}{\mathrm V^2-b}+\frac{\gamma^2}{\mathrm V^2-c}=\mathrm F(\alpha,\beta,\gamma,\mathrm V)=0,
-\tag{3}
+\tag{3}\label{eq:v1-06:54}
 \end{equation}
 que, por diferenciación, da
 \[
 \frac{d\mathrm F}{d\alpha}d\alpha+\frac{d\mathrm F}{d\beta}d\beta+\frac{d\mathrm F}{d\gamma}d\gamma+\frac{d\mathrm F}{d\mathrm V}d\mathrm V=0.
 \]
-Reemplazando aquí $d\mathrm V$ por el primer miembro de la igualdad (2),
+Reemplazando aquí $d\mathrm V$ por el primer miembro de la igualdad (\hyperref[eq:v1-06:53]{2}),
 esta ecuación se convierte en
 \begin{equation}
 \Bigl(\frac{d\mathrm F}{d\alpha}+x\frac{d\mathrm F}{d\mathrm V}\Bigr)d\alpha
 +\Bigl(\frac{d\mathrm F}{d\beta}+y\frac{d\mathrm F}{d\mathrm V}\Bigr)d\beta
 +\Bigl(\frac{d\mathrm F}{d\gamma}+z\frac{d\mathrm F}{d\mathrm V}\Bigr)d\gamma=0.
-\tag{4}
+\tag{4}\label{eq:v1-06:55}
 \end{equation}
 Por lo demás, $\alpha,\beta,\gamma$ están ligados por la relación
 $\alpha^2+\beta^2+\gamma^2=1$, que da por diferenciación
 \begin{equation}
 \alpha\,d\alpha+\beta\,d\beta+\gamma\,d\gamma=0.
-\tag{5}
+\tag{5}\label{eq:v1-06:56}
 \end{equation}
-Las dos relaciones (4) y (5), satisfechas a la vez para todos los valores
+Las dos relaciones (\hyperref[eq:v1-06:55]{4}) y (\hyperref[eq:v1-06:56]{5}), satisfechas a la vez para todos los valores
 que se puedan dar a $d\alpha$ y $d\beta$, deben ser idénticas; tendremos,
 pues, introduciendo una constante arbitraria $\mathrm K$,
 \begin{equation}
 \frac{d\mathrm F}{d\alpha}+x\frac{d\mathrm F}{d\mathrm V}=\mathrm K\alpha,\qquad
 \frac{d\mathrm F}{d\beta}+y\frac{d\mathrm F}{d\mathrm V}=\mathrm K\beta,\qquad
 \frac{d\mathrm F}{d\gamma}+z\frac{d\mathrm F}{d\mathrm V}=\mathrm K\gamma.
-\tag{6}
+\tag{6}\label{eq:v1-06:57}
 \end{equation}
 
 Busquemos los valores de $K$ y de las
@@ -2449,19 +2449,19 @@ que la velocidad de propagación $V$ satisface las ecuaciones
 \mathrm{AV}^2=a\mathrm A-\alpha\mathrm H,\qquad
 \mathrm{BV}^2=b\mathrm B-\beta\mathrm H,\qquad
 \mathrm{CV}^2=c\mathrm C-\gamma\mathrm H,
-\tag{I}
+\tag{I}\label{eq:v1-06:58}
 \end{equation}
 donde
 \[
 \mathrm H=\mathrm Aa\alpha+\mathrm Bb\beta+\mathrm Cc\gamma,
 \]
-y que, por eliminación de $H$, nos condujeron (§154) a la ecuación (3).
+y que, por eliminación de $H$, nos condujeron (§\hyperlink{par.154}{154}) a la ecuación (\hyperref[eq:v1-06:54]{3}).
 Tendremos
 \[
 \frac{d\mathrm F}{d\alpha}=\frac{2\alpha}{\mathrm V^2-a},
 \]
 y, reemplazando $\mathrm V^2-a$ por su valor tomado de la primera de las
-ecuaciones del grupo (I),
+ecuaciones del grupo (\hyperref[eq:v1-06:58]{I}),
 \[
 \frac{d\mathrm F}{d\alpha}=-\frac{2\mathrm A}{\mathrm H}.
 \]
@@ -2474,7 +2474,7 @@ Para la derivada respecto de $V$ tendremos
 =-2\mathrm V\sum\frac{\alpha^2}{(\mathrm V^2-a)^2}
 =-\frac{2\mathrm V}{\mathrm H^2}\sum\mathrm A^2.
 \]
-Ahora bien, hemos visto (§155) que si el punto $A,B,C$ está sobre el
+Ahora bien, hemos visto (§\hyperlink{par.155}{155}) que si el punto $A,B,C$ está sobre el
 elipsoide de elasticidad, se tiene
 \[
 \mathrm V=\frac{1}{\sqrt{\mathrm A^2+\mathrm B^2+\mathrm C^2}};
@@ -2484,7 +2484,7 @@ resulta
 \frac{d\mathrm F}{d\mathrm V}=-\frac{2\mathrm V}{\mathrm H^2}\cdot\frac{1}{\mathrm V^2}=-\frac{2}{\mathrm{VH}^2}.
 \]
 
-Calculemos el coeficiente $K$. Para ello multipliquemos las ecuaciones (6)
+Calculemos el coeficiente $K$. Para ello multipliquemos las ecuaciones (\hyperref[eq:v1-06:57]{6})
 por $\alpha,\beta,\gamma$ y sumemos; tendremos
 \[
 \mathrm K=\sum\alpha\frac{d\mathrm F}{d\alpha}+\frac{d\mathrm F}{d\mathrm V}\sum\alpha x;
@@ -2493,21 +2493,21 @@ pero
 \[
 \sum\alpha\frac{d\mathrm F}{d\alpha}=-\sum\frac{2\mathrm A\alpha}{\mathrm H}=0,
 \]
-y, según la ecuación (1), $\sum\alpha x=\mathrm V$. Por consiguiente
+y, según la ecuación (\hyperref[eq:v1-06:52]{1}), $\sum\alpha x=\mathrm V$. Por consiguiente
 \[
 \mathrm K=\frac{d\mathrm F}{d\mathrm V}\,\mathrm V=-\frac{2}{\mathrm H^2}.
 \]
 Llevando estos valores de $K$ y de las derivadas parciales a las
-ecuaciones (6), y multiplicando después por $-\mathrm H^2/2$,\footnote{El
+ecuaciones (\hyperref[eq:v1-06:57]{6}), y multiplicando después por $-\mathrm H^2/2$,\footnote{El
 original dice «multipliant par $-\frac{2}{\mathrm H^2}$»; es por
 $-\frac{\mathrm H^2}{2}$ por lo que hay que multiplicar para obtener las
-ecuaciones (II).~(N.~del T.)}
+ecuaciones (\hyperref[eq:v1-06:48]{II}).~(N.~del T.)}
 obtendremos
 \begin{equation}
 \mathrm{AH}+\frac{x}{\mathrm V}=\alpha,\qquad
 \mathrm{BH}+\frac{y}{\mathrm V}=\beta,\qquad
 \mathrm{CH}+\frac{z}{\mathrm V}=\gamma,
-\tag{II}
+\tag{II}\label{eq:v1-06:59}
 \end{equation}
 ecuaciones que nos darán las coordenadas $x,y,z$ del punto de
 intersección de la superficie de onda por el rayo luminoso.
@@ -2515,10 +2515,10 @@ intersección de la superficie de onda por el rayo luminoso.
 \subsection{Relaciones entre la dirección del rayo luminoso y las de las
 vibraciones}
 
-\noindent\textbf{183. Relaciones entre la dirección del rayo luminoso y
+\noindent\anclapar{183}\textbf{183. Relaciones entre la dirección del rayo luminoso y
 las de las vibraciones.} — Consideremos la vibración de Neumann, cuyos cosenos directores son
 proporcionales a $A',B',C'$. Si multiplicamos las ecuaciones del grupo
-(II) por $A',B',C'$ obtenemos, para la suma de estos productos,
+(\hyperref[eq:v1-06:59]{II}) por $A',B',C'$ obtenemos, para la suma de estos productos,
 \[
 \mathrm H\sum\mathrm{AA}'+\frac1{\mathrm V}\sum\mathrm A'x=\sum\mathrm A'\alpha.
 \]
@@ -2538,7 +2538,7 @@ luminoso}.
 
 Tomemos ahora la vibración de M.~Sarrau, cuyos cosenos directores son
 proporcionales a $\mathrm{A}a,\mathrm{B}b,\mathrm{C}c$. Multiplicando
-respectivamente cada una de las ecuaciones (II) por estas cantidades y
+respectivamente cada una de las ecuaciones (\hyperref[eq:v1-06:59]{II}) por estas cantidades y
 sumando, tenemos
 \[
 \mathrm H\sum a\mathrm A^2+\frac1{\mathrm V}\sum a\mathrm Ax=\sum\mathrm Aa\alpha.
@@ -2555,20 +2555,20 @@ luminoso}.
 
 \subsection{Ecuación de la superficie de onda}
 
-\noindent\textbf{184. Ecuación de la superficie de onda.} — La ecuación
+\noindent\anclapar{184}\textbf{184. Ecuación de la superficie de onda.} — La ecuación
 de esta superficie se obtendrá eliminando $\alpha,\beta,\gamma,A,B,C$ y
-$V$ entre las ecuaciones que forman los grupos (I) y (II) y la siguiente
+$V$ entre las ecuaciones que forman los grupos (\hyperref[eq:v1-06:58]{I}) y (\hyperref[eq:v1-06:59]{II}) y la siguiente
 \begin{equation}
 \mathrm{A}ax+\mathrm{B}by+\mathrm{C}cz=0,
-\tag{IV}
+\tag{IV}\label{eq:v1-06:60}
 \end{equation}
-que acabamos de deducir del grupo (II).
+que acabamos de deducir del grupo (\hyperref[eq:v1-06:59]{II}).
 
-La primera de las ecuaciones (II) puede escribirse
+La primera de las ecuaciones (\hyperref[eq:v1-06:59]{II}) puede escribirse
 \[
 \frac{x\mathrm H}{\mathrm V}=\alpha\mathrm H-\mathrm{AH}^2,
 \]
-y la primera de las ecuaciones (I) nos da
+y la primera de las ecuaciones (\hyperref[eq:v1-06:58]{I}) nos da
 \[
 \alpha\mathrm H=\mathrm A(a-\mathrm V^2).
 \]
@@ -2577,7 +2577,7 @@ Tendremos, pues,
 \frac{x\mathrm H}{\mathrm V}=\mathrm A(a-\mathrm V^2-\mathrm H^2).
 \]
 Busquemos el valor de $V^2+H^2$. Para ello saquemos de las ecuaciones
-(II) los valores de $x,y,z$ y formemos los cuadrados de estas cantidades;
+(\hyperref[eq:v1-06:59]{II}) los valores de $x,y,z$ y formemos los cuadrados de estas cantidades;
 tendremos:
 \[
 x=\alpha\mathrm V-\mathrm{AHV},\qquad x^2=\alpha^2\mathrm V^2-2\mathrm A\alpha\mathrm{HV}^2+\mathrm A^2\mathrm H^2\mathrm V^2,
@@ -2610,7 +2610,7 @@ y, por simetría,
 \frac{z}{r^2-c}=-\frac{\mathrm{CV}}{\mathrm H}.
 \]
 Tenemos así cantidades proporcionales a $A,B,C$ que, llevadas en lugar de
-$A,B,C$ a la ecuación (IV), nos darán
+$A,B,C$ a la ecuación (\hyperref[eq:v1-06:60]{IV}), nos darán
 \[
 \frac{ax^2}{r^2-a}+\frac{by^2}{r^2-b}+\frac{cz^2}{r^2-c}=0;
 \]
@@ -2636,7 +2636,7 @@ ecuación que no es más que de cuarto grado.
 
 \subsection{Construcción geométrica de la superficie de onda}
 
-\noindent\textbf{185. Construcción geométrica de la superficie de onda.}
+\noindent\anclapar{185}\textbf{185. Construcción geométrica de la superficie de onda.}
 — Consideremos una onda plana y tomemos como plano de la figura un plano
 perpendicular al plano de onda y que pase por la vibración de Fresnel.
 Esta vibración estará representada por la recta $OF$ (figura~\ref{fig:cap6-4}).
@@ -2715,7 +2715,7 @@ luminoso $OM$.}
 
 \subsection{Secciones de la superficie de onda por los planos de simetría}
 
-\noindent\textbf{186. Secciones de la superficie de onda por los planos
+\noindent\anclapar{186}\textbf{186. Secciones de la superficie de onda por los planos
 de simetría.} — Tomemos como planos de la figura uno de los tres planos
 de simetría óptica del medio. Siendo estos planos los planos principales
 del elipsoide de elasticidad, serán igualmente los planos principales del
@@ -2771,7 +2771,7 @@ positivas, para $a>b>c$: la curva compuesta que resulta de las dos hojas
 \subsection{Ombligos y planos tangentes singulares de la superficie de
 onda}
 
-\noindent\textbf{187. Ombligos y planos tangentes singulares de la
+\noindent\anclapar{187}\textbf{187. Ombligos y planos tangentes singulares de la
 superficie de onda.} — Consideremos un plano cíclico del elipsoide
 recíproco. Todos los radios vectores de esta sección serán ejes iguales; por
 consiguiente, a un plano cíclico no corresponde más que un solo punto $M$
@@ -2842,8 +2842,8 @@ el análisis matemático y solo después observado en el laboratorio.
 
 \subsection{Propagación rectilínea de la luz en un medio isótropo}
 
-\noindent\textbf{188. Propagación rectilínea de la luz en un medio
-isótropo.} — Hemos determinado más arriba (§181) la dirección del rayo
+\noindent\anclapar{188}\textbf{188. Propagación rectilínea de la luz en un medio
+isótropo.} — Hemos determinado más arriba (§\hyperlink{par.181}{181}) la dirección del rayo
 luminoso en un medio cristalizado apoyándonos en el principio de Huygens;
 pero este principio, cualesquiera que sean la utilidad y la importancia de
 su papel en óptica, se presta a un gran número de objeciones de las que
@@ -2865,7 +2865,7 @@ con $\Theta=0$.
 Busquemos satisfacer estas ecuaciones haciendo:
 \begin{equation}
 \xi=Ae^{\mathrm P},\qquad \eta=Be^{\mathrm P},\qquad \zeta=Ce^{\mathrm P},
-\tag{1}
+\tag{1}\label{eq:v1-06:61}
 \end{equation}
 donde
 \[
@@ -2893,7 +2893,7 @@ que, por consiguiente, sus derivadas no son finitas; en ese caso, en
 efecto, se producen fenómenos de difracción y hay desviación del rayo
 luminoso.
 
-Sustituyamos los valores (1) en la primera de las ecuaciones del
+Sustituyamos los valores (\hyperref[eq:v1-06:61]{1}) en la primera de las ecuaciones del
 movimiento; vendrá, dividiendo por $-e^{\mathrm P}4\pi^2/\lambda^2$,
 \[
 \rho\Bigl(\mathrm V^2\mathrm A-\frac{\lambda}{i\pi}\mathrm V\frac{dA}{dt}-\frac{\lambda^2}{4\pi^2}\frac{d^2A}{dt^2}\Bigr)
@@ -2905,20 +2905,20 @@ desaparecen; los dos miembros contendrán entonces el factor $\lambda/i\pi$.
 Si hacemos desaparecer este factor, quedará simplemente
 \begin{equation}
 \frac{dA}{dt}+\mathrm V\frac{dA}{dz}=0.
-\tag{2}
+\tag{2}\label{eq:v1-06:62}
 \end{equation}
 Se hallaría del mismo modo
 \[
 \frac{dB}{dt}+\mathrm V\frac{dB}{dz}=0,\qquad
 \frac{dC}{dt}+\mathrm V\frac{dC}{dz}=0.
 \]
-Si sustituimos los valores (1) en la ecuación $\Theta=0$ y la dividimos
+Si sustituimos los valores (\hyperref[eq:v1-06:61]{1}) en la ecuación $\Theta=0$ y la dividimos
 por $e^{\mathrm P}$, vendrá
 \[
 \frac{2i\pi}{\lambda}C+\frac{dA}{dx}+\frac{dB}{dy}+\frac{dC}{dz}=0.
 \]
 Esta ecuación nos muestra que $C$ es un infinitamente pequeño del mismo
-orden que $\lambda$. En cuanto a la ecuación (2), tiene por integral
+orden que $\lambda$. En cuanto a la ecuación (\hyperref[eq:v1-06:62]{2}), tiene por integral
 general:
 \[
 A=\text{función arbitraria de }x,y\text{ y }z-\mathrm Vt.
@@ -2938,14 +2938,14 @@ onda.}
 
 \subsection{Propagación rectilínea de la luz en un medio anisótropo}
 
-\noindent\textbf{189. Propagación rectilínea de la luz en un medio
+\noindent\anclapar{189}\textbf{189. Propagación rectilínea de la luz en un medio
 anisótropo.} — Pasemos al caso de un medio cristalizado, y tomemos por
 ejemplo las ecuaciones de M.~Sarrau:
 \begin{equation}
 \frac1a\frac{d^2\xi}{dt^2}=\Delta\xi-\frac{d\Theta}{dx},\qquad
 \frac1b\frac{d^2\eta}{dt^2}=\Delta\eta-\frac{d\Theta}{dy},\qquad
 \frac1c\frac{d^2\zeta}{dt^2}=\Delta\zeta-\frac{d\Theta}{dz}.
-\tag{1}
+\tag{1}\label{eq:v1-06:63}
 \end{equation}
 Busquemos satisfacerlas poniendo
 \[
@@ -2963,7 +2963,7 @@ movimiento que preceden; conservamos su numeración.~(N.~del T.)}
 \frac{\mathrm V^2\mathrm L_0}{a}=\mathrm L_0-\alpha\mathrm H,\qquad
 \frac{\mathrm V^2\mathrm M_0}{b}=\mathrm M_0-\beta\mathrm H,\qquad
 \frac{\mathrm V^2\mathrm N_0}{c}=\mathrm N_0-\gamma\mathrm H,
-\tag{1}
+\tag{1}\label{eq:v1-06:64}
 \end{equation}
 \[
 \mathrm H=\alpha\mathrm L_0+\beta\mathrm M_0+\gamma\mathrm N_0.
@@ -3069,14 +3069,14 @@ esta ecuación por
 Como $\alpha^2+\beta^2+\gamma^2=1$, tendremos también
 \begin{equation}
 \mathrm F\Bigl(\alpha,\beta,\gamma,\frac{\mathrm V}{\sqrt{\alpha^2+\beta^2+\gamma^2}}\Bigr)=0.
-\tag{3}
+\tag{3}\label{eq:v1-06:65}
 \end{equation}
-La relación (3), siendo homogénea en $\alpha,\beta,\gamma$ y $V$,
+La relación (\hyperref[eq:v1-06:65]{3}), siendo homogénea en $\alpha,\beta,\gamma$ y $V$,
 subsistirá aún cuando se hayan multiplicado a la vez $\alpha,\beta,\gamma$
 y $V$ por un mismo factor. Es, pues, aún verdadera, incluso cuando ya no
 se suponga que la suma $\alpha^2+\beta^2+\gamma^2$ sea igual a $1$.
 
-Así, la relación (3) deberá quedar satisfecha cuando en ella se reemplacen
+Así, la relación (\hyperref[eq:v1-06:65]{3}) deberá quedar satisfecha cuando en ella se reemplacen
 $\alpha,\beta,\gamma$ y $V$ por los coeficientes de $x,y,z$ y $-t$ en
 $P'$, es decir, por
 \[
@@ -3087,7 +3087,7 @@ Tendremos, pues,
 \begin{equation}
 \mathrm F\Bigl(\alpha+\frac{\lambda}{2i\pi},\beta,\gamma,
 \frac{\mathrm V+\dfrac{\lambda\mu}{2i\pi}}{\sqrt{\bigl(\alpha+\dfrac{\lambda}{2i\pi}\bigr)^2+\beta^2+\gamma^2}}\Bigr)=0.
-\tag{4}
+\tag{4}\label{eq:v1-06:66}
 \end{equation}
 Esto es cierto con el grado de aproximación adoptado más arriba, es
 decir, suponiendo que $\lambda$ es muy pequeño; se tiene entonces,
@@ -3110,13 +3110,13 @@ y
 \frac{\mathrm V+\dfrac{\lambda\mu}{2i\pi}}{\sqrt{\bigl(\alpha+\dfrac{\lambda}{2i\pi}\bigr)^2+\beta^2+\gamma^2}}\Bigr)\\
 =\mathrm F(\alpha,\beta,\gamma,\mathrm V)+\frac{\lambda}{2i\pi}\Bigl[\frac{d\mathrm F}{d\alpha}+\frac{d\mathrm F}{d\mathrm V}(\mu-\alpha\mathrm V)\Bigr].
 \end{multline*}
-Quedará, pues, teniendo en cuenta las relaciones (3) y (4):
+Quedará, pues, teniendo en cuenta las relaciones (\hyperref[eq:v1-06:65]{3}) y (\hyperref[eq:v1-06:66]{4}):
 \[
 \frac{d\mathrm F}{d\alpha}+\mu\frac{d\mathrm F}{d\mathrm V}=\alpha\mathrm V\frac{d\mathrm F}{d\mathrm V},\qquad
 \frac{d\mathrm F}{d\beta}+\mu'\frac{d\mathrm F}{d\mathrm V}=\beta\mathrm V\frac{d\mathrm F}{d\mathrm V},\qquad
 \frac{d\mathrm F}{d\gamma}+\mu''\frac{d\mathrm F}{d\mathrm V}=\gamma\mathrm V\frac{d\mathrm F}{d\mathrm V}.
 \]
-Si se comparan estas ecuaciones con las ecuaciones (6) del §182, se verá
+Si se comparan estas ecuaciones con las ecuaciones (\hyperref[eq:v1-06:57]{6}) del §\hyperlink{par.182}{182}, se verá
 que el punto cuyas coordenadas son $\mu,\mu'$ y $\mu''$ no es otro que el
 punto que hemos llamado $O'$ en ese párrafo (véase figura~\ref{fig:cap6-3})
 y cuyas coordenadas estaban designadas por $x,y$ y $z$.
@@ -3131,11 +3131,11 @@ del principio de Huygens.
 
 \subsection{Ecuaciones del movimiento}
 
-\noindent\textbf{190. Ecuaciones del movimiento.} — Las teorías de la
+\noindent\anclapar{190}\textbf{190. Ecuaciones del movimiento.} — Las teorías de la
 doble refracción expuestas precedentemente no se aplican más que a los
 medios holoedros. Para explicar los fenómenos que presentan los medios
 birrefringentes hemiedros, debemos, como lo hicimos en la teoría de la
-polarización rotatoria, rechazar la hipótesis del §14, en la que
+polarización rotatoria, rechazar la hipótesis del §\hyperlink{par.14}{14}, en la que
 admitíamos que en las expresiones de $\mathrm{D}\xi,\mathrm{D}\eta,\mathrm{D}\zeta$ los términos que
 contienen los cuadrados de $\mathrm{D}x,\mathrm{D}y,\mathrm{D}z$ eran despreciables. Hemos visto que
 si no se acepta esta hipótesis, la función $\mathrm{W}_2$ es una función homogénea
@@ -3148,7 +3148,7 @@ $\xi,\eta,\zeta$, y que las ecuaciones del movimiento son
 \]
 siendo $P,Q,R$ polinomios lineales respecto a las derivadas de los
 diversos órdenes de $\xi,\eta,\zeta$, polinomios cuyo modo de formación
-hemos indicado (§124).
+hemos indicado (§\hyperlink{par.124}{124}).
 
 Si no se tiene en cuenta la dispersión, es inútil introducir las
 derivadas parciales de cuarto orden. Pongamos, pues,
@@ -3177,11 +3177,11 @@ $x,y,z,\xi,\eta,\zeta$. Ahora bien, esta condición no quedaría satisfecha
 si estas ecuaciones contuvieran una derivada de tercer orden,
 $d^3\xi/dx^2dy$ por ejemplo, pues esta derivada conservaría su signo
 mientras que las derivadas $d^2\xi/dt^2,\dots$, que forman los primeros
-miembros, cambiarían de signo. Por lo demás ya hemos dicho (§124) que, de
+miembros, cambiarían de signo. Por lo demás ya hemos dicho (§\hyperlink{par.124}{124}) que, de
 manera general, las ecuaciones del movimiento en un medio que posee un
 centro de simetría no podían contener más que derivadas de orden par.
 
-\noindent\textbf{191.} Los coeficientes de los diferentes términos de los
+\noindent\anclapar{191}\textbf{191.} Los coeficientes de los diferentes términos de los
 polinomios $F,G,H$ no son independientes; vamos a mostrar que si el
 polinomio $F$ contiene $\alpha\,d^3\eta/dx^2dy$, el polinomio $G$ contiene
 $-\alpha\,d^3\xi/dx^2dy$.
@@ -3202,7 +3202,7 @@ operaciones se encuentra, como lo habíamos anunciado, $-\alpha\,d^3\xi/dx^2dy$.
 
 \subsection{Propagación de una onda plana}
 
-\noindent\textbf{192. Propagación de una onda plana.} — Estudiemos,
+\noindent\anclapar{192}\textbf{192. Propagación de una onda plana.} — Estudiemos,
 tomando como punto de partida los trabajos de Neumann y Mac-Cullagh, la
 propagación de una onda plana en un medio hemiedro.
 
@@ -3244,7 +3244,7 @@ ecuaciones precedentes se reducen a
 \frac{d^2\eta}{dt^2}=c\frac{d^2\eta}{dz^2}-\beta\frac{d^3\xi}{dz^3}+\gamma\frac{d^3\eta}{dz^3}.
 \]
 
-\noindent\textbf{193.} Haciendo hipótesis
+\noindent\anclapar{193}\textbf{193.} Haciendo hipótesis
 particulares sobre los coeficientes de los términos de $\mathrm{W}_2$ que
 contienen derivadas segundas, y que, por consiguiente, dan los términos
 $F,G,H$ de las ecuaciones del movimiento, Mac-Cullagh llegó a ecuaciones
@@ -3274,12 +3274,12 @@ Tenemos, pues, para estas ecuaciones
 \begin{equation}
 \frac{d^2\xi}{dt^2}=a\frac{d^2\xi}{dz^2}+\beta\frac{d^3\eta}{dz^3},\qquad
 \frac{d^2\eta}{dt^2}=c\frac{d^2\eta}{dz^2}-\beta\frac{d^3\xi}{dz^3}.
-\tag{1}
+\tag{1}\label{eq:v1-06:67}
 \end{equation}
 
 \subsection{Velocidades de propagación}
 
-\noindent\textbf{194. Velocidades de propagación.} — Busquemos
+\noindent\anclapar{194}\textbf{194. Velocidades de propagación.} — Busquemos
 satisfacer estas ecuaciones poniendo
 \[
 \xi=\mathrm Ae^{\frac{2i\pi}{\lambda}(z-\mathrm Vt)},\qquad
@@ -3291,7 +3291,7 @@ $\Bigl(\dfrac{2i\pi}{\lambda}\Bigr)^2$,\footnote{El original dice
 $\mathrm{BV}^2$ en la segunda ecuación, y dice después «en remplaçant
 $\frac{2i\pi}{\lambda}\beta$ par $\beta'$». Corregimos: hay que dividir
 por el cuadrado de $\frac{2i\pi}{\lambda}$, y es $\frac{2\pi}{\lambda}\beta$
-lo que debe llamarse $\beta'$ para obtener las ecuaciones (2) con el factor
+lo que debe llamarse $\beta'$ para obtener las ecuaciones (\hyperref[eq:v1-06:62]{2}) con el factor
 $i$ explícito y $\beta'$ real.~(N.~del T.)}
 \[
 \mathrm{AV}^2=a\mathrm A+\frac{2i\pi}{\lambda}\beta\mathrm B,\qquad
@@ -3300,7 +3300,7 @@ $i$ explícito y $\beta'$ real.~(N.~del T.)}
 y, reemplazando $\dfrac{2\pi}{\lambda}\beta$ por $\beta'$,
 \begin{equation}
 \mathrm{AV}^2=a\mathrm A+i\beta'\mathrm B,\qquad \mathrm{BV}^2=c\mathrm B-i\beta'\mathrm A.
-\tag{2}
+\tag{2}\label{eq:v1-06:68}
 \end{equation}
 Sacamos de estas ecuaciones
 \[
@@ -3309,7 +3309,7 @@ Sacamos de estas ecuaciones
 y, multiplicando estas dos últimas, obtenemos
 \begin{equation}
 (\mathrm V^2-a)(\mathrm V^2-c)=\beta'^2.
-\tag{3}
+\tag{3}\label{eq:v1-06:69}
 \end{equation}
 Esta ecuación nos da dos valores para la velocidad de propagación de la
 onda, y estos valores son reales, pues, siendo $\beta$ muy pequeño,
@@ -3320,8 +3320,8 @@ $\sqrt a$, la otra a $\sqrt c$.
 
 \subsection{Polarización elíptica de los rayos}
 
-\noindent\textbf{195. Polarización elíptica de los rayos.} — La segunda
-de las ecuaciones (2) nos da
+\noindent\anclapar{195}\textbf{195. Polarización elíptica de los rayos.} — La segunda
+de las ecuaciones (\hyperref[eq:v1-06:68]{2}) nos da
 \[
 \frac{\mathrm B}{\mathrm A}=\frac{-i\beta'}{\mathrm V^2-c};
 \]
@@ -3343,16 +3343,16 @@ rayos polarizados rectilíneamente en el cristal holoedro.
 
 La razón de los ejes de la elipse es igual a\footnote{El original
 imprime $-\frac{\mathrm B_1}{\mathrm A}=\frac{\beta'}{\mathrm V^2-a}$.
-Puesto que $\mathrm B=i\mathrm B_1$, la primera de las ecuaciones (2)
+Puesto que $\mathrm B=i\mathrm B_1$, la primera de las ecuaciones (\hyperref[eq:v1-06:68]{2})
 da $(\mathrm V^2-a)\mathrm A=-\beta'\mathrm B_1$, de donde
 $-\frac{\mathrm A}{\mathrm B_1}=\frac{\beta'}{\mathrm V^2-a}$. Con esta
 corrección, $\mathrm R$ es la razón del cuadrado del eje dirigido según
 $Ox$ al cuadrado del eje dirigido según $Oy$, como se dice en el
-§196, y su valor no cambia.~(N.~del T.)}
+§\hyperlink{par.196}{196}, y su valor no cambia.~(N.~del T.)}
 \[
 -\frac{\mathrm A}{\mathrm B_1}=\frac{\beta'}{\mathrm V^2-a}.
 \]
-Elevando al cuadrado y reemplazando $\beta'^2$ por su valor (3),
+Elevando al cuadrado y reemplazando $\beta'^2$ por su valor (\hyperref[eq:v1-06:69]{3}),
 obtenemos para la razón de los cuadrados de los ejes
 \[
 \mathrm R=\frac{\mathrm V^2-c}{\mathrm V^2-a}.
@@ -3369,7 +3369,7 @@ efecto, siendo los dos términos de la razón $R$ muy pequeños, esta razón
 tendrá un valor finito.
 
 Consideremos el caso en que $c=a$. Si se desprecian los términos que
-contienen $\beta'$ como factor, las dos ecuaciones (2) se convierten en
+contienen $\beta'$ como factor, las dos ecuaciones (\hyperref[eq:v1-06:68]{2}) se convierten en
 \[
 \mathrm{AV}^2=\mathrm Aa,\qquad \mathrm{BV}^2=\mathrm Ba,
 \]
@@ -3388,7 +3388,7 @@ circularmente, pues la razón $R$ de los cuadrados de los ejes de la
 elipse se vuelve entonces $\dfrac{\mathrm V^2-a}{\mathrm V^2-a}=1$. Se
 tendrá, pues, el fenómeno de la polarización rotatoria.
 
-\noindent\textbf{196.} Retomemos el caso en que las dos ondas se propagan
+\noindent\anclapar{196}\textbf{196.} Retomemos el caso en que las dos ondas se propagan
 con velocidades diferentes que designaremos por $V'$ y $V''$, y en el que
 los rayos están polarizados elípticamente. Mostremos que las elipses
 descritas por la molécula vibrante en las dos ondas planas son iguales.
@@ -3411,7 +3411,7 @@ Si las dos elipses son iguales, debemos tener
 \frac{\mathrm V'^2-c}{\mathrm V'^2-a}=\frac{\mathrm V''^2-a}{\mathrm V''^2-c},
 \qquad\text{o}\qquad \mathrm V'^2+\mathrm V''^2=a+c.
 \]
-Ahora bien, si desarrollamos la ecuación (3), que da las velocidades,
+Ahora bien, si desarrollamos la ecuación (\hyperref[eq:v1-06:69]{3}), que da las velocidades,
 obtenemos
 \[
 \mathrm V^4-(a+c)\mathrm V^2+ac-\beta'^2=0,
@@ -3437,7 +3437,7 @@ $(V^2-a)(V^2-c)-\beta'^2=0$ da un resultado negativo, mientras que si se
 hace $V^2=\infty$ y $V^2=0$, se obtiene una cantidad positiva. Una de las
 raíces es, pues, mayor que $c$, la otra más pequeña.
 
-\noindent\textbf{197.} Es posible, partiendo de las hipótesis de M.~Sarrau, explicar los
+\noindent\anclapar{197}\textbf{197.} Es posible, partiendo de las hipótesis de M.~Sarrau, explicar los
 fenómenos de doble refracción en los medios hemiedros. No insistiremos en
 esta teoría, y remitimos a la memoria que M.~Potier publicó sobre este
 tema en el \emph{Bulletin de l'Association française pour l'avancement

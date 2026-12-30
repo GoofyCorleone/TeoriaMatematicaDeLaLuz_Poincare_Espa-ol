@@ -55,6 +55,12 @@
   pdftitle={Teoría Matemática de la Luz — Henri Poincaré},
 }
 
+% ---------- Anclas para navegar por el PDF ----------
+% Destino de las referencias «§N» (la numeración de párrafos es continua en
+% cada volumen). Se eleva una línea para que el visor muestre el párrafo.
+\newcommand{\anclapar}[1]{\leavevmode
+  \raisebox{\baselineskip}[0pt][0pt]{\hypertarget{par.#1}{}}}
+
 % ============================================================
 % Portadilla de capítulo — imita la composición tipográfica
 % original ("CHAPITRE N" / título centrado, filete, blanco)

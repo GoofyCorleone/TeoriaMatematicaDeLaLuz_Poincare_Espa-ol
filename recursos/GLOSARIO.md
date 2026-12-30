@@ -106,6 +106,10 @@ nota en contrario.
 | section principale | sección principal | de una lámina cristalina (Vol. II, cap. III, §32) |
 | retard | retardo | desfase introducido por la lámina (Vol. II, cap. III, §32) |
 | polarisation circulaire | polarización circular | total o parcial (Vol. II, cap. III, §32) |
+| polariseur | polarizador | Vol. II, cap. IV, §37 |
+| onde stationnaire / ventre / nœud | onda estacionaria / vientre / nodo | experiencias de Wiener (Vol. II, cap. IV, §43) |
+| pellicule sensible | película sensible | capa fotográfica muy delgada de Wiener; no confundir con «placa» (plaque) (Vol. II, cap. IV, §42) |
+| force électrique / magnétique | fuerza eléctrica / magnética | campos $\mathrm{X},\mathrm{Y},\mathrm{Z}$ y $\alpha,\beta,\gamma$ (Vol. II, cap. IV, §50) |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 
