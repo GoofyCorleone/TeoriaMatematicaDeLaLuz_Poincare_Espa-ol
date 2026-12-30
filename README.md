@@ -39,7 +39,7 @@ notación del original pero:
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
-**Avance actual:**
+### Etapas del Volumen I
 
 - ✅ **Etapa 0-1 (infraestructura y piloto)** — plantilla LaTeX, paleta
   azul/rojo, portadillas de capítulo y de volumen al estilo del original,
@@ -81,14 +81,38 @@ plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 - ✅ **Etapa 4 — Volumen I publicado en este repositorio.** 353 páginas,
   cero avisos de diseño al compilar, disponible en
   [`volumen-1/main.pdf`](volumen-1/main.pdf).
-- 🚧 **Volumen II — en curso.** Traducidos y verificados:
-  - Capítulo I — Teoría elástica de la luz.
-  - Capítulo II — Teoría electromagnética de la luz.
-  - Capítulo III — Integración de las ecuaciones: ondas planas.
 
-  Pendientes los Capítulos IV a XII y la Introducción. Avance compilado en
-  [`volumen-2/main.pdf`](volumen-2/main.pdf); detalle en
-  [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
+### Etapas del Volumen II
+
+Sigue las mismas etapas que el Volumen I. Avance compilado en
+[`volumen-2/main.pdf`](volumen-2/main.pdf); detalle en
+[`volumen-2/PLAN.md`](volumen-2/PLAN.md).
+
+- ✅ **Etapa 0-1 (preparación e infraestructura) — completa.** Tabla de
+  materias de los 12 capítulos confirmada contra el original, estructura de
+  carpetas, portada, y reutilización de la plantilla, la paleta y el glosario
+  del Volumen I. No requiere un nuevo capítulo piloto.
+- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 3 de 12.** Cada
+  capítulo se traduce, se amplían sus cálculos, se vectorizan sus figuras y se
+  verifica ecuación por ecuación antes de darlo por cerrado.
+  - ✅ Capítulo I — Teoría elástica de la luz.
+  - ✅ Capítulo II — Teoría electromagnética de la luz.
+  - ✅ Capítulo III — Integración de las ecuaciones: ondas planas.
+  - ⬜ Capítulo IV — Estudio de las interferencias.
+  - ⬜ Capítulo V — Teoría de la reflexión. Reflexión vítrea.
+  - ⬜ Capítulo VI — Propagación rectilínea de la luz.
+  - ⬜ Capítulo VII — Principio de Huygens (el más extenso del volumen).
+  - ⬜ Capítulo VIII — Problema general de la difracción. Hipótesis de
+    Kirchhoff.
+  - ⬜ Capítulo IX — Difracción de las ondas convergentes.
+  - ⬜ Capítulo X — Teoría de la dispersión de Helmholtz.
+  - ⬜ Capítulo XI — Dispersión y absorción por los medios anisótropos.
+  - ⬜ Capítulo XII — Polarización rotatoria. Teoría de M. Mallard.
+- ⬜ **Etapa 3 (integración y maquetación final).** Prólogo del traductor e
+  Introducción original, revisión global de consistencia entre capítulos
+  (terminología, notación, notas y referencias cruzadas) y revisión
+  tipográfica de lectura corrida.
+- ⬜ **Etapa 4 (publicación).** PDF final del Volumen II en este repositorio.
 
 ## Estructura del repositorio
 
