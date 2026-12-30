@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="282" viewBox="250 30 760 565">
+  <defs>
+    <style>
+      .contorno { fill:none; stroke:#14315D; stroke-width:4.00; stroke-linecap:round; }
+      .rojo { fill:none; stroke:#9E1B32; stroke-width:4.00; stroke-linecap:round; stroke-linejoin:round; }
+      .etiqueta { font-family:'CMU Serif','Georgia',serif; font-size:32.0px; fill:#14315D; font-style:italic; }
+    </style>
+  </defs>
+  <rect x="250" y="30" width="760" height="565" fill="white"/>
+<line x1="357" y1="297" x2="956" y2="297" class="contorno"/>
+  <line x1="355" y1="447" x2="949" y2="447" class="contorno"/>
+  <line x1="793" y1="219" x2="793" y2="378" class="contorno" stroke-dasharray="7,6"/>
+  <line x1="719" y1="376" x2="719" y2="447" class="contorno" stroke-dasharray="7,6"/>
+  <line x1="297" y1="51" x2="483" y2="297" class="rojo"/>
+  <line x1="452" y1="50" x2="638" y2="297" class="rojo"/>
+  <line x1="612" y1="55" x2="793" y2="296" class="rojo"/>
+  <line x1="980" y1="54" x2="793" y2="296" class="rojo"/>
+  <line x1="793" y1="296" x2="720" y2="447" class="rojo"/>
+  <line x1="720" y1="447" x2="638" y2="297" class="rojo"/>
+  <line x1="638" y1="297" x2="558" y2="447" class="rojo"/>
+  <line x1="558" y1="447" x2="483" y2="297" class="rojo"/>
+  <line x1="483" y1="297" x2="410" y2="447" class="rojo"/>
+  <line x1="410" y1="447" x2="272" y2="570" class="rojo"/>
+  <line x1="558" y1="447" x2="425" y2="570" class="rojo"/>
+  <line x1="720" y1="447" x2="585" y2="570" class="rojo"/>
+  <text x="972" y="92" class="etiqueta" style="font-style:normal">A</text>
+  <text x="628" y="66" class="etiqueta" style="font-style:normal">C</text>
+  <text x="469" y="68" class="etiqueta" style="font-style:normal">C<tspan baseline-shift="sub" style="font-size:70%">1</tspan></text>
+  <text x="316" y="70" class="etiqueta" style="font-style:normal">C<tspan baseline-shift="sub" style="font-size:70%">2</tspan></text>
+  <text x="820" y="284" class="etiqueta" style="font-style:normal">B</text>
+  <text x="588" y="324" class="etiqueta" style="font-style:normal">B<tspan baseline-shift="sub" style="font-size:70%">1</tspan></text>
+  <text x="434" y="324" class="etiqueta" style="font-style:normal">B<tspan baseline-shift="sub" style="font-size:70%">2</tspan></text>
+  <text x="602" y="578" class="etiqueta" style="font-style:normal">D</text>
+  <text x="443" y="580" class="etiqueta" style="font-style:normal">D<tspan baseline-shift="sub" style="font-size:70%">1</tspan></text>
+  <text x="290" y="580" class="etiqueta" style="font-style:normal">D<tspan baseline-shift="sub" style="font-size:70%">2</tspan></text>
+</svg>

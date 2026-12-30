@@ -110,6 +110,11 @@ nota en contrario.
 | onde stationnaire / ventre / nœud | onda estacionaria / vientre / nodo | experiencias de Wiener (Vol. II, cap. IV, §43) |
 | pellicule sensible | película sensible | capa fotográfica muy delgada de Wiener; no confundir con «placa» (plaque) (Vol. II, cap. IV, §42) |
 | force électrique / magnétique | fuerza eléctrica / magnética | campos $\mathrm{X},\mathrm{Y},\mathrm{Z}$ y $\alpha,\beta,\gamma$ (Vol. II, cap. IV, §50) |
+| angle de polarisation complète / angle de Brewster | ángulo de polarización completa / ángulo de Brewster | Vol. II, cap. V, §57 |
+| excitateur / résonateur | excitador / resonador | experiencias hertzianas (Vol. II, cap. V, §63) |
+| anneaux colorés | anillos coloreados | anillos de interferencia en láminas delgadas (Vol. II, cap. V, §66) |
+| pouvoir réflecteur / perte de phase | poder reflector / pérdida de fase | cuadrado del módulo y argumento de B/A en la reflexión metálica (Vol. II, cap. V, §73) |
+| courants alternatifs / alternances | corrientes alternas / alternancias | Vol. II, cap. V, §69 |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 

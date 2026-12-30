@@ -1,0 +1,1362 @@
+% ============================================================
+% Capítulo V (Volumen II) — Teoría de la reflexión. Reflexión vítrea
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§51-79, páginas impresas 65-95 (PDF 81-111)
+% ============================================================
+\chapter{Teoría de la reflexión. Reflexión vítrea}
+\chaptermark{Reflexión vítrea}
+\label{cap:vol2-reflexion}
+
+\section{La reflexión en la hipótesis de Maxwell}
+
+\noindent\anclapar{51}\textbf{51.} Para estudiar el caso en que los rayos que
+interfieren forman un ángulo de $180$ grados, debemos decir primero algunas
+palabras sobre la teoría de la reflexión y de la refracción en la hipótesis de
+Maxwell.
+
+Retomemos las ecuaciones de Maxwell en la forma que les dio
+Hertz:\footnote{El original imprime en la tercera ecuación del sistema (I)
+$\mathrm{K}\,\dfrac{d\mathrm{Z}}{dt}=\dfrac{d\beta}{dx}=\dfrac{d\alpha}{dy}$; es
+una errata evidente por $\dfrac{d\beta}{dx}-\dfrac{d\alpha}{dy}$, como exige la
+permutación circular de las dos primeras.~(N.~del T.)}
+\begin{equation}
+\tag{I}\label{eq:v2-05:I}
+\left\{
+\begin{aligned}
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}&=\frac{d\gamma}{dy}-\frac{d\beta}{dz}\\
+\mathrm{K}\,\frac{d\mathrm{Y}}{dt}&=\frac{d\alpha}{dz}-\frac{d\gamma}{dx}\\
+\mathrm{K}\,\frac{d\mathrm{Z}}{dt}&=\frac{d\beta}{dx}-\frac{d\alpha}{dy}
+\end{aligned}
+\right.
+\end{equation}
+\begin{equation}
+\tag{II}\label{eq:v2-05:II}
+(\mu=1)\qquad
+\left\{
+\begin{aligned}
+\frac{d\alpha}{dt}&=-\left(\frac{d\mathrm{Z}}{dy}-\frac{d\mathrm{Y}}{dz}\right)\\
+\frac{d\beta}{dt}&=-\left(\frac{d\mathrm{X}}{dz}-\frac{d\mathrm{Z}}{dx}\right)\\
+\frac{d\gamma}{dt}&=-\left(\frac{d\mathrm{Y}}{dx}-\frac{d\mathrm{X}}{dy}\right)
+\end{aligned}
+\right.
+\end{equation}
+
+Supongamos que tenemos dos medios que poseen poderes inductores específicos
+$\mathrm{K}$ diferentes y que están separados por una superficie, la cual
+supondremos reducida al plano de las $xy$.
+
+Como es muy poco probable que el paso de un medio al otro se haga bruscamente y
+que estén separados por una superficie puramente geométrica, admitiremos que
+existe una capa de paso en la que $\mathrm{K}$ varía muy rápidamente, pero sin
+embargo de manera continua.
+
+\noindent\anclapar{52}\textbf{52.} Todas las cantidades
+$\mathrm{X},\mathrm{Y},\mathrm{Z}$, $\alpha,\beta,\gamma$, $\mathrm{K}$ serán
+finitas, así como sus derivadas tomadas con respecto a $x$, $y$ y $t$; pero no
+podemos decir que ocurra lo mismo con sus derivadas con respecto a $z$. Veamos,
+por ejemplo, lo que sucede con $\mathrm{K}$. Puesto que $\mathrm{K}$ varía muy
+rápidamente en la capa de paso, es preciso que $\dfrac{d\mathrm{K}}{dz}$ tome
+valores muy grandes, del mismo orden de magnitud que el inverso del espesor de
+esa capa de paso. Estas derivadas con respecto a $z$ pueden, pues, hacerse
+infinitas.
+
+\noindent\anclapar{53}\textbf{53.} Diferenciemos las ecuaciones
+(\hyperref[eq:v2-05:II]{II}) respectivamente con respecto a $x$, $y$, $z$, y
+sumémoslas; resulta:
+\[
+\frac{d}{dt}\left(\frac{d\alpha}{dx}+\frac{d\beta}{dy}+\frac{d\gamma}{dz}\right)=0.
+\]
+En la suma de los segundos miembros, en efecto, cada derivada segunda figura dos
+veces con signos contrarios: $\dfrac{d^2\mathrm{Z}}{dx\,dy}$ proviene de la
+primera ecuación con el signo $-$ y de la segunda con el signo $+$, y lo mismo
+ocurre con $\dfrac{d^2\mathrm{Y}}{dx\,dz}$ y $\dfrac{d^2\mathrm{X}}{dy\,dz}$; esta
+suma es, pues, idénticamente nula.
+
+Tenemos derecho a suponer que en el origen del tiempo\footnote{Así en el
+original, aquí y en la condición análoga para $\mathrm{K}\mathrm{X}$,
+$\mathrm{K}\mathrm{Y}$, $\mathrm{K}\mathrm{Z}$. Basta suponer que en el origen del
+tiempo es nula la suma de las tres derivadas; no es necesario que lo sea cada una
+de ellas.~(N.~del T.)}
+\[
+\frac{d\alpha}{dx}=\frac{d\beta}{dy}=\frac{d\gamma}{dz}=0.
+\]
+
+Entonces la ecuación anterior se traduce en
+\begin{equation}
+\tag{1}\label{eq:v2-05:1}
+\frac{d\alpha}{dx}+\frac{d\beta}{dy}+\frac{d\gamma}{dz}=0.
+\end{equation}
+
+Operando del mismo modo sobre el sistema (\hyperref[eq:v2-05:I]{I}), y
+observando que $\mathrm{K}$ no depende del tiempo, encontramos:
+\[
+\frac{d}{dt}\left[\frac{d(\mathrm{K}\mathrm{X})}{dx}
++\frac{d(\mathrm{K}\mathrm{Y})}{dy}+\frac{d(\mathrm{K}\mathrm{Z})}{dz}\right]=0,
+\]
+y suponiendo que en el origen del tiempo:
+\[
+\frac{d(\mathrm{K}\mathrm{X})}{dx}=\frac{d(\mathrm{K}\mathrm{Y})}{dy}
+=\frac{d(\mathrm{K}\mathrm{Z})}{dz}=0,
+\]
+esto trae consigo:
+\begin{equation}
+\tag{2}\label{eq:v2-05:2}
+\frac{d(\mathrm{K}\mathrm{X})}{dx}+\frac{d(\mathrm{K}\mathrm{Y})}{dy}
++\frac{d(\mathrm{K}\mathrm{Z})}{dz}=0.
+\end{equation}
+
+\noindent\anclapar{54}\textbf{54.} Consideremos ahora la primera ecuación del
+sistema (\hyperref[eq:v2-05:I]{I}); $\mathrm{K}\,\dfrac{d\mathrm{X}}{dt}$ y
+$\dfrac{d\gamma}{dy}$ son cantidades finitas; solo podría haber duda respecto
+de $\dfrac{d\beta}{dz}$. Pero, según la ecuación misma,
+$\dfrac{d\beta}{dz}$ debe ser necesariamente finito, puesto que es igual a
+\[
+\frac{d\gamma}{dy}-\mathrm{K}\,\frac{d\mathrm{X}}{dt}.
+\]
+
+Por consiguiente, $\beta$ es continuo en la capa de paso.
+
+La segunda ecuación nos muestra que $\alpha$ es también continuo y, por último,
+la ecuación (\hyperref[eq:v2-05:1]{1}) que $\gamma$ es continuo. Demostramos así
+que las tres componentes de la fuerza magnética son continuas.
+
+La primera de las ecuaciones (\hyperref[eq:v2-05:II]{II}) muestra que
+$\dfrac{d\mathrm{Y}}{dz}$ es finito y, por consiguiente, que $\mathrm{Y}$ es
+continuo; la segunda, que $\dfrac{d\mathrm{X}}{dz}$ es finito y $\mathrm{X}$
+continuo; luego las componentes tangenciales de la fuerza eléctrica son
+continuas.
+
+Pero no podemos decir otro tanto de la componente normal $\mathrm{Z}$. En
+efecto, la ecuación (\hyperref[eq:v2-05:2]{2}), en la que los dos primeros
+términos del primer miembro\footnote{El original dice «los dos términos del primer
+miembro»; el primer miembro tiene tres, y se trata de los dos
+primeros.~(N.~del T.)} son finitos, nos enseña solamente que
+$\dfrac{d(\mathrm{K}\mathrm{Z})}{dz}$ es finito, es decir, que
+$\mathrm{K}\mathrm{Z}$ es continuo. Pero puesto que $\mathrm{K}$ es
+discontinuo, $\mathrm{Z}$ lo es también.
+
+\section{Reflexión de una onda plana}
+
+\noindent\anclapar{55}\textbf{55. Reflexión de una onda plana.} — Sentados estos
+preliminares, consideremos una onda plana que se refleja y se refracta sobre el
+plano de las $xy$, y supongamos que el plano de incidencia sea el de las $yz$.
+Pueden presentarse dos casos:
+
+1.\textsuperscript{o} La fuerza eléctrica es perpendicular al plano de
+incidencia;
+
+2.\textsuperscript{o} La fuerza magnética es perpendicular al plano de
+incidencia, siendo la fuerza eléctrica paralela a ese plano.
+
+\noindent\anclapar{56}\textbf{56.} \textsc{Primer caso}. — La fuerza eléctrica es
+paralela a $\mathrm{O}x$; luego:
+\[
+\mathrm{X}=\text{parte real de }\mathrm{A}e^{\sqrt{-1}\,(by+cz+pt)}
+\]
+para el rayo incidente.
+
+El plano de la onda reflejada es también perpendicular al plano de incidencia y
+debe formar el mismo ángulo con la normal, pero del lado opuesto. Se tendrá para
+el rayo reflejado
+\[
+\mathrm{X}=\text{parte real de }\mathrm{B}e^{\sqrt{-1}\,(by-cz+pt)},
+\]
+$by-cz=0$ es el plano de la onda reflejada.
+
+Por último, para el rayo refractado:
+\[
+\mathrm{X}=\text{parte real de }\mathrm{C}e^{\sqrt{-1}\,(b'y+c'z+pt)}.
+\]
+
+Hemos visto que $\mathrm{X}$ debía ser continuo; por otra parte
+$\mathrm{Y}=\mathrm{Z}=0$, y por consiguiente $\dfrac{d\beta}{dt}$ se reduce a
+$-\dfrac{d\mathrm{X}}{dz}$, que debe ser continuo. Del mismo modo,
+$\dfrac{d\gamma}{dt}$ se reduce a $\dfrac{d\mathrm{X}}{dy}$, que debe ser
+también continuo. Por último, $\dfrac{d\alpha}{dt}=0$.
+
+Designemos por $\mathrm{X}_1$ el valor de $\mathrm{X}$ en el primer medio,
+tomado sobre la superficie de separación, y por $\mathrm{X}_2$ ese valor en el
+segundo medio.
+
+Puesto que $\mathrm{X}$ es continuo, $\mathrm{X}_1=\mathrm{X}_2$ a todo lo largo
+de la superficie de separación. Se puede, pues, diferenciar con respecto a $x$ y
+a $y$ y escribir
+\[
+\frac{d\mathrm{X}_1}{dx}=\frac{d\mathrm{X}_2}{dx},\qquad
+\frac{d\mathrm{X}_1}{dy}=\frac{d\mathrm{X}_2}{dy},
+\]
+y puesto que $\dfrac{d\mathrm{X}}{dz}$ debe ser continuo,
+\[
+\frac{d\mathrm{X}_1}{dz}=\frac{d\mathrm{X}_2}{dz}.
+\]
+
+Igualemos los valores de $\mathrm{X}$ para $z=0$ a cada lado del plano de
+separación; resulta:
+\[
+\mathrm{X}=\mathrm{A}e^{\sqrt{-1}\,(by+cz+pt)}
++\mathrm{B}e^{\sqrt{-1}\,(by-cz+pt)}
+=\mathrm{C}e^{\sqrt{-1}\,(b'y+c'z+pt)},
+\]
+es decir, para $z=0$, suprimiendo el factor común $e^{\sqrt{-1}\,pt}$,
+\[
+(\mathrm{A}+\mathrm{B})\,e^{\sqrt{-1}\,by}=\mathrm{C}e^{\sqrt{-1}\,b'y}.
+\]
+
+Como esta relación debe verificarse idénticamente, cualquiera que sea $y$, es
+preciso que:
+\[
+b=b',\qquad \mathrm{A}+\mathrm{B}=\mathrm{C}.
+\]
+
+Del mismo modo, igualando los valores de $\dfrac{d\mathrm{X}}{dz}$ para $z=0$, y
+suprimiendo el factor exponencial, común a ambos miembros, resulta:
+\[
+(\mathrm{A}-\mathrm{B})\,c=\mathrm{C}c'.
+\]
+Si se elimina $\mathrm{C}$ entre esta relación y
+$\mathrm{A}+\mathrm{B}=\mathrm{C}$, se tiene
+$(\mathrm{A}-\mathrm{B})\,c=(\mathrm{A}+\mathrm{B})\,c'$, es decir,
+$\mathrm{A}(c-c')=\mathrm{B}(c+c')$.
+
+Introduzcamos el ángulo de incidencia, o ángulo que forma el plano de la onda
+incidente con el plano de las $xy$ (la superficie de separación).
+
+El plano de la onda incidente tiene por ecuación:
+\[
+by+cz=0.
+\]
+
+Los cosenos directores de la normal son:
+\[
+0\,;\qquad \frac{b}{\sqrt{b^2+c^2}}\,;\qquad \frac{c}{\sqrt{b^2+c^2}}.
+\]
+
+Por consiguiente:
+\[
+\cos i=\frac{c}{\sqrt{b^2+c^2}},\qquad \sin i=\frac{b}{\sqrt{b^2+c^2}}.
+\]
+
+Para la onda refractada basta cambiar $c$ en $c'$, designando por $r$ el ángulo
+de refracción que forma el plano de la onda refractada con la superficie de
+separación.\footnote{El original dice que $r$ es el ángulo «que forma el plano
+de la onda incidente con el plano de la onda refractada»; según las fórmulas
+que siguen, se trata del ángulo de la onda refractada con el plano de las $xy$,
+del mismo modo que $i$ para la onda incidente.~(N.~del T.)}
+\[
+\cos r=\frac{c'}{\sqrt{b^2+c'^2}},\qquad \sin r=\frac{b}{\sqrt{b^2+c'^2}}.
+\]
+
+De donde:\footnote{El original imprime $c'=\dfrac{\operatorname{tang}i}
+{\operatorname{tang}r}$; es una errata por $\dfrac{c'}{c}$, como se deduce de las
+expresiones de $\sin$ y $\cos$ anteriores y como el propio original escribe en
+el §\hyperlink{par.57}{57}.~(N.~del T.)}
+\begin{gather*}
+\frac{c'}{c}=\frac{\operatorname{tang}i}{\operatorname{tang}r}\\
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{c-c'}{c+c'}
+=\frac{\operatorname{cotg}i-\operatorname{cotg}r}
+{\operatorname{cotg}i+\operatorname{cotg}r}
+=\frac{\operatorname{tang}r-\operatorname{tang}i}
+{\operatorname{tang}r+\operatorname{tang}i}
+=\frac{\sin(r-i)}{\sin(r+i)}.
+\end{gather*}
+La segunda expresión de $\dfrac{\mathrm{B}}{\mathrm{A}}$ se obtiene dividiendo por
+$b$ los dos términos de la fracción, puesto que
+$\dfrac{c}{b}=\operatorname{cotg}i$ y $\dfrac{c'}{b}=\operatorname{cotg}r$; la
+tercera, multiplicándolos por $\operatorname{tang}i\,\operatorname{tang}r$; la
+última, multiplicándolos por $\cos i\cos r$, lo que da
+$\sin r\cos i-\cos r\sin i$ en el numerador y $\sin r\cos i+\cos r\sin i$ en el
+denominador.
+
+\noindent\anclapar{57}\textbf{57.} 2.\textsuperscript{o} Supongamos ahora que la
+fuerza magnética sea perpendicular al plano de incidencia, y la fuerza
+eléctrica esté situada en ese plano.
+
+En estas condiciones se tiene:
+\[
+\beta=\gamma=0.
+\]
+
+Para la onda incidente:
+\[
+\alpha=\text{parte real de }\mathrm{A}e^{\sqrt{-1}\,\mathrm{P}}.
+\]
+
+Para la onda reflejada:
+\[
+\alpha=\text{parte real de }\mathrm{B}e^{\sqrt{-1}\,\mathrm{P}_1}.
+\]
+
+Y para la onda refractada:
+\[
+\alpha=\text{parte real de }\mathrm{C}e^{\sqrt{-1}\,\mathrm{P}'},
+\]
+poniendo:
+\begin{align*}
+\mathrm{P}&=by+cz+pt\\
+\mathrm{P}_1&=by-cz+pt\\
+\mathrm{P}'&=by+c'z+pt.
+\end{align*}
+
+Por consiguiente, en el primer medio:
+\[
+\alpha=\mathrm{A}e^{\sqrt{-1}\,\mathrm{P}}+\mathrm{B}e^{\sqrt{-1}\,\mathrm{P}_1}
+\]
+y en el segundo:
+\[
+\alpha=\mathrm{C}e^{\sqrt{-1}\,\mathrm{P}'}.
+\]
+
+$\alpha$ debe ser continuo; lo mismo $\mathrm{Y}$.
+
+Por tanto, para dos puntos infinitamente próximos uno de otro, pero situados a
+uno y otro lado de la superficie de separación, $\mathrm{Y}$ debe tener el mismo
+valor, y lo mismo ocurre con $\dfrac{d\mathrm{Y}}{dt}$. Como
+\[
+\mathrm{K}\,\frac{d\mathrm{Y}}{dt}=\frac{d\alpha}{dz}-\frac{d\gamma}{dx}
+\]
+y aquí:
+\[
+\gamma=0,\qquad \mathrm{K}\,\frac{d\mathrm{Y}}{dt}=\frac{d\alpha}{dz},
+\]
+es preciso que
+\[
+\frac{1}{\mathrm{K}}\,\frac{d\alpha}{dz}
+\]
+sea continuo.
+
+Sea $\mathrm{K}$ el poder inductor específico del primer medio, $\mathrm{K}'$ el
+del segundo; se sabe que:
+\[
+\mathrm{K}\sin^2 i=\mathrm{K}'\sin^2 r.
+\]
+En efecto, al sustituir $e^{\sqrt{-1}\,\mathrm{P}}$ en la ecuación
+$\mathrm{K}\,\dfrac{d^2\alpha}{dt^2}=\Delta\alpha$, se encuentra
+$b^2+c^2=\mathrm{K}p^2$ en el primer medio, y del mismo modo
+$b^2+c'^2=\mathrm{K}'p^2$ en el segundo; de donde
+$\sin^2 i=\dfrac{b^2}{\mathrm{K}p^2}$ y
+$\sin^2 r=\dfrac{b^2}{\mathrm{K}'p^2}$.
+
+En el primer medio:
+\[
+\frac{1}{\mathrm{K}}\,\frac{d\alpha}{dz}
+=\frac{\mathrm{A}\sqrt{-1}\,c}{\mathrm{K}}\,e^{\sqrt{-1}\,\mathrm{P}}
+-\frac{\mathrm{B}\sqrt{-1}\,c}{\mathrm{K}}\,e^{\sqrt{-1}\,\mathrm{P}_1}.
+\]
+
+En el segundo:\footnote{El original escribe en el primer miembro
+$\dfrac{1}{\mathrm{K}}$, aunque en el segundo miembro, correctamente, figura
+$\mathrm{K}'$; ponemos $\dfrac{1}{\mathrm{K}'}$.~(N.~del T.)}
+\[
+\frac{1}{\mathrm{K}'}\,\frac{d\alpha}{dz}
+=\frac{\mathrm{C}\sqrt{-1}\,c'}{\mathrm{K}'}\,e^{\sqrt{-1}\,\mathrm{P}'}.
+\]
+
+Sobre la superficie de separación $z=0$ y
+$\mathrm{P}=\mathrm{P}_1=\mathrm{P}'=by+pt$.
+
+Escribiendo que $\alpha$ tiene el mismo valor en los dos medios para $z=0$ y
+suprimiendo la exponencial, que es factor común, obtenemos la
+condición\footnote{El original imprime «$\mathrm{A}+\mathrm{B}+\mathrm{C}$»; es
+una errata por $\mathrm{A}+\mathrm{B}=\mathrm{C}$.~(N.~del T.)}
+\[
+\mathrm{A}+\mathrm{B}=\mathrm{C}.
+\]
+
+Escribiendo del mismo modo que $\dfrac{1}{\mathrm{K}}\,\dfrac{d\alpha}{dz}$ es
+continuo, resulta:\footnote{El original imprime
+$\dfrac{\mathrm{C}c'}{\mathrm{K}}$; es una errata por
+$\dfrac{\mathrm{C}c'}{\mathrm{K}'}$.~(N.~del T.)}
+\[
+(\mathrm{A}-\mathrm{B})\,\frac{c}{\mathrm{K}}=\frac{\mathrm{C}c'}{\mathrm{K}'}.
+\]
+
+De estas dos relaciones deduciremos:
+\[
+\frac{\mathrm{B}}{\mathrm{A}}
+=\frac{\dfrac{c}{\mathrm{K}}-\dfrac{c'}{\mathrm{K}'}}
+{\dfrac{c}{\mathrm{K}}+\dfrac{c'}{\mathrm{K}'}}
+=\frac{\sin 2i-\sin 2r}{\sin 2i+\sin 2r}
+=\frac{\operatorname{tang}(i-r)}{\operatorname{tang}(i+r)}.
+\]
+
+En efecto: de las dos igualdades
+\[
+\frac{c'}{c}=\frac{\operatorname{tang}i}{\operatorname{tang}r},\qquad
+\frac{\mathrm{K}'}{\mathrm{K}}=\frac{\sin^2 i}{\sin^2 r},
+\]
+resulta:\footnote{El original imprime $\sin^2 i$ y $\sin^2 r$ en los denominadores
+de la fórmula siguiente; es una errata por $\sin 2i$ y $\sin 2r$, como exige la
+expresión de $\dfrac{\mathrm{B}}{\mathrm{A}}$ que se trata de
+demostrar.~(N.~del T.)}
+\[
+\frac{\dfrac{c}{\mathrm{K}}}{\sin 2i}=\frac{\dfrac{c'}{\mathrm{K}'}}{\sin 2r}.
+\]
+Dividiéndolas miembro a miembro se tiene, en efecto,
+\[
+\frac{c'}{\mathrm{K}'}:\frac{c}{\mathrm{K}}
+=\frac{\operatorname{tang}i}{\operatorname{tang}r}\cdot\frac{\sin^2 r}{\sin^2 i}
+=\frac{\sin r\cos r}{\sin i\cos i}=\frac{\sin 2r}{\sin 2i}.
+\]
+Se pasa después a las tangentes observando que
+$\sin 2i-\sin 2r=2\sin(i-r)\cos(i+r)$ y
+$\sin 2i+\sin 2r=2\sin(i+r)\cos(i-r)$.
+
+Cuando $i+r=\dfrac{\pi}{2}$, $\operatorname{tang}(i+r)$ se hace infinito y
+$\dfrac{\mathrm{B}}{\mathrm{A}}$ se anula.
+
+El rayo refractado es entonces perpendicular al rayo reflejado; el valor
+correspondiente del ángulo de incidencia se llama ángulo de polarización
+completa o ángulo de Brewster.
+
+\section{Reflexión total}
+
+\noindent\anclapar{58}\textbf{58. Reflexión total.} — Si el segundo medio es más
+refringente, o bien si es menos refringente que el primero pero no se alcanza el
+ángulo de reflexión total, $c'$ es real; $\dfrac{\mathrm{B}}{\mathrm{A}}$ es
+también real, y la diferencia de fase entre la vibración incidente y la
+vibración reflejada es igual a $0$ o a $\pi$.
+
+Si se sobrepasa el ángulo límite, $c'$ se hace imaginaria pura. Se tiene, en
+efecto, $c'^2=\mathrm{K}'p^2-b^2=p^2(\mathrm{K}'-\mathrm{K}\sin^2 i)$, cantidad que
+se hace negativa desde que $\sin^2 i$ sobrepasa
+$\dfrac{\mathrm{K}'}{\mathrm{K}}$. Entonces $c-c'$ y $c+c'$
+son imaginarias conjugadas, y su cociente $\dfrac{\mathrm{B}}{\mathrm{A}}$ tiene
+un módulo igual a la unidad.
+Lo mismo ocurre en el segundo caso, en el que $c$ y $c'$ están reemplazados por
+$\dfrac{c}{\mathrm{K}}$ y $\dfrac{c'}{\mathrm{K}'}$.
+
+La luz reflejada tiene la misma intensidad que la luz incidente; solo que, como
+el cociente $\dfrac{\mathrm{B}}{\mathrm{A}}$ es imaginario, hay una diferencia
+de fase entre las dos vibraciones.
+
+Esta diferencia no tiene el mismo valor según que la fuerza eléctrica sea
+perpendicular o paralela al plano de incidencia. En el primer caso, el cociente
+$\dfrac{\mathrm{B}}{\mathrm{A}}$ de dos cantidades conjugadas tiene por argumento
+el doble del argumento de $c-c'$, y la tangente de este último es, en valor
+absoluto, $\left|\dfrac{c'}{c}\right|$; en el segundo, esta tangente se convierte
+en $\dfrac{\mathrm{K}}{\mathrm{K}'}\left|\dfrac{c'}{c}\right|$, valor diferente del
+primero puesto que $\mathrm{K}$ es mayor que $\mathrm{K}'$. Por eso, cuando el
+plano de polarización no es perpendicular al plano de incidencia,\footnote{Ni
+tampoco paralelo a él: en este último caso la fuerza eléctrica se reduce a una sola
+componente, y la luz reflejada sigue polarizada rectilíneamente.~(N.~del T.)} el
+rayo reflejado está polarizado elípticamente.
+
+La onda refractada se vuelve imaginaria. Poniendo\footnote{El original imprime
+$c'=-\sqrt{-1}\,c$ y $\mathrm{P}'=by-\sqrt{-1}\,c_1+pt$, donde faltan el índice
+de $c_1$ en la primera fórmula y la coordenada $z$ en la segunda. Además, el
+signo debe ser positivo para que la exponencial resulte $e^{-c_1z}$, como el
+original escribe a continuación, y decrezca en el segundo medio, situado del lado
+de las $z$ positivas (como la segunda cara $z=\lambda$ del
+§\hyperlink{par.66}{66}); es también el convenio que adopta en el §\hyperlink{par.71}{71}
+($c'=c'_1+c'_2\sqrt{-1}$).~(N.~del T.)}
+\[
+c'=\sqrt{-1}\,c_1,
+\]
+se tiene:
+\[
+\mathrm{P}'=by+\sqrt{-1}\,c_1z+pt,
+\]
+y para esta onda refractada
+\[
+\mathrm{X}=\text{parte real de }\mathrm{C}e^{\sqrt{-1}\,by-c_1z+\sqrt{-1}\,pt},
+\]
+o sea, suponiendo $\mathrm{C}$ real,
+\[
+\mathrm{X}=\mathrm{C}e^{-c_1z}\cos(by+pt).
+\]
+
+Como $c_1=\sqrt{b^2-\mathrm{K}'p^2}$ es en general muy grande, del orden del
+inverso de la longitud de onda, el factor $e^{-c_1z}$ se hace muy pequeño
+en cuanto uno se aparta un poco de la superficie; por eso no se observa luz
+refractada en estas condiciones.
+
+\section{Verificaciones experimentales}
+
+\noindent\anclapar{59}\textbf{59. Verificaciones experimentales.} — Hemos llegado
+a la conclusión de que:
+
+1.\textsuperscript{o} Cuando la fuerza eléctrica es perpendicular al plano de
+incidencia, la razón de la intensidad de la luz reflejada a la intensidad de la
+luz incidente es igual a
+\[
+\frac{\sin^2(r-i)}{\sin^2(r+i)};
+\]
+
+2.\textsuperscript{o} Cuando la fuerza eléctrica está situada en el plano de
+incidencia, esta razón es igual a
+\[
+\frac{\operatorname{tang}^2(i-r)}{\operatorname{tang}^2(i+r)}.
+\]
+
+Estas conclusiones son susceptibles de dos clases de verificaciones: unas
+tomadas de la observación de los fenómenos ópticos, otras de la observación de
+las oscilaciones hertzianas.
+
+Si nuestras conclusiones son exactas, los valores de la intensidad de la luz
+reflejada hallados por la experiencia deben coincidir con los valores deducidos
+de una u otra de las fórmulas anteriores, según que la luz incidente esté
+polarizada perpendicular o paralelamente al plano de incidencia:\footnote{Los dos
+términos no están en el orden de las fórmulas: la primera corresponde a la luz
+polarizada en el plano de incidencia, y la segunda a la luz polarizada
+perpendicularmente a él, como precisa el
+§\hyperlink{par.60}{60}.~(N.~del T.)} eso es lo que ocurre.
+
+\noindent\anclapar{60}\textbf{60.} La experiencia prueba que la razón de la luz
+reflejada a la luz incidente es igual a
+\[
+\frac{\sin^2(r-i)}{\sin^2(r+i)},
+\]
+si la luz está polarizada en el plano de incidencia; y a
+\[
+\frac{\operatorname{tang}^2(i-r)}{\operatorname{tang}^2(i+r)},
+\]
+si el plano de polarización es perpendicular al plano de incidencia.
+
+De ello resulta que la fuerza eléctrica debe ser perpendicular al plano de
+polarización.
+
+Pero, si no poseyéramos más que esta verificación, el valor de esta conclusión
+estaría subordinado al de las hipótesis que hemos hecho.
+
+\noindent\anclapar{61}\textbf{61.} El estudio de las oscilaciones hertzianas
+proporciona una confirmación más rigurosa. — En estas oscilaciones se conoce
+\emph{a priori} la dirección de las vibraciones magnéticas. Se pueden, pues,
+realizar las experiencias en condiciones determinadas: producir la reflexión de
+las ondas sobre la superficie de un dieléctrico, colocando la fuerza eléctrica
+primero perpendicular y luego paralela al plano de incidencia, y hacer variar la
+incidencia. En el segundo caso debe observarse un cierto valor de la incidencia
+para el cual ya no habrá reflexión, lo que no debe ocurrir en el primer caso.
+
+\noindent\anclapar{62}\textbf{62.} Las experiencias hechas sobre un muro de $1$
+metro de espesor y sobre un bloque de azufre han tenido éxito mejor incluso de
+lo que se habría podido esperar. A primera vista parece que habría debido
+producirse una reflexión sobre la segunda cara del muro: ese muro de $1$ metro
+es, en efecto, una lámina delgada respecto de las oscilaciones eléctricas,
+puesto que su espesor es de solo unas cuantas longitudes de onda.
+
+Pero es fácil ver que, si un rayo cae sobre la primera cara de la lámina de modo
+que no haya reflexión, tampoco se producirá sobre la segunda cara.
+
+Basta, en efecto, hacer la figura, y se advierte inmediatamente que el rayo
+reflejado sobre la segunda cara sería también perpendicular al rayo refractado
+correspondiente, y que por consiguiente la reflexión no tiene lugar
+(figura~\ref{fig:vol2-cap5-1}).
+El ángulo de incidencia sobre la segunda cara es, en efecto, igual a $r$, y el
+ángulo de refracción correspondiente igual a $i$; su suma sigue siendo
+$\dfrac{\pi}{2}$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.7\textwidth]{figuras/pdf/cap05-fig1.pdf}
+\caption{Reflexión sobre las dos caras de una lámina en la incidencia de
+polarización completa.}
+\label{fig:vol2-cap5-1}
+\end{figure}
+
+\noindent\anclapar{63}\textbf{63.} Esta extinción del rayo reflejado es muy
+neta; pero la verificación de las fórmulas de las razones es menos
+satisfactoria. Parece que debería haber mínimos para ciertos espesores de la
+lámina delgada; no se ha observado nada semejante, probablemente a causa del
+considerable amortiguamiento que presentaban los excitadores y los resonadores,
+de donde resultaba una pérdida de intensidad que no permitía ya a las ondas
+interferir completamente.
+
+\section{Aplicación a las experiencias de Wiener}
+
+\noindent\anclapar{64}\textbf{64. Aplicación a las experiencias de Wiener.} —
+Volvamos ahora a las experiencias de Wiener, en las cuales el rayo incidente y
+el rayo reflejado son normales al espejo. Como el plano de incidencia está
+indeterminado, podemos suponerlo perpendicular a la fuerza eléctrica y aplicar
+nuestra primera fórmula. Como los ángulos tienden a $0$, sustituiremos la razón
+de sus senos por la de los propios ángulos:
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{r-i}{r+i}=\frac{1-n}{1+n}.
+\]
+
+Por tanto, suponiendo $n>1$, $\dfrac{\mathrm{B}}{\mathrm{A}}$ es negativo.
+
+Para la fuerza magnética:
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{i-r}{i+r}=\frac{n-1}{n+1},
+\]
+reemplazando la razón de las tangentes por la de los arcos;
+$\dfrac{\mathrm{B}}{\mathrm{A}}$\footnote{El original imprime
+$\dfrac{\mathrm{A}}{\mathrm{B}}$; se trata del cociente que se acaba de escribir,
+y el signo es el mismo.~(N.~del T.)} es positivo.
+
+Por consiguiente, la fuerza eléctrica tiene en el rayo reflejado el sentido
+contrario al que tiene en el rayo incidente. La fuerza magnética tiene el mismo
+sentido en ambos.
+
+Los dos rayos interfieren, y la fotografía indica un mínimo sobre la superficie
+misma de reflexión. Ahora bien, las dos fuerzas eléctricas, incidente y
+reflejada, se restan, puesto que son de sentido contrario, mientras que las dos
+fuerzas magnéticas son del mismo sentido y se suman.
+
+La intensidad fotográfica es, pues, mínima al mismo tiempo que la fuerza
+eléctrica. Por consiguiente, depende, no de la fuerza magnética, sino de la
+fuerza eléctrica; no de la energía electromagnética, sino de la energía
+electrostática.
+
+\noindent\anclapar{65}\textbf{65.} Si adoptamos la teoría de Fresnel, la
+intensidad se mide por la energía cinética media; si adoptamos la hipótesis de
+Neumann, la intensidad se mide por la energía potencial media.
+
+Hemos visto, en efecto, en el §\hyperlink{par.17}{17}\footnote{La interpretación de Fresnel se expone en el
+§\hyperlink{par.16}{16}, y la de Neumann en el
+§\hyperlink{par.17}{17}.~(N.~del T.)} que en la hipótesis de
+Fresnel la energía electrostática es proporcional a la energía cinética, y en la
+hipótesis de Neumann a la energía potencial.
+
+Estas segundas experiencias de Wiener confirman, pues, plenamente las primeras,
+sin añadirles por lo demás nada.
+
+\section{Anillos coloreados}
+
+\noindent\anclapar{66}\textbf{66. Anillos coloreados.} — Consideremos una lámina
+delgada comprendida entre dos planos paralelos. Un rayo $\mathrm{AB}$ cae sobre
+la primera superficie y se divide en un rayo reflejado y un rayo refractado.
+
+Este rayo refractado llega a la segunda superficie, sufre una división análoga,
+y así sucesivamente. En cada uno de los dos medios se tiene una serie de rayos
+paralelos; en el medio superior provienen de un número impar de reflexiones y de
+dos refracciones;\footnote{Con excepción del primero, $\mathrm{BC}$, que proviene
+de una sola reflexión, sin refracción alguna.~(N.~del T.)} en el medio inferior, de un número par de reflexiones y de dos
+refracciones (figura~\ref{fig:vol2-cap5-2}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.75\textwidth]{figuras/pdf/cap05-fig2.pdf}
+\caption{Reflexiones y refracciones sucesivas en una lámina delgada de caras
+paralelas.}
+\label{fig:vol2-cap5-2}
+\end{figure}
+
+Generalmente se calculan la intensidad de estos rayos y su diferencia de fase, y
+luego se componen aprovechando que forman una progresión geométrica.
+
+Es más corto proceder de la manera siguiente.
+
+Supongamos que la luz esté polarizada en el plano de incidencia, y que la fuerza
+eléctrica sea perpendicular a ese plano.
+
+Tendremos en el primer medio:
+\[
+\mathrm{X}=\mathrm{A}e^{\sqrt{-1}\,\mathrm{P}}+\mathrm{B}e^{\sqrt{-1}\,\mathrm{P}_1}.
+\]
+
+El término $\mathrm{A}e^{\sqrt{-1}\,\mathrm{P}}$ se refiere al rayo incidente,
+el segundo $\mathrm{B}e^{\sqrt{-1}\,\mathrm{P}_1}$ al conjunto de los rayos
+reflejados;\footnote{El original imprime $\mathrm{P}_1=by+cz+pt$ y
+$\mathrm{P}'_1=by+c'z+pt$, iguales a $\mathrm{P}$ y a $\mathrm{P}'$; son erratas,
+pues se trata de las ondas reflejadas, que llevan el signo opuesto en $z$, como
+muestran además las derivadas que siguen.~(N.~del T.)}
+\begin{align*}
+\mathrm{P}&=by+cz+pt\\
+\mathrm{P}_1&=by-cz+pt.
+\end{align*}
+
+En la lámina delgada
+\begin{align*}
+\mathrm{X}&=\mathrm{C}e^{\sqrt{-1}\,\mathrm{P}'}+\mathrm{D}e^{\sqrt{-1}\,\mathrm{P}'_1}\\
+\mathrm{P}'&=by+c'z+pt\\
+\mathrm{P}'_1&=by-c'z+pt.
+\end{align*}
+
+El primer término se refiere al rayo $\mathrm{BD}$ no reflejado y a los que le
+son paralelos.
+
+El segundo, al rayo $\mathrm{DB}_1$, reflejado una vez en la lámina, y a los que
+le son paralelos.\footnote{El original escribe $\mathrm{DB}'$; en su figura el
+punto de la primera superficie se designa $\mathrm{B}_1$. La letra $\mathrm{D}$
+designa aquí el punto de la segunda superficie del que parte el rayo emergente que
+lleva esa letra en la figura.~(N.~del T.)}
+
+Por último, en el tercer medio
+\[
+\mathrm{X}=\mathrm{E}e^{\sqrt{-1}\,\mathrm{P}}
+\]
+para el conjunto de los rayos que han atravesado la lámina.
+
+En cada uno de los medios se tiene respectivamente
+\begin{align*}
+\text{1.\textsuperscript{er} medio}\qquad
+\frac{d\mathrm{X}}{dz}&=\mathrm{A}\sqrt{-1}\,ce^{\sqrt{-1}\,\mathrm{P}}
+-\mathrm{B}\sqrt{-1}\,ce^{\sqrt{-1}\,\mathrm{P}_1}\\
+\text{2.\textsuperscript{o} medio}\qquad
+\frac{d\mathrm{X}}{dz}&=\mathrm{C}\sqrt{-1}\,c'e^{\sqrt{-1}\,\mathrm{P}'}
+-\mathrm{D}\sqrt{-1}\,c'e^{\sqrt{-1}\,\mathrm{P}'_1}\\
+\text{3.\textsuperscript{er} medio}\qquad
+\frac{d\mathrm{X}}{dz}&=\mathrm{E}\sqrt{-1}\,ce^{\sqrt{-1}\,\mathrm{P}}.
+\end{align*}
+
+$\mathrm{X}$ y $\dfrac{d\mathrm{X}}{dz}$ deben ser continuos sobre las dos
+superficies.
+
+Ahora bien, sobre la primera superficie
+\[
+z=0,\quad\text{y}\quad \mathrm{P}=\mathrm{P}_1=\mathrm{P}'=\mathrm{P}'_1.
+\]
+
+Suprimiendo la exponencial que figura como factor, resulta\footnote{El original
+reinicia aquí la numeración de las ecuaciones en (1). Conservamos la numeración
+de Poincaré.~(N.~del T.)}
+\begin{gather}
+\mathrm{A}+\mathrm{B}=\mathrm{C}+\mathrm{D}
+\tag{1}\label{eq:v2-05:1b}\\
+(\mathrm{A}-\mathrm{B})\,c=(\mathrm{C}-\mathrm{D})\,c'.
+\tag{2}\label{eq:v2-05:2b}
+\end{gather}
+
+Sobre la segunda superficie
+\begin{align*}
+\mathrm{C}e^{\sqrt{-1}\,\mathrm{P}'}+\mathrm{D}e^{\sqrt{-1}\,\mathrm{P}'_1}
+&=\mathrm{E}e^{\sqrt{-1}\,\mathrm{P}}\\
+\mathrm{C}c'e^{\sqrt{-1}\,\mathrm{P}'}-\mathrm{D}c'e^{\sqrt{-1}\,\mathrm{P}'_1}
+&=\mathrm{E}ce^{\sqrt{-1}\,\mathrm{P}}.
+\end{align*}
+
+Si $\lambda$ es el espesor de la lámina, hay que hacer $z=\lambda$ en estas
+relaciones, y resulta, después de simplificar,\footnote{En el segundo miembro
+de la ecuación~(\hyperref[eq:v2-05:4]{4}) el original imprime
+$e^{-\sqrt{-1}\,c\lambda}$; es una errata por $e^{\sqrt{-1}\,c\lambda}$, como se
+ve al comparar con la ecuación~(\hyperref[eq:v2-05:3]{3}) y con las relaciones
+anteriores.~(N.~del T.)}
+\begin{gather}
+\mathrm{C}e^{\sqrt{-1}\,c'\lambda}+\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}
+=\mathrm{E}e^{\sqrt{-1}\,c\lambda}
+\tag{3}\label{eq:v2-05:3}\\
+\mathrm{C}c'e^{\sqrt{-1}\,c'\lambda}-\mathrm{D}c'e^{-\sqrt{-1}\,c'\lambda}
+=\mathrm{E}ce^{\sqrt{-1}\,c\lambda}.
+\tag{4}\label{eq:v2-05:4}
+\end{gather}
+
+Las ecuaciones (\hyperref[eq:v2-05:1b]{1}), (\hyperref[eq:v2-05:2b]{2}),
+(\hyperref[eq:v2-05:3]{3}), (\hyperref[eq:v2-05:4]{4}) permiten calcular
+$\mathrm{B}$, $\mathrm{C}$, $\mathrm{D}$, $\mathrm{E}$ cuando se conoce
+$\mathrm{A}$.
+Multipliquemos (\hyperref[eq:v2-05:3]{3}) por $c$ y restémosla de
+(\hyperref[eq:v2-05:4]{4}); $\mathrm{E}$ desaparece y queda
+\[
+\frac{\mathrm{D}}{\mathrm{C}}=-\frac{c-c'}{c+c'}\,e^{2\sqrt{-1}\,c'\lambda}.
+\]
+Por otra parte, (\hyperref[eq:v2-05:1b]{1}) y (\hyperref[eq:v2-05:2b]{2}) dan
+$2c\,\mathrm{A}=\mathrm{C}(c+c')+\mathrm{D}(c-c')$ y
+$2c\,\mathrm{B}=\mathrm{C}(c-c')+\mathrm{D}(c+c')$. Si se designa por $\rho$ el
+cociente $\dfrac{c-c'}{c+c'}$, que es el valor de
+$\dfrac{\mathrm{B}}{\mathrm{A}}$ para la reflexión sobre la primera superficie
+sola, se obtiene dividiendo miembro a miembro
+\[
+\frac{\mathrm{B}}{\mathrm{A}}
+=\frac{\rho\left(1-e^{2\sqrt{-1}\,c'\lambda}\right)}
+{1-\rho^2e^{2\sqrt{-1}\,c'\lambda}},
+\]
+y, cuando $c'$ es real,
+\[
+\left|\frac{\mathrm{B}}{\mathrm{A}}\right|^2
+=\frac{4\rho^2\sin^2 c'\lambda}{(1-\rho^2)^2+4\rho^2\sin^2 c'\lambda}.
+\]
+
+La intensidad de la luz reflejada es proporcional al cuadrado del módulo de
+$\mathrm{B}$; la fase es igual al argumento de $\mathrm{B}$.
+
+En los casos en que la luz estuviera polarizada perpendicularmente al plano de
+incidencia, habría que reemplazar en las fórmulas $c$ por
+$\dfrac{c}{\mathrm{K}}$ y $c'$ por $\dfrac{c'}{\mathrm{K}'}$.\footnote{El
+original imprime $\dfrac{c'}{\mathrm{K}}$; corresponde el poder inductor
+$\mathrm{K}'$ del medio en que se propaga la onda de coeficiente $c'$ (§\hyperlink{par.57}{57}).
+La sustitución se hace en los coeficientes de las ecuaciones
+(\hyperref[eq:v2-05:2b]{2}) y (\hyperref[eq:v2-05:4]{4}), y no en los
+exponentes.~(N.~del T.)}
+
+\noindent\anclapar{67}\textbf{67.} Supongamos que el medio intermedio sea menos
+refringente que los otros dos, y que se sobrepase el ángulo límite. Entonces
+$c'$ es una imaginaria pura y $e^{\sqrt{-1}\,c'\lambda}$ es real.
+
+Si la lámina es suficientemente delgada, $\mathrm{E}$ no será nulo,
+$\dfrac{\mathrm{A}}{\mathrm{B}}$ tendrá un módulo diferente de $1$, y el rayo
+refractado podrá hacerse observable. Pongamos, en efecto, $c'=\sqrt{-1}\,c_1$;
+$\rho$ tiene entonces por módulo la unidad, y si $2\varphi$ designa su argumento,
+la fórmula del §\hyperlink{par.66}{66} da
+\[
+\left|\frac{\mathrm{B}}{\mathrm{A}}\right|^2
+=\frac{(1-e^{-2c_1\lambda})^2}
+{(1-e^{-2c_1\lambda})^2+4e^{-2c_1\lambda}\sin^2 2\varphi},
+\]
+cantidad inferior a la unidad, que tiende hacia ella cuando $\lambda$ aumenta y
+hacia cero con $\lambda$.
+
+\noindent\anclapar{68}\textbf{68.} Para realizar estas condiciones, se adosan por
+sus bases dos prismas de reflexión total de manera que quede entre ellos una
+lámina de aire muy delgada (figura~\ref{fig:vol2-cap5-3}). La luz reflejada ya
+no tiene una intensidad igual a la de la luz incidente, y se observan anillos.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/pdf/cap05-fig3.pdf}
+\caption{Dos prismas de reflexión total separados por una lámina de aire muy
+delgada.}
+\label{fig:vol2-cap5-3}
+\end{figure}
+
+Estos anillos no tienen coloraciones tan vivas como los anillos ordinarios, en
+los cuales ciertos colores son completamente destruidos por interferencia. Esto
+no puede ocurrir en el caso de la reflexión total.
+
+Supongamos, en efecto, que en la experiencia $\mathrm{B}$ sea nulo. Las
+relaciones se convierten en
+\begin{align*}
+\mathrm{A}&=\mathrm{C}+\mathrm{D}\\
+\mathrm{A}c&=(\mathrm{C}-\mathrm{D})\,c'\\
+\mathrm{C}e^{\sqrt{-1}\,c'\lambda}+\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}
+&=\mathrm{E}e^{\sqrt{-1}\,c\lambda}\\
+c'\,(\mathrm{C}e^{\sqrt{-1}\,c'\lambda}-\mathrm{D}e^{-\sqrt{-1}\,c'\lambda})
+&=\mathrm{E}ce^{\sqrt{-1}\,c\lambda},
+\end{align*}
+de donde:
+\begin{align*}
+(\mathrm{C}-\mathrm{D})\,c'&=(\mathrm{C}+\mathrm{D})\,c\\
+c'\,[\mathrm{C}e^{\sqrt{-1}\,c'\lambda}-\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}]
+&=c\,[\mathrm{C}e^{\sqrt{-1}\,c'\lambda}+\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}]
+\end{align*}
+La primera de estas relaciones se escribe
+$\mathrm{C}(c'-c)=\mathrm{D}(c'+c)$, y la segunda
+$\mathrm{C}e^{\sqrt{-1}\,c'\lambda}(c'-c)
+=\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}(c'+c)$; de donde, por último, dividiéndolas
+miembro a miembro:
+\[
+\frac{\mathrm{C}}{\mathrm{D}}
+=\frac{\mathrm{C}e^{\sqrt{-1}\,c'\lambda}}{\mathrm{D}e^{-\sqrt{-1}\,c'\lambda}},
+\]
+lo que exigiría:\footnote{El original imprime
+$e^{2\sqrt{-1}\,c'\lambda}=0$; es una errata por $=1$, que es lo que resulta de
+la igualdad anterior y lo único compatible con la conclusión que sigue. El original
+solo menciona en esta el valor $\pi/\lambda$, y no sus múltiplos enteros.~(N.~del T.)}
+\[
+e^{2\sqrt{-1}\,c'\lambda}=1.
+\]
+
+Esto no puede tener lugar más que si $c'$ es real e igual a
+$\dfrac{\pi}{\lambda}$, o a un múltiplo entero de esta cantidad. Si $c'$ es
+imaginaria pura, la exponencial es real y diferente de $1$, a menos que $\lambda$
+sea nulo.
+
+\section{Reflexión metálica}
+
+\noindent\anclapar{69}\textbf{69. Reflexión metálica.} — La experiencia muestra
+que los metales ejercen sobre las corrientes alternas una acción reflectora cuyo
+carácter varía con la duración de las alternancias.
+
+Si se trata de corrientes alternas de período muy largo (de
+$\dfrac{1}{100}$ a $\dfrac{1}{1000}$ de segundo), los diversos metales se comportan de modos muy diferentes y su conductibilidad
+específica desempeña un gran papel en el fenómeno de la reflexión. Lo mismo
+ocurre con las oscilaciones extremadamente rápidas como las vibraciones
+luminosas, cuyo período es cercano a $1\cdot 10^{-14}$ o $1\cdot 10^{-15}$
+segundos.
+
+Por el contrario, para oscilaciones que tienen una duración de período
+intermedia, como es el caso de las oscilaciones hertzianas ($1\cdot 10^{-8}$ a
+$1\cdot 10^{-11}$ segundos), todos los metales se comportan de la misma manera,
+como si fueran todos conductores perfectos.
+
+\noindent\anclapar{70}\textbf{70.} ¿Cómo dar cuenta de estas particularidades
+mediante la teoría?
+
+He aquí cómo se representan Maxwell y Hertz la manera en que la electricidad se
+comporta en los metales.
+
+Conservemos las ecuaciones que se refieren a los dieléctricos:
+\begin{align*}
+\frac{d\alpha}{dt}&=-\left(\frac{d\mathrm{Z}}{dy}-\frac{d\mathrm{Y}}{dz}\right),\ \text{etc.}\\
+&\ldots\ldots\ldots\\
+4\pi u&=\frac{d\gamma}{dy}-\frac{d\beta}{dz},\ \text{etc.}\\
+&\ldots\ldots\ldots
+\end{align*}
+
+$(u,v,w)$ es la corriente total que resulta de la corriente de desplazamiento y
+de la corriente de conducción:
+\[
+u=\frac{df}{dt}+\mathrm{C}\mathrm{X},\ \text{etc.},
+\]
+siendo $f$, $g$, $h$ las componentes del desplazamiento, $\mathrm{C}$ la
+conductibilidad y $\mathrm{X},\mathrm{Y},\mathrm{Z}$ las componentes de la
+fuerza eléctrica.
+
+Pondremos además:
+\[
+4\pi f=\mathrm{K}'\mathrm{X},
+\]
+$\mathrm{K}'$ será el poder inductor específico del metal, por definición. Esta
+cantidad puede ser nula, y en todo caso sería muy difícil de medir; pero, para
+mayor generalidad, la introduciremos en el cálculo. Las fórmulas se convierten
+entonces en:
+\begin{gather*}
+4\pi\,\frac{df}{dt}=\mathrm{K}'\,\frac{d\mathrm{X}}{dt}\\
+4\pi u=\mathrm{K}'\,\frac{d\mathrm{X}}{dt}+4\pi\mathrm{C}\mathrm{X}
+=\frac{d\gamma}{dy}-\frac{d\beta}{dz}
+\end{gather*}
+y otras dos obtenidas por simetría. Estas ecuaciones son de la misma forma que
+las ecuaciones
+\[
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}=\frac{d\gamma}{dy}-\frac{d\beta}{dz}
+\]
+relativas a los dieléctricos. Solamente contienen además un término que depende
+de $\mathrm{X}$.
+
+\noindent\anclapar{71}\textbf{71.} Supongamos que una onda incidente cae sobre el
+metal; $\mathrm{X},\mathrm{Y},\mathrm{Z}$, $\alpha,\beta,\gamma$ serán de la
+forma:
+\[
+\mathrm{X}=\text{parte real de }f(x,y,z)\,.\,e^{pt\sqrt{-1}}.
+\]
+
+Ahora bien, hemos visto que podíamos efectuar todos los cálculos sobre la
+expresión completa y al final tomar solamente las partes reales: aprovecharemos
+de nuevo aquí esta simplificación.
+
+Resulta entonces:
+\[
+\frac{d\mathrm{X}}{dt}=p\sqrt{-1}\,\mathrm{X},
+\]
+o sea:
+\[
+\mathrm{X}=-\frac{\sqrt{-1}}{p}\,\frac{d\mathrm{X}}{dt}.
+\]
+
+Reemplacemos $\mathrm{X}$ por este valor:
+\[
+\left(\mathrm{K}'-\frac{4\pi\mathrm{C}\sqrt{-1}}{p}\right)\frac{d\mathrm{X}}{dt}
+=\frac{d\gamma}{dy}-\frac{d\beta}{dz}.
+\]
+
+En esta forma volvemos a hallar la ecuación relativa a los dieléctricos, salvo
+que el coeficiente real $\mathrm{K}$ de esta última queda reemplazado por un
+coeficiente imaginario
+$\mathrm{K}'-\dfrac{4\pi\mathrm{C}\sqrt{-1}}{p}$. No tenemos, pues, sino que
+repetir todos los cálculos hechos en el caso de la reflexión vítrea.
+
+$\mathrm{X},\mathrm{Y}$, $\alpha,\beta,\gamma$ deberán ser continuos, así como
+sus derivadas con respecto a $t$; pero $\mathrm{Z}$ será discontinuo.
+
+Para la onda incidente
+\[
+\mathrm{X}=\mathrm{A}e^{\sqrt{-1}\,(by+cz+pt)}.
+\]
+
+Para la onda reflejada
+\[
+\mathrm{X}=\mathrm{B}e^{\sqrt{-1}\,(by-cz+pt)},
+\]
+designando $i$ el ángulo de incidencia y $\mathrm{K}$ el poder inductor
+específico del medio superior. Deberá tenerse:
+\[
+\frac{c}{b}=\operatorname{cotg}i,
+\]
+y
+\[
+b^2+c^2=\mathrm{K}p^2
+\]
+según las ecuaciones del movimiento, como en el §\hyperlink{par.57}{57}.
+
+En el metal\footnote{El original imprime
+$\mathrm{X}=\mathrm{A}'e^{\sqrt{-1}\,(by+cz+pt)}$; en el metal el coeficiente
+de $z$ es $c'$, como muestran las fórmulas que siguen.~(N.~del T.)}
+\[
+\mathrm{X}=\mathrm{A}'e^{\sqrt{-1}\,(by+c'z+pt)}.
+\]
+
+Por analogía con lo que hemos hecho en el caso de la reflexión vítrea,
+pondremos:
+\[
+\frac{c'}{b}=\operatorname{cotg}r.
+\]
+
+Pero en el caso actual el ángulo $r$ es imaginario, puesto que $c'$ es
+imaginaria. Tendremos también
+\[
+b^2+c'^2=\left(\mathrm{K}'-\frac{4\pi\mathrm{C}\sqrt{-1}}{p}\right)p^2.
+\]
+
+Y si ponemos
+\[
+c'=c'_1+c'_2\sqrt{-1},
+\]
+\[
+\mathrm{X}=\mathrm{A}'e^{-c'_2z}\cos(by+c'_1z+pt).
+\]
+
+\noindent\anclapar{72}\textbf{72.} De la presencia del factor exponencial
+$e^{-c'_2z}$, en el que $c'_2$ es muy grande,\footnote{El original imprime
+$e^{-c'_2}$, sin la coordenada $z$.~(N.~del T.)} resulta que $\mathrm{X}$ se
+hace muy pequeño en cuanto $z$ alcanza un valor un poco notable. No habrá, pues,
+luz sensible a una distancia muy pequeña del plano de separación.
+
+El poder inductor de los dieléctricos es proporcional al cuadrado de su índice
+de refracción: convendremos en decir, por analogía, que la razón
+\[
+\frac{\mathrm{K}'-\dfrac{4\pi\mathrm{C}\sqrt{-1}}{p}}{\mathrm{K}}
+\]
+representa el cuadrado del índice de refracción del metal
+\[
+(n-g\sqrt{-1})^2,
+\]
+índice que es forzosamente imaginario. Entonces
+\[
+\sin i=(n-g\sqrt{-1})\sin r.
+\]
+
+El resto del cálculo se acaba como para la reflexión vítrea.
+
+\noindent\anclapar{73}\textbf{73.} Supongamos primero que la fuerza eléctrica sea
+perpendicular al plano de incidencia, es decir, que el plano de polarización
+coincida con el plano de incidencia:
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{\sin(r-i)}{\sin(r+i)}.
+\]
+
+Puesto que $r$ es imaginario, el cociente $\dfrac{\mathrm{B}}{\mathrm{A}}$ lo es
+también. El cuadrado del módulo de este cociente da el poder reflector del
+metal. Su argumento da la pérdida de fase.
+
+Si la fuerza magnética es perpendicular al plano de incidencia, es decir, si el
+plano de polarización es perpendicular al plano de incidencia, se hallará
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{\operatorname{tang}(i-r)}{\operatorname{tang}(i+r)}.
+\]
+
+El cociente es también imaginario: el cuadrado de su módulo y su argumento tienen
+el mismo significado físico que antes.
+
+Si se separa en $c'$ la parte real de la parte imaginaria, el primero de estos
+cocientes, que es igual a $\dfrac{c-c'}{c+c'}$, da
+\[
+\left|\frac{\mathrm{B}}{\mathrm{A}}\right|^2
+=\frac{(c-c'_1)^2+c_2'^2}{(c+c'_1)^2+c_2'^2},
+\]
+y la tangente de su argumento es
+$\dfrac{2c\,c'_2}{c_1'^2+c_2'^2-c^2}$.
+
+\noindent\anclapar{74}\textbf{74.} Estas fórmulas han sido verificadas por la
+experiencia de una manera bastante satisfactoria.
+
+Esta verificación supone, por supuesto, que para cada rayo homogéneo de color
+determinado se den a las constantes $\mathrm{K}'$ y $\mathrm{C}$ valores
+convenientes, que hay que cambiar cuando cambia el color.
+
+La manera en que acabamos de presentar los fenómenos de la reflexión metálica
+influye solamente sobre la reflexión de las vibraciones muy lentas o muy rápidas,
+pero resulta indiferente cuando se trata de las oscilaciones hertzianas, cuya
+duración es intermedia.
+
+Es de esta circunstancia de la que vamos a tratar de dar cuenta ahora.
+
+\noindent\anclapar{75}\textbf{75.} Hemos hallado que la fuerza eléctrica
+$\mathrm{X}$ en un punto del metal era proporcional a un cierto factor
+exponencial $e^{-c'_2z}$; siendo $c'_2$ en general muy grande, la vibración no
+penetra en el metal más que hasta una profundidad muy pequeña; esta profundidad
+es del mismo orden de magnitud que $\dfrac{1}{c'_2}$, tanto más pequeño, por
+consiguiente, cuanto más grande es $c'_2$.
+
+Dividamos miembro a miembro las dos relaciones\footnote{El original escribe aquí
+$4\pi c$, con minúscula, en la primera relación y en el cociente que sigue; se
+trata de la conductibilidad $\mathrm{C}$.~(N.~del T.)}
+\begin{align*}
+b^2+c'^2=b^2+c_1'^2-c_2'^2+2c'_1c'_2\sqrt{-1}
+&=\left(\mathrm{K}'-\frac{4\pi\mathrm{C}\sqrt{-1}}{p}\right)p^2\\
+\intertext{y}
+b^2+c^2&=\mathrm{K}p^2
+\end{align*}
+y obtenemos:
+\[
+\frac{b^2+c_1'^2-c_2'^2}{b^2+c^2}+\sqrt{-1}\,\frac{2c'_1c'_2}{b^2+c^2}
+=\frac{\mathrm{K}'}{\mathrm{K}}-\sqrt{-1}\,\frac{4\pi\mathrm{C}}{p\mathrm{K}}.
+\]
+Igualando separadamente las partes reales y las partes imaginarias, resulta
+$c_1'^2-c_2'^2=\mathrm{K}'p^2-b^2$ y, en valor absoluto,
+$c'_1c'_2=2\pi\mathrm{C}p$.
+
+La parte real $\dfrac{\mathrm{K}'}{\mathrm{K}}$ del segundo miembro es en general
+finita.
+
+En lo que concierne a la parte imaginaria, se tiene para el
+cobre:\footnote{Hago el cálculo como si el valor de $\mathrm{C}$ que conviene
+tomar para oscilaciones rápidas fuera el mismo que para oscilaciones lentas.
+Veremos más adelante que no es así y que esta circunstancia modifica
+profundamente los resultados.}
+\[
+\mathrm{C}=1{,}25\cdot 10^{-4}\ \text{CGS}
+\]
+y además
+\[
+p=2\pi\cdot 10^{+15}
+\]
+\[
+\mathrm{K}=\frac{1}{\mathrm{V}^2}=9^{-1}\,10^{-20}.
+\]
+El coeficiente\footnote{El original imprime
+$\mathrm{K}=\dfrac{1}{\mathrm{V}^2}=\dfrac{1}{9^{-1}\,10^{-20}}$; es una errata
+por $9^{-1}\,10^{-20}$, valor que el propio original emplea en el cálculo
+siguiente y en el §\hyperlink{par.76}{76}.~(N.~del T.)} de $\sqrt{-1}$ es, pues,
+cercano a:
+\[
+\frac{4\pi\times 1{,}25\times 10^{-4}}{2\pi\times 10^{15}\times 9^{-1}\times 10^{-20}}
+=2{,}50\times 90,
+\]
+para las oscilaciones más rápidas; para oscilaciones más lentas, este valor sería
+mayor.
+
+El coeficiente tiene, pues, siempre un valor muy grande; es preciso, por tanto,
+que $c'_1$ y $c'_2$ tengan ambos un valor muy grande con respecto a $b$ y a $c$.
+Por otra parte, puesto que la parte real es finita, es preciso que
+$c_1'^2-c_2'^2$ sea del mismo orden que $b^2$. $\dfrac{c'_1}{c'_2}$ será muy
+próximo a $1$,\footnote{En valor absoluto: según la relación anterior, el
+producto $c'_1c'_2$ tiene signo contrario al de $p$.~(N.~del T.)} y se podrá
+tomar aproximadamente:\footnote{El original imprime $\dfrac{2c'_2}{b^2+c^2}$; es
+una errata por $\dfrac{2c_2'^2}{b^2+c^2}$, como exige el resultado
+siguiente.~(N.~del T.)}
+\[
+\frac{2c_2'^2}{b^2+c^2}=\frac{4\pi\mathrm{C}}{p\mathrm{K}}
+\]
+o sea:
+\[
+c'_2=\sqrt{2\pi\mathrm{C}p},
+\]
+observando que $b^2+c^2=\mathrm{K}p^2$; $c'_2$ es, pues, proporcional a
+$\sqrt{p}$, y por consiguiente la profundidad hasta la que penetra la vibración,
+que es inversamente proporcional a $c'_2$, es proporcional a
+$\dfrac{1}{\sqrt{p}}$; como $p$ está en razón inversa de la longitud de onda, la
+profundidad límite es en definitiva proporcional a la raíz cuadrada de la
+longitud de onda.
+
+Para las oscilaciones muy lentas, la corriente penetra hasta una profundidad
+finita, comparable a las dimensiones del conductor. La conductibilidad del metal
+tendrá una influencia.
+
+Para las oscilaciones hertzianas, la profundidad es muy pequeña en valor
+absoluto, y muy pequeña con respecto a la longitud de onda: la naturaleza del
+metal ya no interviene.
+
+Para las oscilaciones muy rápidas, la profundidad se hace comparable a la
+longitud de onda, y la naturaleza del metal recobra una influencia.
+
+\noindent\anclapar{76}\textbf{76.} Esta teoría, debida a M.~Brillouin
+(\emph{Bulletin des Sciences mathématiques}, 1891), no es suficiente para dar
+cuenta completamente de los hechos.
+
+En efecto, las experiencias hechas sobre los metales pueden dar los valores de
+$n$ y de $g$. Para los rayos violetas que caen sobre la plata se ha hallado:
+\[
+n=0{,}2,\qquad g=2,
+\]
+y se debe tener:\footnote{El original imprime $\dfrac{\mathrm{K}'}{\mathrm{K}}
+=\dfrac{4\pi\mathrm{C}\sqrt{-1}}{\mathrm{K}}=n^2-g^2-2ng\sqrt{-1}$; faltan el
+signo menos y el divisor $p$, según la definición del índice dada en el
+§\hyperlink{par.72}{72}.~(N.~del T.)}
+\[
+\frac{\mathrm{K}'}{\mathrm{K}}-\frac{4\pi\mathrm{C}\sqrt{-1}}{p\mathrm{K}}
+=n^2-g^2-2ng\sqrt{-1}.
+\]
+
+Puesto que tenemos $g>n$ para la plata (y por lo demás para la mayoría de los
+metales), $\mathrm{K}'$ debe ser negativo: es esta una dificultad muy grande.
+
+$\mathrm{C}$ está determinado por la ecuación
+\[
+4\pi\mathrm{C}=2ngp\mathrm{K}.
+\]
+
+Las cantidades del segundo miembro se conocen experimentalmente. Para los rayos
+violetas y la plata, por ejemplo, como $\mathrm{C}=ng\,\dfrac{p}{2\pi}\,\mathrm{K}$
+y $ng=0{,}4$:
+\begin{gather*}
+n=0{,}2,\qquad g=2\\
+p=2\pi\times 0{,}8\times 10^{15}\\
+\mathrm{K}=\frac{1}{\mathrm{V}^2}=9^{-1}\,10^{-20}\\
+\mathrm{C}=0{,}4\times 0{,}8\times 10^{15}\times 9^{-1}\times 10^{-20},
+\end{gather*}
+o sea aproximadamente $0{,}04\cdot 10^{-5}=4\cdot 10^{-7}$. Este valor es unas
+trescientas veces menor que el que dan las medidas ordinarias de resistencia, que
+es cercano a $1{,}25\times 10^{-4}$.
+
+Las fórmulas que hemos adoptado no representan, pues, los hechos. A decir
+verdad, ya lo sabíamos, puesto que, en el caso mismo de los dieléctricos
+transparentes, si la fórmula
+\[
+4\pi f=\mathrm{K}\mathrm{X}
+\]
+fuera exacta, no habría dispersión. Además, el valor de $\mathrm{K}$ medido
+electrostáticamente difiere a menudo mucho del cuadrado del índice de refracción
+óptico. ¿Es este también un resultado de la dispersión? Muchas personas se
+inclinan hoy a pensarlo; en todo caso, sería curioso verificar si, para los
+cuerpos que presentan la mayor discrepancia, el término de Briot es mayor que
+para los demás.
+
+Pero, si nuestras fórmulas son incompletas, ¿cómo es que dan cuenta de las leyes
+de la reflexión cuando uno se limita a una luz homogénea, a condición de cambiar
+las constantes al pasar a una luz homogénea de color diferente?
+
+Es fácil darse cuenta de ello. Supongamos que en lugar de las
+fórmulas\footnote{El original imprime
+$\mathrm{K}\,\dfrac{d^2\mathrm{X}}{dt^2}=\Delta\mathrm{X}=\dfrac{d}{dx}
+\left(\ldots\right)$; es una errata por
+$\Delta\mathrm{X}-\dfrac{d}{dx}\left(\ldots\right)$.~(N.~del T.)}
+\[
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}=\frac{d\gamma}{dy}-\frac{d\beta}{dz},
+\]
+o sea
+\[
+\mathrm{K}\,\frac{d^2\mathrm{X}}{dt^2}=\Delta\mathrm{X}
+-\frac{d}{dx}\left(\frac{d\mathrm{X}}{dx}+\frac{d\mathrm{Y}}{dy}
++\frac{d\mathrm{Z}}{dz}\right),
+\]
+forma a la que se llega diferenciando la primera con respecto a $t$ y reemplazando
+$\dfrac{d\gamma}{dt}$ y $\dfrac{d\beta}{dt}$ por sus valores sacados de
+(\hyperref[eq:v2-05:II]{II}), lo que da
+\[
+\mathrm{K}\,\frac{d^2\mathrm{X}}{dt^2}
+=\frac{d}{dy}\left(\frac{d\mathrm{X}}{dy}-\frac{d\mathrm{Y}}{dx}\right)
++\frac{d}{dz}\left(\frac{d\mathrm{X}}{dz}-\frac{d\mathrm{Z}}{dx}\right),
+\]
+y sumando y restando $\dfrac{d^2\mathrm{X}}{dx^2}$, hubiéramos adoptado las siguientes:\footnote{El original imprime
+$\mathrm{K}^2$ por $\mathrm{K}_2$.~(N.~del T.)}
+\[
+-\mathrm{K}_0\mathrm{X}+\mathrm{K}_1\,\frac{d^2\mathrm{X}}{dt^2}
+-\mathrm{K}_2\,\frac{d^4\mathrm{X}}{dt^4}
+=\Delta\mathrm{X}-\frac{d}{dx}\left(\frac{d\mathrm{X}}{dx}
++\frac{d\mathrm{Y}}{dy}+\frac{d\mathrm{Z}}{dz}\right).
+\]
+
+Observando que
+\begin{align*}
+\frac{d\mathrm{X}}{dt}&=p\sqrt{-1}\,\mathrm{X}\\
+\frac{d^2\mathrm{X}}{dt^2}&=-p^2\mathrm{X}\\
+\frac{d^n\mathrm{X}}{dt^n}&=p^n(\sqrt{-1})^n\,\mathrm{X},
+\end{align*}
+y, por consiguiente,
+$\mathrm{X}=-\dfrac{1}{p^2}\,\dfrac{d^2\mathrm{X}}{dt^2}$ y
+$\dfrac{d^4\mathrm{X}}{dt^4}=-p^2\,\dfrac{d^2\mathrm{X}}{dt^2}$,
+habríamos podido escribir:\footnote{El original imprime $\mathrm{K}_2p_2$ por
+$\mathrm{K}_2p^2$.~(N.~del T.)}
+\[
+\left(\frac{\mathrm{K}_0}{p^2}+\mathrm{K}_1+\mathrm{K}_2p^2\right)
+\frac{d^2\mathrm{X}}{dt^2}=\Delta\mathrm{X}-\frac{d\mathrm{J}}{dx}\ldots;
+\]
+con
+\[
+\mathrm{J}=\frac{d\mathrm{X}}{dx}+\frac{d\mathrm{Y}}{dy}+\frac{d\mathrm{Z}}{dz}.
+\]
+
+Recaeríamos entonces en nuestras fórmulas primitivas con la diferencia de que el
+coeficiente de $\dfrac{d^2\mathrm{X}}{dt^2}$ dependería de $p$.
+
+Del mismo modo, en el caso de la reflexión metálica habríamos podido adoptar las
+fórmulas:\footnote{El original imprime
+«$\Delta\mathrm{X}-+\dfrac{d\mathrm{J}}{dx}$», con un signo de más
+sobrante.~(N.~del T.)}
+\[
+\mathrm{K}_0\mathrm{X}+\mathrm{K}_1\,\frac{d\mathrm{X}}{dt}
++\mathrm{K}_2\,\frac{d^2\mathrm{X}}{dt^2}+\mathrm{K}_3\,\frac{d^3\mathrm{X}}{dt^3}
+=\Delta\mathrm{X}-\frac{d\mathrm{J}}{dx}\ldots;
+\]
+de donde, puesto que
+$\dfrac{d\mathrm{X}}{dt}=-\dfrac{\sqrt{-1}}{p}\,\dfrac{d^2\mathrm{X}}{dt^2}$ y
+$\dfrac{d^3\mathrm{X}}{dt^3}=p\sqrt{-1}\,\dfrac{d^2\mathrm{X}}{dt^2}$, habríamos
+deducido:\footnote{El original imprime
+$\dfrac{\mathrm{K}_0}{p_2}$ por $\dfrac{\mathrm{K}_0}{p^2}$, y
+$\dfrac{\mathrm{K}_3\sqrt{-1}}{p^3}$ por $\mathrm{K}_3p\sqrt{-1}$.~(N.~del T.)}
+\[
+\left(-\frac{\mathrm{K}_0}{p^2}+\mathrm{K}_2
+-\frac{\mathrm{K}_1\sqrt{-1}}{p}+\mathrm{K}_3p\sqrt{-1}\right)
+\frac{d^2\mathrm{X}}{dt^2}=\Delta\mathrm{X}-\frac{d\mathrm{J}}{dx},
+\]
+ecuación de la misma forma, pero con coeficientes imaginarios.
+
+Los cálculos serían los mismos que con las fórmulas primitivas, pues, si se opera
+sobre una luz homogénea, $p$ es una constante dada, y el coeficiente de
+$\dfrac{d^2\mathrm{X}}{dt^2}$ es constante.
+
+Es probable, sin embargo, que la teoría definitiva de la dispersión sea
+notablemente más complicada.
+
+\section{Caso particular: las oscilaciones hertzianas}
+
+\noindent\anclapar{77}\textbf{77. Caso particular. Oscilaciones hertzianas.} —
+En el caso particular de las oscilaciones hertzianas el término
+\[
+\frac{4\pi\mathrm{C}}{p\mathrm{K}}
+\]
+es muy grande; es aproximadamente igual a:
+\[
+\frac{4\pi\times 1{,}25\times 10^{-4}}{2\pi\cdot 10^{8}\cdot 9^{-1}\cdot 10^{-20}}
+=22\cdot 10^{8}.
+\]
+
+Admitiendo que $p=2\pi\,10^8$, $n-g\sqrt{-1}$ será, pues, muy grande en valor
+absoluto, y como
+\[
+\sin i=(n-g\sqrt{-1})\sin r,
+\]
+$\sin r$ será muy pequeño en valor absoluto.
+
+\noindent\anclapar{78}\textbf{78.} Supongamos la fuerza eléctrica perpendicular
+al plano de incidencia.
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{\sin(r-i)}{\sin(r+i)},
+\]
+$r$ es sensiblemente nulo; entonces
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=-1,
+\]
+puesto que el numerador se reduce a $-\sin i$ y el denominador a $\sin i$.
+
+La fuerza eléctrica reflejada tiene la misma amplitud que la fuerza eléctrica
+incidente; pero tienen una diferencia de fase de medio período; sobre el plano
+de reflexión son iguales y de signos contrarios: su resultante es nula.
+
+\noindent\anclapar{79}\textbf{79.} Supongamos la fuerza magnética perpendicular
+al plano de incidencia.
+\[
+\frac{\mathrm{B}}{\mathrm{A}}=\frac{\operatorname{tang}(i-r)}
+{\operatorname{tang}(i+r)}=+1.
+\]
+
+La fuerza magnética incidente y la fuerza magnética reflejada tienen la misma
+amplitud y la misma fase; sobre el plano de reflexión se suman.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.7\textwidth]{figuras/pdf/cap05-fig4.pdf}
+\caption{Fuerzas eléctricas incidente y reflejada sobre un metal, con la fuerza
+magnética perpendicular al plano de incidencia.}
+\label{fig:vol2-cap5-4}
+\end{figure}
+
+Las fuerzas eléctricas reflejada e incidente tienen también la misma amplitud y
+la misma fase, puesto que en el caso de una onda plana la fuerza eléctrica es
+proporcional a la raíz cuadrada de la intensidad y, por consiguiente, a la fuerza
+magnética, y hay entre estas dos fuerzas una diferencia de fase de un cuarto de
+período.\footnote{Así en el original. En una onda plana progresiva las fuerzas
+eléctrica y magnética de Maxwell están en realidad en fase, como lo muestran las
+relaciones entre $\mathrm{Y}$, $\mathrm{Z}$ y $\alpha$ que se dan a continuación
+(la diferencia de un cuarto de período es propia de las ondas estacionarias); el
+razonamiento solo
+requiere que la relación de fase entre ambas sea la misma, para la onda
+incidente y para la reflejada.~(N.~del T.)} Pero las fuerzas eléctricas no tienen
+la misma dirección: forman ángulos iguales con la normal al plano de reflexión
+(figura~\ref{fig:vol2-cap5-4}). Las ecuaciones (\hyperref[eq:v2-05:I]{I}) se
+reducen aquí, en efecto, a
+$\mathrm{K}\,\dfrac{d\mathrm{Y}}{dt}=\dfrac{d\alpha}{dz}$ y
+$\mathrm{K}\,\dfrac{d\mathrm{Z}}{dt}=-\dfrac{d\alpha}{dy}$, de donde, para el rayo
+incidente, $\mathrm{K}p\mathrm{Y}=c\alpha$, $\mathrm{K}p\mathrm{Z}=-b\alpha$, y
+para el rayo reflejado, $\mathrm{K}p\mathrm{Y}=-c\alpha$,
+$\mathrm{K}p\mathrm{Z}=-b\alpha$. Como $\alpha$ tiene el mismo valor en los dos
+rayos sobre el plano de reflexión, las componentes $\mathrm{Z}$ son iguales, y las
+componentes $\mathrm{Y}$ iguales y de signos contrarios.
+
+Si las proyectamos sobre esta normal, las proyecciones se sumarán, pero sus
+proyecciones sobre el plano de reflexión se destruyen. Por consiguiente, la
+componente tangencial de la fuerza eléctrica es nula, y esta fuerza es normal al
+plano.
+
+En la superficie de un conductor la fuerza eléctrica es, pues, normal, como
+ocurriría para un conductor perfecto.

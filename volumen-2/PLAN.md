@@ -68,9 +68,11 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    +16 confirmado). §§33-50. Teoría elástica y electromagnética de las
    interferencias, experiencia de Wiener. Traducido y verificado; erratas del
    original de 1892 documentadas con nota. 1 figura; sin caja `enunciado`.
-5. **Teoría de la reflexión. Reflexión vítrea** — impresas 65-96 (≈32 pp.).
-   Teoría de Maxwell, reflexión total, experiencias de Wiener, anillos de
-   colores, reflexión metálica, oscilaciones hertzianas.
+5. ✅ **Teoría de la reflexión. Reflexión vítrea** — impresas 65-95 (PDF
+   81-111, offset +16 confirmado). §§51-79. Teoría de Maxwell, reflexión
+   total, experiencias de Wiener, anillos coloreados, reflexión metálica,
+   oscilaciones hertzianas. Traducido y verificado; erratas del original de
+   1892 documentadas con nota. 4 figuras; sin caja `enunciado`.
 6. **Propagación rectilínea de la luz** — impresas 97-122 (≈26 pp.). Ondas
    esféricas, haces muy delgados, luz no paralela.
 7. **Principio de Huygens** — impresas 123-183 (≈61 pp., **el más extenso

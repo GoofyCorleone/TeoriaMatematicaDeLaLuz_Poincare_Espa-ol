@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="256" viewBox="220 65 1140 860">
+  <defs>
+    <style>
+      .contorno { fill:none; stroke:#14315D; stroke-width:6.71; stroke-linecap:round; }
+      .rojo { fill:none; stroke:#9E1B32; stroke-width:6.71; stroke-linecap:round; stroke-linejoin:round; }
+      .etiqueta { font-family:'CMU Serif','Georgia',serif; font-size:53.6px; fill:#14315D; font-style:italic; }
+    </style>
+  </defs>
+  <rect x="220" y="65" width="1140" height="860" fill="white"/>
+<line x1="248" y1="388" x2="1278" y2="388" class="contorno"/>
+  <line x1="248" y1="655" x2="1282" y2="655" class="contorno"/>
+  <line x1="783" y1="90" x2="785" y2="562" class="contorno" stroke-dasharray="14,11"/>
+  <line x1="641" y1="470" x2="644" y2="800" class="contorno" stroke-dasharray="14,11"/>
+  <line x1="1332" y1="135" x2="785" y2="388" class="rojo"/>
+  <line x1="785" y1="388" x2="642" y2="655" class="rojo"/>
+  <line x1="642" y1="655" x2="232" y2="905" class="rojo"/>
+  <line x1="785" y1="388" x2="255" y2="113" class="rojo" stroke-dasharray="14,9,2,9"/>
+  <line x1="642" y1="655" x2="535" y2="483" class="rojo" stroke-dasharray="16,8,2,8"/>
+  <path d="M 784 252 A 136 136 0 0 1 908 331" class="contorno" stroke-dasharray="7,9"/>
+  <path d="M 642 475 A 180 180 0 0 1 727 496" class="contorno" stroke-dasharray="12,8"/>
+  <path d="M 785 558 A 170 170 0 0 1 705 538" class="contorno" stroke-dasharray="7,9"/>
+  <path d="M 643 795 A 140 140 0 0 1 522 728" class="contorno" stroke-dasharray="7,9"/>
+  <text x="803" y="352" class="etiqueta">i</text>
+  <text x="668" y="526" class="etiqueta">r</text>
+  <text x="746" y="526" class="etiqueta">r</text>
+  <text x="608" y="757" class="etiqueta">i</text>
+</svg>
