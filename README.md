@@ -35,8 +35,9 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** El Volumen II todavía no se inicia. El plan de
-trabajo completo, capítulo por capítulo, está en [`ROADMAP.md`](ROADMAP.md).
+✅ **Volumen I completo.** 🚧 **Volumen II en curso** (3 de 12 capítulos). El
+plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
+[`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
 **Avance actual:**
 
@@ -80,7 +81,13 @@ trabajo completo, capítulo por capítulo, está en [`ROADMAP.md`](ROADMAP.md).
 - ✅ **Etapa 4 — Volumen I publicado en este repositorio.** 353 páginas,
   cero avisos de diseño al compilar, disponible en
   [`volumen-1/main.pdf`](volumen-1/main.pdf).
-- ⬜ **Volumen II** — sin iniciar; plan de alto nivel en
+- 🚧 **Volumen II — en curso.** Traducidos y verificados:
+  - Capítulo I — Teoría elástica de la luz.
+  - Capítulo II — Teoría electromagnética de la luz.
+  - Capítulo III — Integración de las ecuaciones: ondas planas.
+
+  Pendientes los Capítulos IV a XII y la Introducción. Avance compilado en
+  [`volumen-2/main.pdf`](volumen-2/main.pdf); detalle en
   [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
 ## Estructura del repositorio
@@ -88,7 +95,7 @@ trabajo completo, capítulo por capítulo, está en [`ROADMAP.md`](ROADMAP.md).
 ```
 fuentes-originales/   Escaneos originales en francés (dominio público)
 volumen-1/            Fuente LaTeX, figuras y capítulos del Volumen I
-volumen-2/            Plan de trabajo del Volumen II (aún sin iniciar)
+volumen-2/            Plan, fuente LaTeX y figuras del Volumen II (en curso)
 recursos/             Glosario de terminología francés–español
 ROADMAP.md            Plan de trabajo detallado por etapas
 ```

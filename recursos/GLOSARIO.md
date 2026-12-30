@@ -100,6 +100,12 @@ nota en contrario.
 | pouvoir inducteur spécifique | poder inductor específico | $\mathrm{K}$, análogo dieléctrico de la conductibilidad $\mathrm{C}$ (Vol. II, cap. II, §13) |
 | loi de Biot et Savart | ley de Biot y Savart | acción magnética de una corriente rectilínea sobre un polo magnético (Vol. II, cap. II, §19) |
 | coefficient de perméabilité magnétique | coeficiente de permeabilidad magnética | $\mu$; en el vacío $\mu=1$ (Vol. II, cap. II, §12) |
+| lumière homogène | luz homogénea | luz de una sola frecuencia $p$ (Vol. II, cap. III, §21) |
+| analyseur | analizador | Vol. II, cap. III, §31 |
+| lame cristallisée / cristalline | lámina cristalizada / cristalina | se respeta la expresión de cada lugar (Vol. II, cap. III, §32) |
+| section principale | sección principal | de una lámina cristalina (Vol. II, cap. III, §32) |
+| retard | retardo | desfase introducido por la lámina (Vol. II, cap. III, §32) |
+| polarisation circulaire | polarización circular | total o parcial (Vol. II, cap. III, §32) |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 

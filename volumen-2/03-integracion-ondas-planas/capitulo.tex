@@ -1,0 +1,615 @@
+% ============================================================
+% Capítulo III (Volumen II) — Integración de las ecuaciones del
+% movimiento. Caso particular de las ondas planas
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§21-32, páginas impresas 34-47
+% ============================================================
+\chapter{Integración de las ecuaciones del movimiento. Caso particular de
+las ondas planas}
+\chaptermark{Integración de las ecuaciones. Ondas planas}
+\label{cap:vol2-ondas-planas}
+
+\section{Luz homogénea y uso de las expresiones imaginarias}
+
+\noindent\textbf{21.} Hemos encontrado (§6), para representar las ondas,
+ecuaciones que contienen funciones arbitrarias del tiempo y de las
+coordenadas.
+
+Vamos a escoger para estas funciones una forma particular y escribiremos
+\[
+\xi=\mathrm{A}_1\cos pt+\mathrm{A}_2\sin pt,\quad\text{etc.}
+\]
+Cuando es posible poner $\xi,\eta,\zeta$ bajo esta forma, siendo
+$\mathrm{A}_1$ y $\mathrm{A}_2$ funciones solamente de $x,y,z$, se dice que
+la luz es homogénea.
+
+Ahora bien, según el teorema de Fourier, toda función del tiempo puede
+ponerse bajo la forma de una suma de expresiones semejantes; dicho de otro
+modo, una luz cualquiera puede considerarse como resultante de la
+superposición de un número muy grande de luces homogéneas. Según este
+teorema se tiene, en efecto:
+\[
+\xi=f(t)=\int_0^{\infty}\bigl[\varphi_1(z)\cos zt+\varphi_2(z)\sin zt\bigr]\,dz.
+\]
+
+Pondremos, pues:
+\[
+\xi=\mathrm{A}_1\cos pt+\mathrm{A}_2\sin pt,\quad\text{etc.,}
+\]
+lo que equivale a considerar separadamente una de estas luces homogéneas.
+
+\noindent\textbf{22.} Las ecuaciones diferenciales que debe satisfacer
+$\xi$ son lineales, de coeficientes constantes y reales.
+
+Según las propiedades bien conocidas de estas ecuaciones, cambiando $t$ en
+$t-\dfrac{\pi}{2p}$ en la solución
+\[
+\xi=\mathrm{A}_1\cos pt+\mathrm{A}_2\sin pt,
+\]
+obtendremos todavía una solución\footnote{El original omite los paréntesis
+en $\sin\left(pt-\dfrac{\pi}{2}\right)$.~(N.~del T.)}:
+\begin{align*}
+\xi&=\mathrm{A}_1\cos\left(pt-\frac{\pi}{2}\right)
++\mathrm{A}_2\sin\left(pt-\frac{\pi}{2}\right)\\
+&=\mathrm{A}_1\sin pt-\mathrm{A}_2\cos pt.
+\end{align*}
+
+De estas dos soluciones deduciremos otra, sumando a la primera la segunda
+multiplicada por $\sqrt{-1}$:
+\begin{align*}
+\xi&=\mathrm{A}_1\bigl(\cos pt+\sqrt{-1}\,\sin pt\bigr)
+-\sqrt{-1}\,\mathrm{A}_2\bigl(\cos pt+\sqrt{-1}\,\sin pt\bigr)\\
+&=\bigl(\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2\bigr)e^{\sqrt{-1}\,pt}.
+\end{align*}
+
+\noindent\textbf{23.} Inversamente, si encontramos una solución imaginaria
+de esta forma, concluiremos que la parte real y la parte imaginaria
+satisfacen separadamente las ecuaciones. En efecto, siendo estas lineales y
+de coeficientes reales, el resultado de sustituir en ellas
+$\xi'+\sqrt{-1}\,\xi''$ es la suma del resultado de sustituir $\xi'$ y del de
+sustituir $\xi''$ multiplicado por $\sqrt{-1}$; como ambos son reales, la suma
+no puede anularse sin que se anule cada uno de ellos.
+
+Nos estará, pues, permitido conducir el cálculo sirviéndonos de estas
+expresiones imaginarias y no conservar al final más que las partes reales,
+las únicas susceptibles de una interpretación física.
+
+\section{Ondas planas}
+
+\noindent\textbf{24. Ondas planas.} — Apliquemos este método al estudio de
+las ondas planas.
+
+En la ecuación general
+\[
+\rho\frac{d^2\xi}{dt^2}=\mu\left(\Delta\xi-\frac{d\theta}{dx}\right)
+\]
+debemos hacer $\theta=0$, puesto que las vibraciones luminosas son
+transversales; queda:
+\[
+\rho\frac{d^2\xi}{dt^2}=\mu\Delta\xi
+\]
+y del mismo modo:
+\[
+\rho\frac{d^2\eta}{dt^2}=\mu\Delta\eta,\qquad
+\rho\frac{d^2\zeta}{dt^2}=\mu\Delta\zeta.
+\]
+
+Procuremos satisfacer estas ecuaciones poniendo:
+\begin{equation}
+\xi=\mathrm{A}e^{\sqrt{-1}\,\mathrm{P}},\qquad
+\eta=\mathrm{B}e^{\sqrt{-1}\,\mathrm{P}},\qquad
+\zeta=\mathrm{C}e^{\sqrt{-1}\,\mathrm{P}},
+\tag{1}
+\end{equation}
+donde:
+\[
+\mathrm{P}=ax+by+cz+pt,
+\]
+siendo $a,b,c,\mathrm{A},\mathrm{B},\mathrm{C},p$ constantes. Obtendremos de
+este modo una solución imaginaria de las ecuaciones y, por consiguiente,
+una solución real, representada por la parte real de la expresión
+imaginaria.
+
+En estas condiciones,
+\[
+\frac{d\xi}{dx}=\sqrt{-1}\,a\xi,\qquad\frac{d^2\xi}{dx^2}=-a^2\xi,\qquad
+\frac{d^2\xi}{dy^2}=-b^2\xi,\qquad\frac{d^2\xi}{dz^2}=-c^2\xi,
+\]
+\[
+\Delta\xi=-(a^2+b^2+c^2)\,\xi,\qquad\frac{d^2\xi}{dt^2}=-p^2\xi.
+\]
+
+Sustituyamos, resulta:
+\begin{equation}
+\rho p^2=\mu\,(a^2+b^2+c^2).
+\tag{2}
+\end{equation}
+
+Es preciso además que:
+\begin{equation}
+\theta=\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz}=0,
+\tag{3}
+\end{equation}
+lo que da:
+\[
+0=\sqrt{-1}\,(a\xi+b\eta+c\zeta)
+=\sqrt{-1}\,e^{\sqrt{-1}\,\mathrm{P}}(a\mathrm{A}+b\mathrm{B}+c\mathrm{C})
+\]
+o:
+\[
+\mathrm{A}a+\mathrm{B}b+\mathrm{C}c=0,
+\]
+ecuación que expresa que la vibración está en el plano de la onda.
+
+Esto sigue siendo cierto cualesquiera que sean los valores, reales o
+imaginarios, de $\mathrm{A},\mathrm{B},\mathrm{C},p,a,b,c$. En general
+consideraremos $\mathrm{A},\mathrm{B},\mathrm{C}$ como reales; $p$ se
+supondrá siempre real.
+
+Los planos que tienen por ecuación general:
+\[
+ax+by+cz=\text{cte.}
+\]
+se llamarán los planos de la onda.
+
+\section{Ondas evanescentes}
+
+\noindent\textbf{25.} Cuando $a,b,c$ se vuelven imaginarios, el plano se
+vuelve también imaginario; pero no hay que concluir de ello que la onda
+correspondiente no exista ya; el cálculo muestra lo contrario.
+
+En efecto, tomemos por ejemplo el siguiente sistema de valores:
+\[
+a=a_0,\qquad b=\sqrt{-1}\,b_0,\qquad c=0,
+\]
+\[
+\mathrm{A}=0,\qquad\mathrm{B}=0,\qquad\mathrm{C}=1.
+\]
+
+Esta elección de valores entraña
+\[
+\xi=\eta=0
+\]
+y además\footnote{El original omite el término $pt$ en esta expresión de
+$\mathrm{P}$; lo restituimos conforme a la definición del §24 y a las
+fórmulas que siguen.~(N.~del T.)}
+\[
+\mathrm{P}=a_0x+\sqrt{-1}\,b_0y+pt.
+\]
+
+La ecuación (2) se convierte en:
+\[
+\rho p^2=\mu\,(a_0^2-b_0^2)
+\]
+y determina $p$ si $a_0>b_0$.
+
+La ecuación (3) se verifica idénticamente, pues $\zeta$ no depende ya de
+$z$, y $\xi$ y $\eta$ son nulos. Por último:
+\begin{align*}
+\zeta&=\text{parte real de }
+\mathrm{C}e^{\sqrt{-1}\,(a_0x+\sqrt{-1}\,b_0y+pt)}\\
+&=\text{parte real de }e^{-b_0y}\,e^{\sqrt{-1}\,(a_0x+pt)}\\
+&=e^{-b_0y}\cos(a_0x+pt),
+\end{align*}
+lo que representa una onda real.\footnote{El original imprime
+$ax-\sqrt{-1}\,b_0y+pt$ en el exponente, donde además se ha perdido el radical
+del factor $\sqrt{-1}$, y $e^{-\beta_0y}\cos(ax+pt)$ en el resultado. El signo
+$-$ es una errata evidente por $+$, pues $b=+\sqrt{-1}\,b_0$ y de otro modo se
+obtendría el factor $e^{+b_0y}$; restituimos también las letras $a_0$ y $b_0$,
+según los valores elegidos más arriba.~(N.~del T.)}
+
+\noindent\textbf{26.} Este género de ondas se encuentra en el fenómeno de la
+reflexión total.
+
+Consideremos dos medios separados por una superficie plana, y supongamos que
+el medio superior tenga el mayor índice. Mientras el ángulo de incidencia
+$i$ en el medio superior tiene un valor inferior al ángulo límite, la ley de
+Descartes da un valor real para el ángulo de refracción: el rayo y la onda
+refractada son reales. Pero cuando el ángulo de incidencia se hace superior
+al ángulo límite, la ley de Descartes da un valor imaginario del ángulo de
+refracción. La onda refractada sería imaginaria. Es natural admitir que
+existe entonces en el medio inferior una onda análoga a la que acabamos de
+encontrar, y es lo que parecen confirmar las leyes de la polarización
+elíptica por reflexión total. La observación directa de esta onda se hace
+muy difícil por la presencia del factor $e^{-b_0y}$, que se vuelve muy
+pequeño en cuanto $y$ alcanza un valor notable, porque $b_0$ es
+extremadamente grande. Pero su existencia, como veremos más adelante, ha
+sido mostrada indirectamente. Por lo demás, hablaremos raramente de esta
+onda.
+
+\section{Trayectoria de la molécula de éter}
+
+\noindent\textbf{27.} Si consideramos una onda plana ordinaria que se
+propaga paralelamente a $\mathrm{O}z$ y tiene sus vibraciones en el plano de
+la onda, estará representada por las ecuaciones
+\begin{equation}
+\begin{gathered}
+\zeta=0,\\
+\xi=\text{parte real de }\mathrm{A}e^{\sqrt{-1}\,pt},\\
+\eta=\text{parte real de }\mathrm{B}e^{\sqrt{-1}\,pt}.
+\end{gathered}
+\tag{4}
+\end{equation}
+
+Siendo $\mathrm{A}$ y $\mathrm{B}$ funciones de $z$ y de $t$, si
+consideramos solamente un punto particular del espacio, $\mathrm{A}$ y
+$\mathrm{B}$ serán constantes.\footnote{En rigor, para una luz homogénea
+$\mathrm{A}$ y $\mathrm{B}$ no dependen más que de $z$, sin lo cual no serían
+constantes en un punto dado. Su variación con $t$, muy lenta con respecto a
+las vibraciones, no se toma en cuenta hasta el §29.~(N.~del T.)}
+
+Como son imaginarias, escribiremos:
+\[
+\mathrm{A}=\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2,\qquad
+\mathrm{B}=\mathrm{B}_1-\sqrt{-1}\,\mathrm{B}_2
+\]
+o
+\[
+\mathrm{A}=|\mathrm{A}|\,e^{\sqrt{-1}\,a},\qquad
+\mathrm{B}=|\mathrm{B}|\,e^{\sqrt{-1}\,b},
+\]
+representando según la costumbre los módulos de $\mathrm{A}$ y de
+$\mathrm{B}$ por la notación $|\mathrm{A}|$ y $|\mathrm{B}|$; por
+consiguiente:
+\begin{equation}
+\begin{aligned}
+\xi&=\mathrm{A}_1\cos pt+\mathrm{A}_2\sin pt\\
+\eta&=\mathrm{B}_1\cos pt+\mathrm{B}_2\sin pt\\
+\xi&=|\mathrm{A}|\cos(pt+a)\\
+\eta&=|\mathrm{B}|\cos(pt+b)
+\end{aligned}
+\tag{5}
+\end{equation}
+$a$ se llamará la fase de la primera componente, $b$ la fase de la segunda.
+
+Para hallar la ecuación de la trayectoria de la molécula de éter, será
+preciso eliminar el tiempo entre las dos expresiones de $\xi$ y $\eta$:
+basta resolver estas dos ecuaciones con respecto a $\cos pt$ y $\sin pt$, lo
+que da
+\[
+\cos pt=\frac{\mathrm{B}_2\xi-\mathrm{A}_2\eta}
+{\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1},\qquad
+\sin pt=\frac{\mathrm{A}_1\eta-\mathrm{B}_1\xi}
+{\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1},
+\]
+y sustituir los valores hallados en la identidad
+\[
+\cos^2pt+\sin^2pt=1.
+\]
+$\cos pt$ y $\sin pt$ serán funciones lineales homogéneas de $\xi$ y $\eta$:
+luego el primer miembro de esta identidad se convertirá en un polinomio
+homogéneo de segundo grado en $\xi$ y $\eta$, y la ecuación de la trayectoria
+será
+\[
+(\mathrm{B}_1^2+\mathrm{B}_2^2)\,\xi^2
+-2(\mathrm{A}_1\mathrm{B}_1+\mathrm{A}_2\mathrm{B}_2)\,\xi\eta
++(\mathrm{A}_1^2+\mathrm{A}_2^2)\,\eta^2
+=(\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1)^2.
+\]
+
+La trayectoria buscada será, pues, una cónica y, como $\xi$ y $\eta$ no
+pueden crecer indefinidamente, esta cónica es una elipse; es lo que confirma
+la identidad
+\[
+(\mathrm{A}_1\mathrm{B}_1+\mathrm{A}_2\mathrm{B}_2)^2
+-(\mathrm{A}_1^2+\mathrm{A}_2^2)(\mathrm{B}_1^2+\mathrm{B}_2^2)
+=-(\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1)^2,
+\]
+cuyo segundo miembro es negativo. En el caso particular en que:
+\[
+\frac{\mathrm{B}_1}{\mathrm{A}_1}=\frac{\mathrm{B}_2}{\mathrm{A}_2},
+\]
+el denominador $\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1$ es nulo y la
+resolución precedente deja de ser posible; pero las ecuaciones (5) muestran
+que $\eta$ es entonces en todo instante igual a $\xi$ multiplicado por el
+valor común de estas dos razones, de suerte que la elipse se reduce a la recta
+que tiene por ecuación
+\[
+\frac{\xi}{\eta}=\frac{\mathrm{A}_1}{\mathrm{B}_1}.
+\]
+
+En este caso, $\mathrm{B}/\mathrm{A}$ es real e igual a
+$\mathrm{B}_1/\mathrm{A}_1$. $\mathrm{B}$ y $\mathrm{A}$ tienen, pues, el
+mismo argumento $a=b$; dicho de otro modo, las dos componentes tienen la
+misma fase.\footnote{Esto supone $\mathrm{B}_1/\mathrm{A}_1$ positivo. Si esta
+razón es negativa, los argumentos difieren en $\pi$ y las dos componentes
+tienen fases opuestas; la trayectoria sigue siendo rectilínea.~(N.~del T.)}
+
+\section{Intensidad en el caso de una onda plana}
+
+\noindent\textbf{28. Intensidad en el caso de una onda plana.} — Hemos
+mostrado que, mientras se trate de ondas planas, todas las definiciones de
+la intensidad conducen al mismo resultado. Para calcularla, nos es, pues,
+lícito considerarla como proporcional a la fuerza viva media del éter.
+
+La velocidad según $\mathrm{O}x$ se obtiene derivando la primera de las
+ecuaciones (5):
+\[
+\frac{d\xi}{dt}=p\,(\mathrm{A}_2\cos pt-\mathrm{A}_1\sin pt),
+\]
+y su cuadrado tiene por expresión\footnote{El original imprime
+$+2\mathrm{A}_1\mathrm{A}_2\cos pt\sin pt$; es una errata evidente por
+$-2\mathrm{A}_1\mathrm{A}_2\cos pt\sin pt$. El resultado siguiente no se
+altera, porque el valor medio de este término es nulo.~(N.~del T.)}:
+\[
+\left(\frac{d\xi}{dt}\right)^2=p^2\bigl(\mathrm{A}_1^2\sin^2pt
++\mathrm{A}_2^2\cos^2pt-2\mathrm{A}_1\mathrm{A}_2\cos pt\sin pt\bigr).
+\]
+
+El valor medio de $\sin^2pt$ y el de $\cos^2pt$ son iguales a $\frac{1}{2}$,
+el de $\cos pt\sin pt$ es $0$. Luego:
+\[
+\text{Val. med. de }\left(\frac{d\xi}{dt}\right)^2
+=\frac{p^2}{2}(\mathrm{A}_1^2+\mathrm{A}_2^2).
+\]
+Se hallaría del mismo modo
+\[
+\text{Val. med. de }\left(\frac{d\eta}{dt}\right)^2
+=\frac{p^2}{2}(\mathrm{B}_1^2+\mathrm{B}_2^2),
+\]
+y por último
+\[
+\text{Val. med. de }\mathrm{V}^2
+=\frac{p^2}{2}(\mathrm{A}_1^2+\mathrm{A}_2^2+\mathrm{B}_1^2+\mathrm{B}_2^2).
+\]
+
+Haciendo abstracción del factor constante $p^2/2$, la intensidad es, pues,
+proporcional a
+$(\mathrm{A}_1^2+\mathrm{A}_2^2+\mathrm{B}_1^2+\mathrm{B}_2^2)$.
+
+\noindent\textbf{29.} Hemos considerado $\mathrm{A}$ y $\mathrm{B}$ como
+constantes; pero en realidad estos coeficientes dependen del estado de la
+fuente luminosa, estado que no permanece constante: estos coeficientes
+experimentan, pues, variaciones. Estas variaciones, aunque sean
+extremadamente rápidas de una manera absoluta, no dejan de ser
+extremadamente lentas con respecto a las vibraciones mismas. Pero, en razón
+de su rapidez absoluta, se puede admitir que durante el intervalo de $1/10$
+de segundo, que representa la duración de la persistencia de las
+impresiones luminosas en la retina, estos coeficientes toman todos los
+valores comprendidos entre dos límites determinados, y que estos valores se asocian
+de todas las maneras posibles.
+
+La intensidad observada es, pues, la intensidad media durante esa duración
+de $1/10$ de segundo, o sea
+\[
+\frac{1}{n}\sum(\mathrm{A}_1^2+\mathrm{A}_2^2+\mathrm{B}_1^2+\mathrm{B}_2^2)
+\]
+siendo $n$ el número de vibraciones efectuadas durante ese intervalo. Como
+$1/n$ es una constante, la intensidad será proporcional a la suma:
+\[
+\sum(\mathrm{A}_1^2+\mathrm{A}_2^2+\mathrm{B}_1^2+\mathrm{B}_2^2).
+\]
+
+Para definir un rayo, nos será preciso tomar cuatro expresiones análogas, a
+saber:
+\begin{align*}
+\delta_1&=\sum(\mathrm{A}_1^2+\mathrm{A}_2^2)\\
+\delta_2&=\sum(\mathrm{B}_1^2+\mathrm{B}_2^2)\\
+\delta_3&=\sum(\mathrm{A}_1\mathrm{B}_1+\mathrm{A}_2\mathrm{B}_2)\\
+\delta_4&=\sum(\mathrm{A}_1\mathrm{B}_2-\mathrm{A}_2\mathrm{B}_1).
+\end{align*}
+
+La intensidad será igual a $\delta_1+\delta_2$.
+
+\section{Luz natural y luz polarizada}
+
+\noindent\textbf{30.} En la luz natural, los coeficientes $\mathrm{A}$ y
+$\mathrm{B}$ toman todos los valores posibles durante $1/10$ de segundo y se
+asocian de todas las maneras posibles. Todas las direcciones de vibración en
+el plano de onda son equivalentes. Luego
+\[
+\sum(\mathrm{A}_1^2+\mathrm{A}_2^2)=\sum(\mathrm{B}_1^2+\mathrm{B}_2^2)
+\]
+o:
+\[
+\delta_1=\delta_2.
+\]
+
+$\delta_3$ es igual a $0$; en efecto, si encontramos la combinación de
+$\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2$ con
+$\mathrm{B}_1-\sqrt{-1}\,\mathrm{B}_2$, que da el término
+$\mathrm{A}_1\mathrm{B}_1+\mathrm{A}_2\mathrm{B}_2$, encontraremos también
+la combinación de $\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2$ con
+$-\mathrm{B}_1+\sqrt{-1}\,\mathrm{B}_2$, que da el término
+$-(\mathrm{A}_1\mathrm{B}_1+\mathrm{A}_2\mathrm{B}_2)$, que anula el
+precedente; y así sucesivamente para las demás combinaciones.
+
+Por la misma razón $\delta_4=0$.
+
+\noindent\textbf{31.} Supongamos que la luz atraviese un analizador, es
+decir, un aparato que destruya todas las componentes perpendiculares a una
+cierta dirección y deje pasar las componentes paralelas a esa dirección
+$\mathrm{OA}$ (figura~\ref{fig:vol2-cap3-1}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.5\textwidth]{figuras/pdf/cap03-fig1.pdf}
+\caption{Dirección $\mathrm{OA}$ del analizador, que forma el ángulo
+$\varphi$ con el eje de las $x$.}
+\label{fig:vol2-cap3-1}
+\end{figure}
+
+Sea $\varphi$ el ángulo que forma esta dirección $\mathrm{OA}$ con el eje de
+las $x$. La componente del desplazamiento dirigida según $\mathrm{OA}$, única
+que subsiste, es igual a
+\[
+\xi\cos\varphi+\eta\sin\varphi
+\]
+y en el instante $t$, la molécula de éter se encuentra sobre $\mathrm{OA}$, a
+una distancia de $\mathrm{O}$ representada por:
+\[
+(\mathrm{A}_1\cos\varphi+\mathrm{B}_1\sin\varphi)\cos pt
++(\mathrm{A}_2\cos\varphi+\mathrm{B}_2\sin\varphi)\sin pt.
+\]
+
+La intensidad tendrá por valor, en este caso:
+\[
+\begin{split}
+\sum\bigl[(\mathrm{A}_1\cos\varphi+\mathrm{B}_1\sin\varphi)^2
+&+(\mathrm{A}_2\cos\varphi+\mathrm{B}_2\sin\varphi)^2\bigr]\\
+&=\delta_1\cos^2\varphi+2\delta_3\cos\varphi\sin\varphi
++\delta_2\sin^2\varphi.
+\end{split}
+\]
+
+Esta expresión no puede ser negativa. Dividida por $\cos^2\varphi$, se
+convierte en el trinomio de segundo grado en $\tan\varphi$
+\[
+\delta_2\tan^2\varphi+2\delta_3\tan\varphi+\delta_1,
+\]
+que no debe, pues, cambiar de signo. Las raíces del trinomio deben, por
+consiguiente, ser imaginarias o, a lo sumo, iguales, lo que exige la
+condición:
+\[
+\delta_3^2\leq\delta_1\delta_2.
+\]
+Si\footnote{El original imprime $\delta_3=\delta_1\delta_2$; es una errata
+evidente por $\delta_3^2=\delta_1\delta_2$.~(N.~del T.)}:
+\[
+\delta_3^2=\delta_1\delta_2,
+\]
+la expresión se anula para un cierto valor de $\varphi$, dado por
+$\tan\varphi=-\delta_3/\delta_2$. Se dice, en este
+caso, que la luz está polarizada \emph{rectilíneamente} o polarizada en un
+plano y que la polarización es total.
+
+\noindent\textbf{32.} Suprimamos el analizador y hagamos pasar la luz a
+través de una lámina cristalizada cuyas secciones principales estén
+dirigidas según $\mathrm{O}x$ y $\mathrm{O}y$. En este paso, la luz se
+descompone en dos rayos polarizados en las secciones principales, que se
+propagan con velocidades diferentes, rayos que se recombinan después.
+Pero, al atravesar el cristal, han sufrido retardos diferentes: sean $a$ el
+retardo para la componente dirigida según $\mathrm{O}x$, $b$ el retardo para
+la componente dirigida según $\mathrm{O}y$:
+
+$\mathrm{A}$ se convierte en $\mathrm{A}e^{\sqrt{-1}\,a}$, $\mathrm{B}$ se
+convierte en $\mathrm{B}e^{\sqrt{-1}\,b}$.
+\[
+\delta_1=\sum(\operatorname{mod}\mathrm{A})^2,\qquad
+\delta_2=\sum(\operatorname{mod}\mathrm{B})^2
+\]
+no cambian.\footnote{El original imprime
+$\delta_1^2=(\operatorname{mod}\mathrm{A})^2$ y
+$\delta_2^2=(\operatorname{mod}\mathrm{B})^2$; es una errata evidente, pues
+según las definiciones del §29 $\delta_1$ y $\delta_2$ son las sumas de los
+cuadrados de los módulos.~(N.~del T.)}
+
+Por otra parte, tenemos:
+\[
+\delta_3+\sqrt{-1}\,\delta_4=\sum(\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2)
+(\mathrm{B}_1+\sqrt{-1}\,\mathrm{B}_2)
+\]
+$\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2$ es igual a $\mathrm{A}$;
+$\mathrm{B}_1+\sqrt{-1}\,\mathrm{B}_2$ es la imaginaria conjugada de
+$\mathrm{B}$.
+
+Después del paso a través de la lámina, $\delta_3$ se cambia en $\delta'_3$
+y $\delta_4$ en $\delta'_4$, de manera que\footnote{El original escribe
+$\mathrm{B}e^{-\sqrt{-1}\,b}$ en la primera línea; se trata de la conjugada
+$\overline{\mathrm{B}}$, como muestra la línea siguiente.~(N.~del T.)}:
+\begin{align*}
+\delta'_3+\sqrt{-1}\,\delta'_4
+&=\sum\mathrm{A}e^{\sqrt{-1}\,a}\,\overline{\mathrm{B}}\,e^{-\sqrt{-1}\,b}\\
+&=\sum(\mathrm{A}_1-\sqrt{-1}\,\mathrm{A}_2)
+(\mathrm{B}_1+\sqrt{-1}\,\mathrm{B}_2)\,e^{\sqrt{-1}\,(a-b)}\\
+&=(\delta_3+\sqrt{-1}\,\delta_4)\,e^{\sqrt{-1}\,(a-b)}.
+\end{align*}
+
+De donde, igualando las partes reales:
+\[
+\delta'_3=\delta_3\cos(a-b)-\delta_4\sin(a-b).
+\]
+
+La condición hallada:
+\[
+\delta_3^2\leq\delta_1\delta_2
+\]
+se convierte en\footnote{El original escribe en estas dos relaciones el signo
+$<$; corresponde $\leq$, como en el §31.~(N.~del T.)}:
+\[
+\bigl[\delta_3\cos(a-b)-\delta_4\sin(a-b)\bigr]^2\leq\delta_1\delta_2.
+\]
+
+El mayor valor que puede tomar el primer miembro es
+$\delta_3^2+\delta_4^2$. Si se pone, en efecto,
+\[
+\delta_3=\mathrm{R}\cos\psi,\qquad\delta_4=\mathrm{R}\sin\psi,\qquad
+\mathrm{R}^2=\delta_3^2+\delta_4^2,
+\]
+la expresión entre corchetes toma la forma $\mathrm{R}\cos(a-b+\psi)$; su
+cuadrado no puede exceder a $\mathrm{R}^2$, y alcanza este valor cuando
+$a-b+\psi$ es un múltiplo de $\pi$. Ahora bien, la desigualdad debe subsistir
+cualquiera que sea la lámina, es decir, cualquiera que sea $a-b$. Por
+consiguiente, para una luz cualquiera\footnote{El original imprime
+$\delta_3^2+\delta_3^2$; es una errata evidente por
+$\delta_3^2+\delta_4^2$.~(N.~del T.)}:
+\[
+\delta_3^2+\delta_4^2\leq\delta_1\delta_2.
+\]
+
+Si la luz está totalmente polarizada en un plano, tenemos
+\[
+\delta_3^2=\delta_1\delta_2.
+\]
+Estas dos condiciones son incompatibles a menos que
+\[
+\delta_4=0.
+\]
+
+El valor de la diferencia $a-b$ depende de la lámina que el rayo ha
+atravesado. Escogiendo convenientemente esta lámina, se puede dar a la
+expresión entre corchetes, es decir a $\delta'^2_3$, su valor máximo:
+$\delta_3^2+\delta_4^2$. Si, pues, se tiene
+\[
+\delta_3^2+\delta_4^2=\delta_1\delta_2,
+\]
+se puede escoger el espesor de la lámina de tal suerte que
+\[
+\delta'^2_3=\delta_1\delta_2.
+\]
+
+Entonces, después de su paso a través de la lámina, la luz estará totalmente
+polarizada en un plano.
+
+Se dice que antes de su paso a través de la lámina la luz estaba polarizada
+elípticamente y que la polarización era total.
+
+Si las condiciones pasan a ser:
+\[
+\delta_3^2<\delta_1\delta_2,\qquad\delta_4=0,
+\]
+la luz está polarizada rectilíneamente, pero parcialmente. No se extingue
+completamente en un analizador, aun si antes de pasar por ese analizador ha
+atravesado una lámina cristalina de un espesor cualquiera: siendo nulo
+$\delta_4$, se tiene, en efecto,
+\[
+\delta'^2_3=\delta_3^2\cos^2(a-b)\leq\delta_3^2<\delta_1\delta_2.
+\]
+
+Si\footnote{El original omite la palabra «Si».~(N.~del T.)}
+\[
+\delta_3^2+\delta_4^2<\delta_1\delta_2,
+\]
+se dice todavía que la luz está polarizada elípticamente, pero parcialmente.
+
+La polarización circular es un caso particular de la polarización elíptica.
+Está caracterizada, en cuanto a la polarización circular total, por las
+condiciones\footnote{Estas condiciones, como las de la polarización circular
+parcial, suponen $\delta_4$ positivo, lo que corresponde a uno de los dos
+sentidos de giro de la vibración. Para el sentido contrario $\delta_4$ es
+negativo, y se tiene respectivamente $\delta_4=-\delta_1$ y
+$-\delta_1<\delta_4<0$.~(N.~del T.)}
+\[
+\delta_1=\delta_2,\qquad\delta_3=0,\qquad\delta_4=\delta_1=\delta_2
+\]
+y en cuanto a la polarización circular parcial por:
+\[
+\delta_3=0,\qquad\delta_1=\delta_2,\qquad 0<\delta_4<\delta_1.
+\]
+
+Si la polarización circular es total, la ecuación de la trayectoria hallada en
+el §27, que para una vibración única se escribe
+\[
+\delta_2\xi^2-2\delta_3\xi\eta+\delta_1\eta^2=\delta_4^2,
+\]
+se reduce, en efecto, a $\xi^2+\eta^2=\delta_1$, ecuación de un círculo.

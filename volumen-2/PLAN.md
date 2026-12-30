@@ -58,8 +58,12 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    importancia de la revisión al 100%, no solo de los pasajes "dudosos").
    1 figura; sin caja `enunciado`. "Energía cinética" aquí usa la
    convención con ½, consistente con el Capítulo I de este volumen.
-3. **Integración de las ecuaciones: caso particular de las ondas planas**
-   — impresas 34-47 (≈14 pp.). Ondas evanescentes, intensidad.
+3. ✅ **Integración de las ecuaciones: caso particular de las ondas planas**
+   — impresas 34-47 (PDF 50-63, offset +16 confirmado). §§21-32: luz
+   homogénea, ondas planas y evanescentes, trayectoria, intensidad,
+   polarización. Traducido y verificado al 100%; erratas del original de
+   1892 y aclaraciones documentadas con nota. 1 figura; sin caja
+   `enunciado`.
 4. **Estudio de las interferencias** — impresas 48-64 (≈17 pp.). Teoría
    elástica y electromagnética de las interferencias.
 5. **Teoría de la reflexión. Reflexión vítrea** — impresas 65-96 (≈32 pp.).

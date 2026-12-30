@@ -77,8 +77,8 @@ curso, así que cada delegación debe traer todo el contexto necesario.
   (`recursos/GLOSARIO.md`), vivo durante todo el proyecto.
 
 ### Etapa 1 — Infraestructura del documento y capítulo piloto
-- Plantilla LaTeX: clase, preámbulo, paleta de color, cajas de "cálculo
-  detallado"/"nota histórica"/"definición", estilo de portadillas de
+- Plantilla LaTeX: clase, preámbulo, paleta de color, cajas de "enunciado
+  importante"/"nota histórica" (nunca para cálculos), estilo de portadillas de
   capítulo, numeración de ecuaciones y figuras.
 - Capítulo piloto completo de punta a punta: **Capítulo III — Principio de
   Huygens** (el más corto y autocontenido, ~18 páginas originales), para
@@ -145,7 +145,7 @@ onda) y se trabaja en sub-bloques siguiendo esa misma subdivisión.
 8. Aberración astronómica
 9. Conclusiones
 
-## Plan — Volumen II (no se inicia hasta terminar el Volumen I)
+## Plan — Volumen II (en curso; avance en `volumen-2/PLAN.md`)
 
 *Théorie mathématique de la lumière II — Nouvelles études sur la Diffraction.
 Théorie de la dispersion de Helmholtz* (1892). Confirmado del original:

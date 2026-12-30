@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="180" viewBox="0 0 260 180">
+  <defs>
+    <style>
+      .contorno { fill:none; stroke:#14315D; stroke-width:2; }
+      .rojo { fill:none; stroke:#9E1B32; stroke-width:2; }
+      .etiqueta { font-family: 'CMU Serif','Georgia',serif; font-size:16px; fill:#14315D; font-style:italic; }
+      .etiquetaR { font-family: 'CMU Serif','Georgia',serif; font-size:16px; fill:#9E1B32; font-style:italic; }
+    </style>
+  </defs>
+  <rect width="260" height="180" fill="white"/>
+  <line x1="40" y1="140" x2="40" y2="20" class="contorno"/>
+  <line x1="40" y1="140" x2="230" y2="140" class="contorno"/>
+  <line x1="40" y1="140" x2="200" y2="55" class="rojo"/>
+  <path d="M 100 140 A 60 60 0 0 0 93 112" class="rojo" stroke-dasharray="5,3"/>
+  <text x="24" y="156" class="etiqueta" style="font-style:normal">O</text>
+  <text x="222" y="158" class="etiqueta">x</text>
+  <text x="24" y="28" class="etiqueta">y</text>
+  <text x="206" y="55" class="etiquetaR" style="font-style:normal">A</text>
+  <text x="106" y="126" class="etiquetaR">φ</text>
+</svg>
