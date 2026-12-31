@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="241" viewBox="190 230 735 385">
+  <rect x="190" y="230" width="735" height="385" fill="white"/>
+  <path d="M 208,590 L 376,340 L 900,340 L 732,590 Z" fill="none" stroke="#14315D" stroke-width="2.7" stroke-linejoin="round"/>
+  <path d="M 554,465 L 554,247" fill="none" stroke="#14315D" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 554,465 L 655.4,247.5" fill="none" stroke="#14315D" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 554,465 L 729,465" fill="none" stroke="#9E1B32" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 554,465 L 478.7,577.1" fill="none" stroke="#9E1B32" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 554,465 L 712.6,539.0" fill="none" stroke="#9E1B32" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 712.6,465 L 712.6,539.0" fill="none" stroke="#14315D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7,6"/>
+  <path d="M 554,370 A 95,95 0 0 1 594.1,378.9" fill="none" stroke="#14315D" stroke-width="1.8"/>
+  <path d="M 649,465 A 95,95 0 0 1 640.1,505.1" fill="none" stroke="#14315D" stroke-width="1.8"/>
+  <path d="M 562.5,446.9 L 580.6,455.3" fill="none" stroke="#14315D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 580.6,455.3 L 572.1,473.5" fill="none" stroke="#14315D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="536" y="267" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">P</text>
+  <text x="675.4" y="267.5" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">R</text>
+  <text x="534" y="466" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">O</text>
+  <text x="747" y="469" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">F</text>
+  <text x="825" y="503" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">M</text>
+  <text x="502.7" y="587.1" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">N</text>
+  <text x="728.6" y="559.0" font-family="'CMU Serif','Georgia',serif" font-size="29" fill="#14315D" text-anchor="middle">S</text>
+</svg>

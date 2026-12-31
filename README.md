@@ -39,7 +39,7 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** 🚧 **Volumen II en curso** (10 de 12 capítulos). El
+✅ **Volumen I completo.** 🚧 **Volumen II en curso** (11 de 12 capítulos). El
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -96,7 +96,7 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   materias de los 12 capítulos confirmada contra el original, estructura de
   carpetas, portada, y reutilización de la plantilla, la paleta y el glosario
   del Volumen I. No requiere un nuevo capítulo piloto.
-- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 10 de 12.** Cada
+- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 11 de 12.** Cada
   capítulo se traduce, se amplían sus cálculos, se vectorizan sus figuras y se
   verifica ecuación por ecuación antes de darlo por cerrado.
   - ✅ Capítulo I — Teoría elástica de la luz.
@@ -110,7 +110,7 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
     Kirchhoff.
   - ✅ Capítulo IX — Difracción de las ondas convergentes.
   - ✅ Capítulo X — Teoría de la dispersión de Helmholtz.
-  - ⬜ Capítulo XI — Dispersión y absorción por los medios anisótropos.
+  - ✅ Capítulo XI — Dispersión y absorción por los medios anisótropos.
   - ⬜ Capítulo XII — Polarización rotatoria. Teoría de M. Mallard.
 - ⬜ **Etapa 3 (integración y maquetación final).** Prólogo del traductor e
   Introducción original, revisión global de consistencia entre capítulos

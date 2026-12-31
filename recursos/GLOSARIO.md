@@ -178,6 +178,15 @@ nota en contrario.
 | élongation | elongación | desplazamiento de una molécula material (Vol. II, cap. X, §142) |
 | période propre | período propio | Vol. II, cap. X, §144 |
 | coefficient de self-induction / capacité | coeficiente de autoinducción / capacidad | de un excitador (Vol. II, cap. X, §145) |
+| milieu cristallisé | medio cristalizado | Vol. II, cap. XI, §146, §150 |
+| déplacement virtuel / travail virtuel | desplazamiento virtual / trabajo virtual | Vol. II, cap. XI, §147 |
+| résistance passive | resistencia pasiva | la que produce la absorción, $-\mathrm{R}_1\,d\xi_1/dt$ (Vol. II, cap. XI, §147) |
+| cristal orthorhombique | cristal ortorrómbico | Vol. II, cap. XI, §149 |
+| tableau des coefficients | cuadro de los coeficientes | lo que hoy se llama matriz (Vol. II, cap. XI, §151) |
+| discriminant (d'une forme quadratique) | discriminante (de una forma cuadrática) | Vol. II, cap. XI, §152 |
+| approximations successives | aproximaciones sucesivas | Vol. II, cap. XI, §152 |
+| lois de M. Becquerel | leyes de M.~Becquerel | absorción en los cristales (Vol. II, cap. XI, §152-154) |
+| extinction complète | extinción completa | Vol. II, cap. XI, §154 |
 | au nº N / (N) / au § N | (§N) / en el §N | el original alterna «nº», «§» y el número entre paréntesis; se unifica siempre a «§N» |
 | 1°, 2°, 3° (enumeraciones) | 1.º, 2.º, 3.º | ordinal español, `1.\textsuperscript{o}` en LaTeX (también en `\item[...]` dentro de cajas); `^\circ` queda reservado a los ángulos en grados |
 

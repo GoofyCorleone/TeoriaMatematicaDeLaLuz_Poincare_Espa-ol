@@ -107,8 +107,10 @@ Páginas impresas y tamaño aproximado de cada capítulo:
     239-267 de la copia completa). §§136-145. Traducido y verificado; erratas
     del original de 1892 documentadas con nota, entre ellas la desigualdad de
     la condición del bucle (§141). 8 figuras (Figs. 32-39); la 35 se corrigió.
-11. **Dispersión y absorción de la luz por los medios anisótropos** —
-    impresas 257-274 (≈18 pp.). Leyes de M. Becquerel (tres leyes).
+11. ✅ **Dispersión y absorción por los medios anisótropos** — impresas
+    256-274 (PDF 268-286 de la copia completa). §§146-154. Traducido y
+    verificado; erratas del original de 1892 documentadas con nota. 1 figura
+    (Fig. 40).
 12. **Polarización rotatoria. Teoría de M. Mallard** — impresas 275-306
     (≈32 pp.). Pilas de Reusch, hipótesis de M. Quesneville, superficie de
     onda en una pila de láminas.
