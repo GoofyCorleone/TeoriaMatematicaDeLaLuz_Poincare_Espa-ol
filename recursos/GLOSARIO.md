@@ -169,6 +169,15 @@ nota en contrario.
 | M. X / MM. X et Y | M.~X / MM.~X y Y | tratamiento de época de los autores vivos en 1889 (M.~Sarrau, M.~Boussinesq, M.~Potier, M.~Gouy, MM.~Michelson y Morley); se escribe siempre con espacio irrompible `M.~` en LaTeX, nunca «el señor X» ni `M.\,X` |
 | Mac-Cullagh / Mac Cullagh | Mac-Cullagh | el original alterna las dos grafías; se fija la forma con guion |
 | fonction des forces | función de fuerzas | nunca «función de las fuerzas» |
+| dispersion normale / anomale | dispersión normal / anómala | Vol. II, cap. X, §136 |
+| raie / bande (obscure, noire) | raya / banda (oscura, negra) | rayas y bandas de absorción del espectro (Vol. II, cap. X, §136, §140) |
+| infra-rouge / ultra-violet | infrarrojo / ultravioleta | Vol. II, cap. X, §136 |
+| frottement | rozamiento | término $-\mathrm{R}_1\,d\xi_1/dt$ de Helmholtz (Vol. II, cap. X, §137) |
+| coefficient d'absorption | coeficiente de absorción | $k$, parte imaginaria de $\alpha$ (Vol. II, cap. X, §138) |
+| point double / boucle / point de rebroussement | punto doble / bucle / punto de retroceso | curva de $\alpha/p$ (Vol. II, cap. X, §141) |
+| élongation | elongación | desplazamiento de una molécula material (Vol. II, cap. X, §142) |
+| période propre | período propio | Vol. II, cap. X, §144 |
+| coefficient de self-induction / capacité | coeficiente de autoinducción / capacidad | de un excitador (Vol. II, cap. X, §145) |
 | au nº N / (N) / au § N | (§N) / en el §N | el original alterna «nº», «§» y el número entre paréntesis; se unifica siempre a «§N» |
 | 1°, 2°, 3° (enumeraciones) | 1.º, 2.º, 3.º | ordinal español, `1.\textsuperscript{o}` en LaTeX (también en `\item[...]` dentro de cajas); `^\circ` queda reservado a los ángulos en grados |
 

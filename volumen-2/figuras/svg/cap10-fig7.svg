@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="263" viewBox="20 20 1870 1070">
+  <rect x="20" y="20" width="1870" height="1070" fill="white"/>
+  <defs><path id="arco" d="M 862,490 A 233,233 0 0 1 1328,488"/></defs>
+  <path d="M 87,33 L 108,1040" fill="none" stroke="#14315D" stroke-width="7.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 47,1005 L 1865,985" fill="none" stroke="#14315D" stroke-width="7.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 651,493 L 1548,484" fill="none" stroke="#14315D" stroke-width="7.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 132,967 C 260,956 390,948 500,940 C 640,928 750,921 848,915 C 885,911 940,903 985,893 C 1020,884 1045,878 1072,870 C 1105,861 1125,854 1150,845 C 1185,830 1210,818 1235,800 C 1280,766 1315,728 1345,687 C 1380,630 1397,565 1397,488 A 302,300 0 0 0 793,492 C 793,570 815,635 848,690 C 885,748 930,795 985,832 C 1015,852 1045,860 1072,870 C 1110,884 1170,897 1230,903 C 1270,908 1310,912 1348,914 C 1500,921 1700,928 1865,936" fill="none" stroke="#9E1B32" stroke-width="7.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 793,500 L 793,995" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <path d="M 849,695 L 849,995" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <path d="M 985,835 L 985,1050" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <path d="M 1230,808 L 1230,1066" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <path d="M 1348,695 L 1348,990" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <path d="M 1400,500 L 1400,990" fill="none" stroke="#14315D" stroke-width="4.88" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="16.3,14.6"/>
+  <circle cx="793" cy="491" r="8.54" fill="#9E1B32"/>
+  <circle cx="1397" cy="488" r="8.54" fill="#9E1B32"/>
+  <circle cx="848" cy="690" r="8.54" fill="#9E1B32"/>
+  <circle cx="985" cy="832" r="8.54" fill="#9E1B32"/>
+  <circle cx="1345" cy="687" r="8.54" fill="#9E1B32"/>
+  <circle cx="1235" cy="800" r="8.54" fill="#9E1B32"/>
+  <circle cx="895" cy="910" r="8.54" fill="#9E1B32"/>
+  <text font-family="'CMU Serif','Georgia',serif" font-size="56.0" font-style="italic" fill="#14315D" text-anchor="middle"><textPath xlink:href="#arco" startOffset="50%">verde (absorbido)</textPath></text>
+  <text x="68" y="1048" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="756" y="540" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">E</text>
+  <text x="1422" y="535" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">D</text>
+  <text x="820" y="722" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">F</text>
+  <text x="1004" y="806" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">G</text>
+  <text x="1367" y="712" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <text x="1256" y="832" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">B</text>
+  <text x="904" y="947" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">A</text>
+  <text x="806" y="540" font-family="'CMU Serif','Georgia',serif" font-size="51.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(80 806 540)">azul</text>
+  <text x="894" y="728" font-family="'CMU Serif','Georgia',serif" font-size="47.3" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(46 894 728)">violeta</text>
+  <text x="1270" y="750" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-46 1270 750)">rojo</text>
+  <text x="1345" y="602" font-family="'CMU Serif','Georgia',serif" font-size="49.8" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-70 1345 602)">amarillo</text>
+  <text x="1042" y="858" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-16 1042 858)">infrarrojo</text>
+  <text x="1367" y="894" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(3 1367 894)">ultravioleta</text>
+  <text x="764" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">azul</text>
+  <text x="915" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">violeta</text>
+  <text x="1103" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">banda</text>
+  <text x="1103" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">oscura</text>
+  <text x="1275" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">rojo</text>
+  <text x="1442" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">amarillo</text>
+</svg>

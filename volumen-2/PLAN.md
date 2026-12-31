@@ -103,9 +103,10 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    verificado sobre la copia completa de Internet Archive (ver arriba);
    erratas del original de 1892 documentadas con nota. 3 figuras (Figs.
    29-31); la 30 corrige un rótulo.
-10. **Teoría de la dispersión de Helmholtz** — impresas 227-256 (≈30 pp.).
-    Hipótesis de Helmholtz, explicación de la existencia de las rayas
-    espectrales, relación absorción/emisión, teoría electromagnética.
+10. ✅ **Teoría de la dispersión de Helmholtz** — impresas 227-255 (PDF
+    239-267 de la copia completa). §§136-145. Traducido y verificado; erratas
+    del original de 1892 documentadas con nota, entre ellas la desigualdad de
+    la condición del bucle (§141). 8 figuras (Figs. 32-39); la 35 se corrigió.
 11. **Dispersión y absorción de la luz por los medios anisótropos** —
     impresas 257-274 (≈18 pp.). Leyes de M. Becquerel (tres leyes).
 12. **Polarización rotatoria. Teoría de M. Mallard** — impresas 275-306
@@ -155,6 +156,8 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
 - §§129 y 131: el original remite al §104 para la finura de las franjas, que
   se trata en el §105; se conserva sin nota.
 - §135: no se cotejó la cita de Fizeau (*Comptes rendus*, t. LII).
+- §141: se afirma sin prueba que el bucle es muy pequeño si ρ₁ no es muy
+  pequeño y H₁ supera notablemente a P₁; se conserva sin extensión.
 - §106: la remisión a la «Théorie de l'Élasticité», §50, no se pudo cotejar.
 - §105: no se comprobó la atribución de la fórmula a M. Gilbert.
 

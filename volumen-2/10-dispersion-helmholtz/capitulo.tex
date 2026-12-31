@@ -1,0 +1,1284 @@
+% ============================================================
+% Capítulo X (Volumen II) — Teoría de la dispersión de Helmholtz
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§136-145, páginas impresas 227-255 (PDF 239-267 de la
+% copia completa)
+% ============================================================
+\chapter{Teoría de la dispersión de Helmholtz}
+\chaptermark{Dispersión de Helmholtz}
+\label{cap:vol2-dispersion-helmholtz}
+
+\noindent\anclapar{136}\textbf{136.} En todo lo que precede hemos admitido
+implícitamente que el medio estudiado era homogéneo, y hemos escrito
+nuestras ecuaciones como si la velocidad de propagación $\mathrm{V}$ fuese
+independiente de la longitud de onda $\lambda$. Esto es verdad si la
+propagación se efectúa en el vacío, pero deja de ser exacto si la
+propagación se efectúa en un medio refringente. Limitándose al espectro
+visible, el índice de refracción $n$, o razón entre la velocidad en el vacío
+y la velocidad en el medio, puede representarse con bastante exactitud por
+la expresión
+\[
+n=\mathrm{A}+\frac{\mathrm{B}}{\lambda^2},
+\]
+siendo $\mathrm{A}$ y $\mathrm{B}$ constantes.
+
+Añadiendo un término $\dfrac{\mathrm{C}}{\lambda^4}$
+\[
+n=\mathrm{A}+\frac{\mathrm{B}}{\lambda^2}+\frac{\mathrm{C}}{\lambda^4},
+\]
+esta fórmula representa todavía bastante bien la variación del índice en el
+espectro ultravioleta.
+
+Pero para el espectro infrarrojo ninguna de estas fórmulas basta.
+
+Briot había sido conducido por previsiones teóricas a pensar que la
+expresión de $n$ debía contener un término en $\lambda^2$, $f\lambda^2$;
+pero, como las experiencias sobre el espectro visible no habían puesto en
+evidencia la existencia de ese término, se vio llevado a rechazar las ideas
+teóricas que habían sido su punto de partida. Por el contrario, para
+representar bien los fenómenos en el espectro infrarrojo, es necesario
+introducir ese término.
+
+La teoría debe además dar cuenta de otro fenómeno: cuando un rayo luminoso
+atraviesa un medio, se debilita en general, y la experiencia muestra que ese
+debilitamiento depende de la longitud de onda $\lambda$. El espectro está
+sembrado de bandas o de líneas oscuras, a menudo muy estrechas, que ocupan
+el lugar de las radiaciones más debilitadas.
+
+En fin, hay que explicar los fenómenos de dispersión anómala, que consisten
+en lo siguiente.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.5\textwidth]{figuras/pdf/cap10-fig1.pdf}
+\caption{Orden de los colores en el espectro a uno y otro lado de la banda
+oscura: en la dispersión normal (arriba) y en la dispersión anómala de la
+fucsina (abajo).}
+\label{fig:v2-10:1}
+\end{figure}
+
+Si un haz de luz blanca atraviesa un prisma hueco, formado por láminas de
+vidrio de caras paralelas y que contiene una disolución de fucsina, los
+rayos verdes son absorbidos y reemplazados en el espectro por una banda
+oscura. Si la dispersión fuese normal, al desplazarse en cierto sentido de un
+extremo al otro del espectro, se encontraría el rojo, el amarillo, la banda
+negra, el azul y el violeta (fig.~\ref{fig:v2-10:1}). En lugar de esto, se
+encuentra el azul, el violeta, la banda negra, el rojo y el amarillo. El
+índice de refracción no crece, pues, constantemente con $\dfrac{1}{\lambda}$:
+crece del rojo al amarillo, luego decrece y finalmente crece del azul al
+violeta: la curva que representa $n$ en función de $\lambda$ presenta un
+máximo y un mínimo.
+
+Esta dispersión anómala,\footnote{El original dice «cette disposition anomale»;
+es una errata evidente por «dispersion».~(N.~del T.)} que ha sido observada también en otros cuerpos,
+parece íntimamente ligada a la absorción.
+
+\section{Hipótesis de Helmholtz}
+
+\noindent\anclapar{137}\textbf{137. Hipótesis de Helmholtz.} — Helmholtz,
+observando que no hay dispersión en el vacío, atribuye estos fenómenos a la
+acción de las moléculas materiales sobre las moléculas de éter; procura tener
+en cuenta en las ecuaciones del movimiento esta acción al mismo tiempo que
+las acciones mutuas de las moléculas de éter.
+
+Sean $\rho$ la densidad del éter, $d\tau$ un elemento de volumen de ese éter,
+$\xi,\eta,\zeta$ las componentes del desplazamiento,
+$(\mathrm{X},\mathrm{Y},\mathrm{Z})$ las proyecciones sobre los ejes de la
+resultante de todas las fuerzas que actúan sobre el elemento $d\tau$
+(referidas a la unidad de volumen). Las ecuaciones del movimiento serán:
+\begin{equation}
+\left\{\begin{aligned}
+\rho\,\frac{d^2\xi}{dt^2}&=\mathrm{X}\\
+\rho\,\frac{d^2\eta}{dt^2}&=\mathrm{Y}\\
+\rho\,\frac{d^2\zeta}{dt^2}&=\mathrm{Z}
+\end{aligned}\right.\tag{1}\label{eq:v2-10:1}
+\end{equation}
+
+Las fuerzas que actúan sobre la molécula de éter son de dos clases:
+1.\textsuperscript{o} las fuerzas que provienen de las otras moléculas de
+éter: sea $\mathrm{X}_1$ la proyección de su resultante sobre el eje de las
+$x$; 2.\textsuperscript{o} las fuerzas que provienen de las moléculas
+materiales: sea $\mathrm{X}_2$ la proyección de su resultante. Tendremos:
+\[
+\mathrm{X}=\mathrm{X}_1+\mathrm{X}_2.
+\]
+
+$\mathrm{X}_1$ se calculará como en el caso de un medio no dispersivo
+(§\hyperlink{par.11}{11}).\footnote{El original remite aquí al §12; la
+expresión de $\mathrm{X}_1$ se encuentra en el §11.~(N.~del T.)}
+\[
+\mathrm{X}_1=\mu\left(\Delta\xi-\frac{d\theta}{dx}\right).
+\]
+
+Para hallar $\mathrm{X}_2$, consideremos una molécula material, de coordenadas
+$(x_1,y_1,z_1)$, y una molécula de éter, $(x,y,z)$; después del
+desplazamiento, estas coordenadas se convierten en
+\[
+x_1+\xi_1,\ y_1+\eta_1,\ z_1+\zeta_1
+\qquad\text{y}\qquad
+x+\xi,\ y+\eta,\ z+\zeta.
+\]
+
+Supuesta la atracción entre estas dos moléculas proporcional a cierta función
+de su distancia $r$, $f(r)$, su proyección sobre el eje de las $x$ será:
+\[
+\mathrm{A}=f(r)\,\frac{x-x_1}{r}=\varphi\left[(x-x_1),(y-y_1),(z-z_1)\right],
+\]
+puesto que $r$ es una función de las diferencias $(x-x_1)$, etc.
+
+Cuando las moléculas se han desplazado, la distancia $r$ y la fuerza
+$\mathrm{A}$ habrán variado, y
+\[
+\delta\mathrm{A}=\frac{d\varphi}{dx}(\xi-\xi_1)+\frac{d\varphi}{dy}(\eta-\eta_1)
++\frac{d\varphi}{dz}(\zeta-\zeta_1).
+\]
+De donde
+\[
+\mathrm{X}_2=\Sigma(\mathrm{A}+\delta\mathrm{A})=\Sigma\mathrm{A}+\Sigma\delta\mathrm{A}.
+\]
+
+En el estado de equilibrio, todas las fuerzas deben tener una resultante nula:
+luego $\Sigma\mathrm{A}=0$. Queda:
+\[
+\mathrm{X}_2=\Sigma\delta\mathrm{A}.
+\]
+
+Esto muestra que $\mathrm{X}_2$ debe ser una función lineal de las diferencias
+$\xi-\xi_1\ldots$, etc. En efecto, las moléculas materiales que actúan de manera
+sensible sobre la molécula de éter considerada están muy próximas a ella, y sus
+desplazamientos $\xi_1,\eta_1,\zeta_1$ pueden considerarse iguales entre sí; las
+diferencias salen entonces fuera del signo $\Sigma$ y, llamando $a$, $b$, $c$ a
+las sumas $\Sigma\dfrac{d\varphi}{dx}$, $\Sigma\dfrac{d\varphi}{dy}$,
+$\Sigma\dfrac{d\varphi}{dz}$, se tiene
+\[
+\mathrm{X}_2=a(\xi-\xi_1)+b(\eta-\eta_1)+c(\zeta-\zeta_1).
+\]
+
+Si suponemos por el momento que el medio es isótropo, nada distingue una
+dirección de otra, $\mathrm{X}_2$ no debe cambiar cuando se cambia de signo a
+la vez $\eta$ y $\eta_1$, o $\zeta$ y $\zeta_1$: luego $b=c=0$, y:
+\[
+\mathrm{X}_2=a(\xi-\xi_1);
+\]
+del mismo modo
+\[
+\begin{aligned}
+\mathrm{Y}_2&=a'(\eta-\eta_1)\\
+\mathrm{Z}_2&=a''(\zeta-\zeta_1).
+\end{aligned}
+\]
+
+Como tampoco distingue nada a los ejes de coordenadas entre sí,
+\[
+a=a'=a''.
+\]
+
+Helmholtz hace
+\begin{equation}
+\left\{\begin{aligned}
+\mathrm{X}_2&=-\mathrm{P}_1(\xi-\xi_1)\\
+\mathrm{Y}_2&=-\mathrm{P}_1(\eta-\eta_1)\\
+\mathrm{Z}_2&=-\mathrm{P}_1(\zeta-\zeta_1)
+\end{aligned}\right.\tag{2}\label{eq:v2-10:2}
+\end{equation}
+y las ecuaciones del movimiento de las moléculas de éter toman la forma
+\begin{equation}
+\left\{\begin{aligned}
+\rho\,\frac{d^2\xi}{dt^2}&=\mu\left(\Delta\xi-\frac{d\theta}{dx}\right)-\mathrm{P}_1(\xi-\xi_1)\\
+\rho\,\frac{d^2\eta}{dt^2}&=\mu\left(\Delta\eta-\frac{d\theta}{dy}\right)-\mathrm{P}_1(\eta-\eta_1)\\
+\rho\,\frac{d^2\zeta}{dt^2}&=\mu\left(\Delta\zeta-\frac{d\theta}{dz}\right)-\mathrm{P}_1(\zeta-\zeta_1).
+\end{aligned}\right.\tag{3}\label{eq:v2-10:3}
+\end{equation}
+
+Introduce de este modo tres nuevas incógnitas, $\xi_1,\eta_1,\zeta_1$; para
+determinarlas hay que hallar otras tres ecuaciones, que serán las que
+representan el movimiento de las moléculas materiales.
+
+Sea $\rho_1$ la densidad de la materia:
+\[
+\rho_1\,\frac{d^2\xi_1}{dt^2}=\mathrm{X}'
+\]
+$\mathrm{X}'$ se compone de dos términos: un término que proviene de la acción
+de las moléculas de éter sobre las moléculas materiales. En virtud del
+principio de la acción y la reacción, este término es igual a
+$-\mathrm{X}_2$\footnote{El original dice «égal à $\mathrm{X}_2$»; falta el
+signo menos, que sí figura en la fórmula siguiente.~(N.~del T.)} y otro término
+$\mathrm{X}_3$ que representa las acciones de las moléculas materiales unas
+sobre otras.
+\[
+\mathrm{X}'=-\mathrm{X}_2+\mathrm{X}_3.
+\]
+
+Helmholtz hace el cálculo como si, entre las moléculas materiales, unas
+participaran en el movimiento del éter y las otras permanecieran sensiblemente
+inmóviles. Las primeras actuarían solas sobre el éter, no se ve bien por qué.
+Las moléculas inmóviles, por el contrario, ejercerían dos clases de acción:
+
+1.\textsuperscript{o} Una especie de atracción sobre las moléculas móviles,
+que tiende a devolverlas a su posición de equilibrio. Esta acción es análoga a
+la de las moléculas materiales sobre las moléculas de éter que hemos estudiado
+hace un momento. Hemos hallado como expresión de esta última
+$\mathrm{X}_2=-\mathrm{P}_1(\xi-\xi_1)$.
+
+Por las mismas consideraciones encontraríamos aquí expresiones de la forma
+$-\mathrm{H}_1\xi_1$, $-\mathrm{H}_1\eta_1$, $-\mathrm{H}_1\zeta_1$, puesto
+que el desplazamiento de una de las moléculas es nulo.
+
+2.\textsuperscript{o} Las moléculas inmóviles ejercerían sobre las moléculas
+móviles una especie de rozamiento proporcional a su velocidad,
+$-\mathrm{R}_1\dfrac{d\xi_1}{dt}$, etc. Luego
+\[
+\mathrm{X}_3=-\mathrm{H}_1\xi_1-\mathrm{R}_1\frac{d\xi_1}{dt}.
+\]
+
+Las ecuaciones se convierten en
+\begin{equation}
+\left\{\begin{aligned}
+\rho_1\,\frac{d^2\xi_1}{dt^2}&=\mathrm{P}_1(\xi-\xi_1)-\mathrm{H}_1\xi_1-\mathrm{R}_1\frac{d\xi_1}{dt}\\
+\rho_1\,\frac{d^2\eta_1}{dt^2}&=\mathrm{P}_1(\eta-\eta_1)-\mathrm{H}_1\eta_1-\mathrm{R}_1\frac{d\eta_1}{dt}\\
+\rho_1\,\frac{d^2\zeta_1}{dt^2}&=\mathrm{P}_1(\zeta-\zeta_1)-\mathrm{H}_1\zeta_1-\mathrm{R}_1\frac{d\zeta_1}{dt}.
+\end{aligned}\right.\tag{4}\label{eq:v2-10:4}
+\end{equation}
+
+Los sistemas (\hyperref[eq:v2-10:3]{3}) y (\hyperref[eq:v2-10:4]{4}) forman
+así seis ecuaciones que definen $\xi,\eta,\zeta,\xi_1,\eta_1,\zeta_1$. Lo que
+designamos por $\rho_1$ no es, pues, la densidad de la materia total, sino la
+de la materia \emph{móvil} solamente.
+
+¿Será todavía transversal el movimiento? Para que así sea, sabemos que se
+requiere que
+\begin{gather*}
+0=\theta=\frac{d\xi}{dx}+\frac{d\eta}{dy}+\frac{d\zeta}{dz}\\
+0=\theta_1=\frac{d\xi_1}{dx}+\frac{d\eta_1}{dy}+\frac{d\zeta_1}{dz}.
+\end{gather*}
+
+Derivemos la primera de las ecuaciones (\hyperref[eq:v2-10:3]{3}) con respecto
+a $x$, la segunda con respecto a $y$, la tercera con respecto a $z$, sumemos y
+operemos del mismo modo sobre el sistema (\hyperref[eq:v2-10:4]{4}). La suma de
+las derivadas de $\Delta\xi,\Delta\eta,\Delta\zeta$ es $\Delta\theta$, y la de
+las derivadas de $\dfrac{d\theta}{dx},\dfrac{d\theta}{dy},\dfrac{d\theta}{dz}$ es
+también $\Delta\theta$, de modo que el término en $\mu$ desaparece.
+Encontraremos:\footnote{En la segunda de las ecuaciones
+(\hyperref[eq:v2-10:5]{5}) el original imprime $\rho$ por $\rho_1$ y
+$\mathrm{P}_1(\theta_1-\theta)$ por $\mathrm{P}_1(\theta-\theta_1)$, como
+resulta del sistema (\hyperref[eq:v2-10:4]{4}).~(N.~del T.)}
+\begin{equation}
+\left\{\begin{aligned}
+\rho\,\frac{d^2\theta}{dt^2}&=\mu(\Delta\theta-\Delta\theta)+\mathrm{P}_1(\theta_1-\theta)=\mathrm{P}_1(\theta_1-\theta)\\
+\rho_1\,\frac{d^2\theta_1}{dt^2}&=\mathrm{P}_1(\theta-\theta_1)-\mathrm{H}_1\theta_1-\mathrm{R}_1\frac{d\theta_1}{dt}.
+\end{aligned}\right.\tag{5}\label{eq:v2-10:5}
+\end{equation}
+
+Estas relaciones muestran que, si en el origen de los tiempos
+\[
+\theta,\qquad\theta_1,\qquad\frac{d\theta}{dt},\qquad\frac{d\theta_1}{dt}
+\]
+son nulos, lo mismo ocurre con todas sus derivadas con respecto al tiempo; pues
+las ecuaciones (\hyperref[eq:v2-10:5]{5}) expresan las derivadas segundas como
+funciones lineales y homogéneas de estas cuatro cantidades y, derivándolas
+sucesivamente, cada derivada de orden superior se expresa del mismo modo por las
+precedentes: luego $\theta$ y $\theta_1$ son idénticamente nulos.
+
+Por consiguiente, si se parte del reposo, $\theta$ y $\theta_1$ son siempre
+nulos.
+
+Lo mismo ocurrirá todavía si el movimiento es periódico.
+
+Hagamos, en efecto:
+\[
+\begin{aligned}
+\theta&=\mathrm{A}e^{\sqrt{-1}\,pt}\\
+\theta_1&=\mathrm{A}_1e^{\sqrt{-1}\,pt},
+\end{aligned}
+\]
+no dependiendo $\mathrm{A}$ y $\mathrm{A}_1$ sino de $(x,y,z)$.
+
+Ya hemos visto que, si la parte real de esta expresión satisface a ecuaciones
+de la forma de las ecuaciones (\hyperref[eq:v2-10:3]{3}) y
+(\hyperref[eq:v2-10:4]{4}), la expresión entera satisface igualmente a ellas.
+
+Tendremos:
+\[
+\begin{aligned}
+\frac{d^2\theta}{dt^2}&=-p^2\theta\\
+\frac{d^2\theta_1}{dt^2}&=-p^2\theta_1\\
+\frac{d\theta_1}{dt}&=\sqrt{-1}\,p\theta_1.
+\end{aligned}
+\]
+
+Sustituyamos en las ecuaciones (\hyperref[eq:v2-10:5]{5})\footnote{El original
+imprime $p_2$ por $p^2$ en la segunda ecuación.~(N.~del T.)}
+\[
+\begin{aligned}
+-\rho p^2\theta&=\mathrm{P}_1(\theta_1-\theta)\\
+-\rho_1p^2\theta_1&=\mathrm{P}_1(\theta-\theta_1)-\mathrm{H}_1\theta_1-\mathrm{R}_1\sqrt{-1}\,p\theta_1.
+\end{aligned}
+\]
+En la segunda ecuación, como el coeficiente de $\sqrt{-1}$ debe ser nulo,
+$\theta_1=0$; ella misma da entonces $\theta=0$.\footnote{El original dice «la
+première donne alors $\theta=0$»; pero, para $\theta_1=0$, la primera ecuación se
+reduce a $(\rho p^2-\mathrm{P}_1)\theta=0$ y no basta si $\rho p^2=\mathrm{P}_1$,
+mientras que la segunda da $\mathrm{P}_1\theta=0$ en todos los
+casos.~(N.~del T.)} En efecto, aunque $\mathrm{A}$ y $\mathrm{A}_1$ sean
+complejos, la primera ecuación da
+\[
+\theta_1=\left(1-\frac{\rho p^2}{\mathrm{P}_1}\right)\theta,
+\]
+de modo que la razón de $\theta_1$ a $\theta$ es real. Si $\theta$ no fuera nulo,
+se podría dividir por $\theta$ la segunda ecuación, y todos sus términos serían
+reales salvo $-\sqrt{-1}\,p\mathrm{R}_1\dfrac{\theta_1}{\theta}$; este debería,
+pues, anularse, lo que exigiría $\theta_1=0$ y reduciría la ecuación a
+$\mathrm{P}_1\theta=0$, contra la hipótesis.
+
+Por consiguiente, si el movimiento es periódico, es transversal.
+
+\section{Caso particular de las ondas planas}
+
+\noindent\anclapar{138}\textbf{138. Caso particular de las ondas planas.} —
+Supongamos en particular que:\footnote{El original imprime $\xi_1=f(z,t)$, con
+la misma función que para $\xi$; escribimos $f_1$, pues los dos desplazamientos son
+en general distintos.~(N.~del T.)}
+\[
+\begin{aligned}
+\xi&=f(z,t)\\
+\eta&=\zeta=0\\
+\xi_1&=f_1(z,t)\\
+\eta_1&=\zeta_1=0,
+\end{aligned}
+\]
+es decir, que el desplazamiento sea paralelo a $\mathrm{O}x$ y no dependa sino
+de $z$ y de $t$;\footnote{El original dice «que de $z$ et de $f$»; es una errata
+evidente por $t$.~(N.~del T.)} tendremos una onda plana paralela al plano de
+las $xy$. Siendo el movimiento transversal, $\theta=\theta_1=0$, lo que se
+reduce aquí a:
+\[
+\frac{d\xi}{dx}=0\qquad\frac{d\xi_1}{dx}=0.
+\]
+
+Las dos últimas ecuaciones de cada uno de los sistemas
+(\hyperref[eq:v2-10:3]{3}) y (\hyperref[eq:v2-10:4]{4}) quedan satisfechas por
+sí mismas; queda solamente:
+\begin{equation}
+\left\{\begin{aligned}
+\rho\,\frac{d^2\xi}{dt^2}&=\mu\,\frac{d^2\xi}{dz^2}+\mathrm{P}_1(\xi_1-\xi)\\
+\rho_1\,\frac{d^2\xi_1}{dt^2}&=\mathrm{P}_1(\xi-\xi_1)-\mathrm{H}_1\xi_1-\mathrm{R}_1\frac{d\xi_1}{dt}
+\end{aligned}\right.\tag{6}\label{eq:v2-10:6}
+\end{equation}
+sistema de dos ecuaciones con dos incógnitas.
+
+Vamos a estudiar en particular las ondas planas periódicas; buscaremos, pues,
+satisfacer estas ecuaciones haciendo:
+\[
+\begin{aligned}
+\xi&=\mathrm{A}e^{\sqrt{-1}(\alpha z-pt)}\\
+\xi_1&=\mathrm{A}_1e^{\sqrt{-1}(\alpha z-pt)}.
+\end{aligned}
+\]
+Entonces\footnote{En la tercera de estas relaciones el original imprime
+$d^2\xi/dt^2$ por $d^2\xi_1/dt^2$.~(N.~del T.)}
+\[
+\begin{aligned}
+\frac{d\xi_1}{dt}&=-\sqrt{-1}\,p\xi_1&\qquad\frac{d^2\xi}{dt^2}&=-p^2\xi\\
+\frac{d^2\xi_1}{dt^2}&=-p^2\xi_1&\frac{d^2\xi}{dz^2}&=-\alpha^2\xi
+\end{aligned}
+\]
+
+Sustituyamos en las ecuaciones (\hyperref[eq:v2-10:6]{6})
+\[
+\begin{aligned}
+-\rho p^2\xi&=-\mu\alpha^2\xi+\mathrm{P}_1(\xi_1-\xi)\\
+-\rho_1p^2\xi_1&=\mathrm{P}_1(\xi-\xi_1)-\mathrm{H}_1\xi_1+\mathrm{R}_1\sqrt{-1}\,p\xi_1
+\end{aligned}
+\]
+o bien:
+\[
+\begin{aligned}
+(-\rho p^2+\mu\alpha^2+\mathrm{P}_1)\,\xi&=\mathrm{P}_1\xi_1\\
+(-\rho_1p^2+\mathrm{P}_1+\mathrm{H}_1-\sqrt{-1}\,p\mathrm{R}_1)\,\xi_1&=\mathrm{P}_1\xi.
+\end{aligned}
+\]
+
+Hagamos, para abreviar,
+\[
+\rho_1p^2-\mathrm{P}_1-\mathrm{H}_1+\sqrt{-1}\,p\mathrm{R}_1=h.
+\]
+
+La segunda ecuación se convierte en
+\[
+-h\xi_1=\mathrm{P}_1\xi.
+\]
+
+Multipliquemos en cruz las dos ecuaciones; $\xi$ y $\xi_1$ se eliminan y
+queda:
+\begin{equation}
+\rho p^2-\mu\alpha^2-\mathrm{P}_1=\frac{\mathrm{P}_1^2}{h}\tag{7}\label{eq:v2-10:7}
+\end{equation}
+
+$\alpha$ será en general una cantidad compleja. Hagamos
+\[
+\begin{gathered}
+\alpha=\alpha'+\sqrt{-1}\,k\\
+\xi=\mathrm{A}e^{-kz+\sqrt{-1}\,\alpha'z-\sqrt{-1}\,pt}
+\end{gathered}
+\]
+y la parte real de $\xi$ es:\footnote{El original imprime
+$\cos(\alpha z'-pt)$; es una errata por $\cos(\alpha'z-pt)$.~(N.~del T.)}
+\[
+\xi=\mathrm{A}e^{-kz}\cos(\alpha'z-pt).
+\]
+
+$\xi$ está, pues, representado por una función periódica de $t$ y de $z$,
+multiplicada por una exponencial de exponente negativo proporcional a $z$; pues, si se igualan las
+partes imaginarias de los dos miembros de la ecuación
+(\hyperref[eq:v2-10:7]{7}), y se designa por $|h|$ el módulo de $h$, se encuentra
+\[
+2\mu\alpha'k=\frac{\mathrm{P}_1^2\,p\mathrm{R}_1}{|h|^2},
+\]
+cantidad positiva: $k$ es positivo al mismo tiempo que $\alpha'$, es decir, cuando
+la onda se propaga hacia las $z$ positivas. La
+vibración es, por consiguiente, una vibración pendular cuya amplitud decrece
+según una ley exponencial a medida que $z$ crece: hay, pues, absorción. $k$
+será el coeficiente de absorción. Llamando $\tau$ el período de la vibración,
+tenemos:
+\[
+p=\frac{2\pi}{\tau}
+\]
+si $\lambda'$ es la longitud de onda en el medio considerado
+\[
+\alpha'=\frac{2\pi}{\lambda'}
+\]
+
+Siendo $\mathrm{V}$ la velocidad de la luz en el vacío y $n$ el índice de
+refracción del medio, la velocidad de la luz en ese medio será:
+\[
+\frac{\lambda'}{\tau}=\frac{p}{\alpha'}=\frac{\mathrm{V}}{n},
+\]
+de donde\footnote{En la última igualdad el original imprime $\mathrm{R}$ por
+$k$.~(N.~del T.)}
+\[
+\begin{aligned}
+\alpha'&=\frac{np}{\mathrm{V}}\\
+\alpha&=\frac{np}{\mathrm{V}}+\sqrt{-1}\,k.
+\end{aligned}
+\]
+
+La parte real de $\alpha$ es proporcional al índice de refracción, y la parte
+imaginaria al coeficiente de absorción.
+
+\section[Orden de magnitud de los coeficientes]{Hipótesis de Helmholtz sobre el orden de magnitud de los coeficientes}
+
+\noindent\anclapar{139}\textbf{139. Hipótesis de Helmholtz sobre el orden de
+magnitud de los coeficientes.} — Para simplificar la discusión, Helmholtz toma
+como unidad de tiempo la duración de una vibración media (la de la raya D, por
+ejemplo), y como unidad de longitud la longitud de onda de esa vibración en el
+vacío.
+
+Gracias a esta elección, $\tau$ y $p$ son finitos, la unidad de velocidad es
+la velocidad de la luz en el vacío y:
+\[
+\alpha=np+\sqrt{-1}\,k.
+\]
+
+La teoría de Helmholtz se vincula al grupo de las teorías que suponen la
+vibración perpendicular al plano de polarización. La elasticidad $\mu$ es
+entonces una constante que en nuestro sistema de unidades es igual a 1.
+
+Además, Helmholtz supone que $\rho$ es finito, mientras que $\rho_1$,
+$\mathrm{H}_1$, $\mathrm{P}_1$ son infinitamente pequeños de primer orden, y
+$\mathrm{R}_1$ un infinitamente pequeño de orden superior, pero sin embargo muy
+grande respecto de $\mathrm{P}_1^2$.\footnote{El original imprime $\mathrm{R}$ sin
+subíndice, aquí y en la frase siguiente.~(N.~del T.)} $\mathrm{R}_1$ será, por ejemplo, un
+infinitamente pequeño de orden $\dfrac{3}{2}$.
+
+El valor de $\alpha$ está dado por la ecuación (\hyperref[eq:v2-10:7]{7}):
+\[
+\begin{gathered}
+\alpha^2=\rho p^2-\mathrm{P}_1-\frac{\mathrm{P}_1^2}{h}\\
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}-\frac{\mathrm{P}_1^2}{p^2h}
+\end{gathered}
+\]
+$\rho$ es finito. $\dfrac{\mathrm{P}_1}{p^2}$ es de primer orden como
+$\mathrm{P}_1$,\footnote{El original imprime aquí $\mathrm{P}$ sin
+subíndice.~(N.~del T.)} puesto que $p^2$ es finito.
+
+En el tercer término, la parte real de $h$ es de primer orden, la parte
+imaginaria de orden $\dfrac{3}{2}$. Hagamos:\footnote{El original imprime
+$\mathrm{H}_1+\mathrm{P}_1=-\rho_1p_0^2$; el signo menos es una errata, pues
+con él no resultaría la expresión de $h$ que sigue.~(N.~del T.)}
+\[
+\mathrm{H}_1+\mathrm{P}_1=\rho_1p_0^2
+\]
+$p_0^2$ será una cantidad finita puesto que $\mathrm{H}_1$, $\mathrm{P}_1$,
+$\rho_1$ son de primer orden.
+
+Entonces\footnote{El original imprime $-\sqrt{-1}\,p\mathrm{R}_1$; el signo
+correcto es $+$, según la definición de $h$ (§\hyperlink{par.138}{138}). El
+mismo cambio de signo se arrastra a las expresiones del
+§\hyperlink{par.141}{141}, donde también lo corregimos.~(N.~del T.)}
+\[
+h=\rho_1(p^2-p_0^2)+\sqrt{-1}\,p\mathrm{R}_1.
+\]
+
+Mientras $p^2$ no esté muy próximo a $p_0^2$,\footnote{El original escribe aquí,
+y en la frase siguiente, $p_0$ por $p_0^2$.~(N.~del T.)} la parte real será de
+primer orden: como $\mathrm{P}_1^2$ es de segundo orden, el término
+$\dfrac{\mathrm{P}_1^2}{p^2h}$ será de primer orden. Si, por el contrario,
+$p^2$ llega a estar muy próximo a $p_0^2$, $h$ pasa a ser de orden
+$\dfrac{3}{2}$ y $\dfrac{\mathrm{P}_1^2}{h}$ de orden $\dfrac{1}{2}$.
+
+\section{Explicación de la existencia de las rayas}
+
+\noindent\anclapar{140}\textbf{140. Explicación de la existencia de las
+rayas.} — Para discutir los valores de $\alpha$, vamos a construir la curva
+cuyos puntos tienen por coordenadas\footnote{En este párrafo el original
+escribe $\mathrm{K}$ mayúscula para el coeficiente de absorción
+$k$.~(N.~del T.)}
+\[
+x=n\qquad y=\frac{k}{p};
+\]
+la marcha de esta curva nos dará a conocer la manera en que $\alpha$ varía con
+$p$.
+
+Con este fin, construyamos primero la curva que representa
+\[
+\frac{\alpha^2}{p^2}=n^2-\frac{k^2}{p^2}+\frac{2\sqrt{-1}\,nk}{p}.
+\]
+
+La hipótesis más sencilla que podemos hacer es que $p_0$ no está comprendido en
+el espectro observable.
+
+En estas condiciones, $\rho_1(p^2-p_0^2)$ es de primer orden. — La parte real
+de $h$\footnote{El original dice aquí $\alpha^2/p^2$; pero la parte real de esta
+cantidad es finita, como $\rho$, y es la de $h$ la que es de primer orden, según
+se repite en el §\hyperlink{par.141}{141}.~(N.~del T.)} es de primer orden y la
+parte imaginaria, que es de orden $\dfrac{3}{2}$, es despreciable. Se tiene, en
+efecto,
+\[
+\frac{\mathrm{P}_1^2}{p^2h}=\frac{\mathrm{P}_1^2}{p^2}\,
+\frac{\rho_1(p^2-p_0^2)-\sqrt{-1}\,p\mathrm{R}_1}
+{\rho_1^2(p^2-p_0^2)^2+p^2\mathrm{R}_1^2};
+\]
+el numerador $\mathrm{P}_1^2$ y el denominador $\rho_1^2(p^2-p_0^2)^2$ son ambos de
+segundo orden, y el término $p^2\mathrm{R}_1^2$, de tercero, desaparece ante este
+último: la parte real de la expresión es, pues, de primer orden, y su parte
+imaginaria, de orden $\dfrac{3}{2}$. Queda:
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}-\frac{\mathrm{P}_1^2}{p^2\rho_1(p^2-p_0^2)}.
+\]
+
+El segundo miembro es siempre positivo, puesto que $\rho$ es el único término
+finito y es esencialmente positivo; luego $\dfrac{\alpha}{p}$ es siempre real y
+se reduce a $n$: no hay absorción sensible.
+
+Este segundo miembro es una función racional de $p^2$ y puede descomponerse en
+elementos simples:
+\[
+\begin{gathered}
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{A}}{p^2}-\frac{\mathrm{B}}{p^2-p_0^2}\\
+\frac{\mathrm{A}}{p^2}+\frac{\mathrm{B}}{p^2-p_0^2}
+=\frac{\mathrm{P}_1}{p^2}+\frac{\mathrm{P}_1^2}{p^2\rho_1(p^2-p_0^2)},
+\end{gathered}
+\]
+y se tiene, por otra parte,
+\[
+\frac{1}{p^2(p^2-p_0^2)}=\frac{1}{p_0^2}\left(\frac{1}{p^2-p_0^2}-\frac{1}{p^2}\right),
+\]
+de donde
+\[
+\begin{gathered}
+\mathrm{A}=\mathrm{P}_1-\frac{\mathrm{P}_1^2}{\rho_1p_0^2}
+=\mathrm{P}_1-\frac{\mathrm{P}_1^2}{\mathrm{H}_1+\mathrm{P}_1}
+=\frac{\mathrm{P}_1\mathrm{H}_1}{\mathrm{H}_1+\mathrm{P}_1}\\
+\mathrm{B}=\frac{\mathrm{P}_1^2}{\rho_1p_0^2}=\frac{\mathrm{P}_1^2}{\mathrm{H}_1+\mathrm{P}_1}
+\end{gathered}
+\]
+
+Estos dos coeficientes $\mathrm{A}$ y $\mathrm{B}$ son esencialmente
+positivos; resulta de ello que $n^2$ va constantemente creciendo cuando $p^2$
+crece, puesto que su derivada
+\[
+\frac{d\,n^2}{d\,p^2}=\frac{\mathrm{A}}{p^4}+\frac{\mathrm{B}}{(p^2-p_0^2)^2}
+\]
+es la suma de dos términos positivos; los rayos cuya longitud de onda es más corta serán los más
+refrangibles.
+
+Supongamos en particular $\mathrm{H}_1=0$; entonces $\mathrm{A}=0$ y:
+\[
+n^2=\rho-\frac{\mathrm{P}_1}{p^2-p_0^2}.
+\]
+
+Si $p_0$ corresponde a una radiación situada fuera del espectro observable,
+más acá del infrarrojo, $p$ es mayor que $p_0$ en todo el espectro y $n^2$ podrá
+desarrollarse según las potencias crecientes de $\dfrac{1}{p^2}$,
+\[
+n^2=\rho-\mathrm{P}_1\left(\frac{1}{p^2}+\frac{p_0^2}{p^4}+\frac{p_0^4}{p^6}+\cdots\right),
+\]
+es decir, puesto que $p$ es inversamente proporcional a $\lambda$, según las
+potencias crecientes de $\lambda^2$, lo que no puede concordar con las
+experiencias. Si $p_0$ corresponde a una radiación situada más allá del
+ultravioleta, $p$ es menor que $p_0$ y $n^2$ se desarrollará según las potencias de
+$p^2$ o de $\dfrac{1}{\lambda^2}$,
+\[
+n^2=\rho+\mathrm{P}_1\left(\frac{1}{p_0^2}+\frac{p^2}{p_0^4}+\frac{p^4}{p_0^6}+\cdots\right),
+\]
+lo que es conforme a las observaciones.
+
+En el infrarrojo, la expresión de Cauchy desarrollada según las potencias
+crecientes de $\dfrac{1}{\lambda^2}$ ya no es suficiente: hay que añadir el
+término de Briot en $\lambda^2$; basta aquí con suponer $\mathrm{H}_1\neq 0$ o
+$\mathrm{A}\neq 0$, pues el término $-\dfrac{\mathrm{A}}{p^2}$ es proporcional a
+$\lambda^2$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.75\textwidth]{figuras/pdf/cap10-fig2.pdf}
+\caption{La curva en el caso en que $p_0$ queda fuera del espectro observable:
+dispersión normal.}
+\label{fig:v2-10:2}
+\end{figure}
+
+Según la hipótesis que hemos hecho sobre $p_0$, siendo despreciable la cantidad
+imaginaria $\sqrt{-1}\,k$, la curva que representa $\dfrac{\alpha^2}{p^2}$
+difiere poco del eje $\mathrm{O}x$ de las cantidades reales
+(fig.~\ref{fig:v2-10:2}). Obtenemos un espectro de dispersión normal.
+
+\noindent\anclapar{141}\textbf{141.} Supongamos ahora que $p_0$ corresponda a
+una radiación que forma parte del espectro observable.
+
+Hay que distinguir dos casos:
+
+1.\textsuperscript{o} Consideramos puntos para los cuales $p$ es notablemente
+diferente de $p_0$: hacemos variar $p$, por una parte, desde el valor que toma
+en el extremo del infrarrojo hasta $p_0-\varepsilon$; por otra parte, desde
+$p_0+\varepsilon$ hasta el valor correspondiente al extremo del ultravioleta.
+
+En estas condiciones, $p^2-p_0^2$ nunca se anula. La parte real de $h$ es de
+primer orden; la parte imaginaria, que es de orden $3/2$, es despreciable;
+recaemos en las fórmulas precedentes.
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{A}}{p^2}-\frac{\mathrm{B}}{p^2-p_0^2}
+\]
+
+$\dfrac{\alpha^2}{p^2}$ es real y la curva se aparta poco de $\mathrm{O}x$. —
+Si $p$ varía de 0 a $+\infty$, $\dfrac{\alpha^2}{p^2}$ parte de $-\infty$,
+crece hasta $+\infty$, valor que alcanza para $p=p_0$, salta bruscamente de
+$+\infty$ a $-\infty$ cuando $p$ atraviesa el valor $p_0$ y crece luego de
+$-\infty$ a $\rho$, valor alcanzado para $p=+\infty$. Es, en efecto, el término
+$-\dfrac{\mathrm{A}}{p^2}$ el que se hace infinito y negativo para $p=0$, y el
+término $-\dfrac{\mathrm{B}}{p^2-p_0^2}$ el que pasa de $+\infty$ a $-\infty$ para
+$p=p_0$; en el caso particular en que $\mathrm{H}_1$, y por consiguiente
+$\mathrm{A}$, fuesen nulos, el valor inicial ya no sería $-\infty$, sino
+$\rho+\dfrac{\mathrm{P}_1}{p_0^2}$, sin que nada cambiara en la vecindad de $p_0$.
+
+En los dos intervalos\footnote{El original imprime $-\infty<p$ en la primera
+desigualdad; pero $p$ es positivo y varía, como se acaba de decir, de 0 a
+$+\infty$.~(N.~del T.)}
+\[
+\begin{gathered}
+0<p<p_0-\varepsilon\\
+p_0+\varepsilon<p<+\infty
+\end{gathered}
+\]
+la curva difiere poco del eje $\mathrm{O}x$ de las cantidades reales. Pero,
+cuando $\varepsilon$ es muy pequeño, los dos segmentos invadirán en general el
+uno al otro: dicho de otro modo, los dos arcos de curva se cruzarán
+(fig.~\ref{fig:v2-10:3}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.7\textwidth]{figuras/pdf/cap10-fig3.pdf}
+\caption{Los dos arcos de la curva, a uno y otro lado de $p_0$, se cruzan.}
+\label{fig:v2-10:3}
+\end{figure}
+
+2.\textsuperscript{o} Consideramos valores de $p$ comprendidos entre
+$p_0-\varepsilon$ y $p_0+\varepsilon$; $p^2-p_0^2$ es entonces un
+infinitamente pequeño de orden $\dfrac{1}{2}$: la parte real de $h$, producto de
+$\rho_1$, que es de primer orden, por $p^2-p_0^2$, y la parte imaginaria, que es
+del orden de $\mathrm{R}_1$, son entonces las dos de orden $3/2$.\footnote{En las expresiones que
+siguen, el original pone $-\sqrt{-1}$ donde corresponde $+\sqrt{-1}$ (véase la
+nota del §\hyperlink{par.139}{139}), y en la segunda fórmula y en las de
+$\mathrm{M}$ y $\mathrm{M}'$ imprime $\rho$ por $\rho_1$. En la primera, los
+factores $p_0^2$ y $p_0$ del tercer término provienen ya de la sustitución que se
+indica a continuación.~(N.~del T.)}
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}
+-\frac{\mathrm{P}_1^2}{p_0^2\left[\rho_1(p^2-p_0^2)+\sqrt{-1}\,p_0\mathrm{R}_1\right]}.
+\]
+
+Podemos tomar como valor aproximado de $\dfrac{\alpha^2}{p^2}$ el segundo
+miembro en el que habremos reemplazado $p^2$ por $p_0^2$; el error así cometido
+será muy pequeño, puesto que $p$ difiere muy poco de $p_0$, y
+escribiremos:\footnote{La sustitución de $p^2$ por $p_0^2$ se hace en los
+factores que varían poco, no en la diferencia $p^2-p_0^2$ del
+denominador.~(N.~del T.)}
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p_0^2}
+-\frac{\mathrm{P}_1^2}{p_0^2\left[\rho_1(p^2-p_0^2)+\sqrt{-1}\,p_0\mathrm{R}_1\right]}.
+\]
+
+Los dos primeros términos son constantes; solo el tercero depende de $p$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figuras/pdf/cap10-fig4.pdf}
+\caption{Construcción de los puntos $\mathrm{M}$ y $\mathrm{M}'$, y
+circunferencias descritas por los puntos $\mathrm{M}'$ y
+$\mathrm{A}-\mathrm{M}'$.}
+\label{fig:v2-10:4}
+\end{figure}
+
+Construyamos el punto $\mathrm{M}$ que representa la cantidad compleja:
+\[
+\mathrm{M}=p_0^2\left[\rho_1(p^2-p_0^2)+\sqrt{-1}\,p_0\mathrm{R}_1\right].
+\]
+
+La parte imaginaria es constante y la parte real creciente con $p$: el punto
+$\mathrm{M}$ describirá, pues, de izquierda a derecha una paralela al eje de
+las cantidades reales (fig.~\ref{fig:v2-10:4}).
+
+Construyamos ahora el punto $\mathrm{M}'$ que representa la cantidad:
+\[
+\mathrm{M}'=\frac{\mathrm{P}_1^2}{p_0^2\left[\rho_1(p^2-p_0^2)+\sqrt{-1}\,p_0\mathrm{R}_1\right]}.
+\]
+
+Para obtenerlo, hay que construir, al otro lado de $\mathrm{O}x$, un ángulo
+$x\mathrm{OM}'$ igual al ángulo $x\mathrm{OM}$,\footnote{El original dice
+«igual al ángulo $y\mathrm{OM}$»; el argumento de $\mathrm{M}'$ es el opuesto
+del de $\mathrm{M}$, de modo que debe leerse $x\mathrm{OM}$. La figura original
+sigue el texto impreso y dibuja el lugar de $\mathrm{M}'$ como una circunferencia
+centrada en $\mathrm{O}x$; corregimos también la figura
+(fig.~\ref{fig:v2-10:4}).~(N.~del T.)} y tomar $\mathrm{OM}'$ tal que:
+\[
+\mathrm{OM}.\mathrm{OM}'=\mathrm{P}_1^2.
+\]
+
+El lugar de $\mathrm{M}'$ será una circunferencia descrita en el sentido de la
+flecha. Sea, en efecto, $\omega$ el ángulo $x\mathrm{OM}$; como la ordenada de
+$\mathrm{M}$ tiene el valor constante $p_0^3\mathrm{R}_1$, se tiene
+\[
+\mathrm{OM}=\frac{p_0^3\mathrm{R}_1}{\sin\omega},\qquad
+\mathrm{OM}'=\frac{\mathrm{P}_1^2}{p_0^3\mathrm{R}_1}\sin\omega,
+\]
+y esta última es la ecuación polar de una circunferencia de diámetro
+$\dfrac{\mathrm{P}_1^2}{p_0^3\mathrm{R}_1}$, tangente en $\mathrm{O}$ al eje
+$\mathrm{O}x$ y situada por debajo de este eje. Cuando $p$ crece, $\omega$ decrece
+de $\pi$ a $0$, y $\mathrm{M}'$ parte de la vecindad de $\mathrm{O}$, desciende por
+la izquierda y vuelve a subir por la derecha.
+
+Nos falta en fin construir el punto
+\[
+(\mathrm{A}-\mathrm{M}')=\rho-\frac{\mathrm{P}_1}{p_0^2}
+-\frac{\mathrm{P}_1^2}{p_0^2\left[\rho_1(p^2-p_0^2)+\sqrt{-1}\,\mathrm{R}_1p_0\right]},
+\]
+designando ahora $\mathrm{A}$ el punto del eje $\mathrm{O}x$ cuya abscisa es
+$\rho-\dfrac{\mathrm{P}_1}{p_0^2}$; este punto describirá una circunferencia en el
+sentido indicado por la flecha (fig.~\ref{fig:v2-10:4}), puesto que cambiar
+$\mathrm{M}'$ en $\mathrm{A}-\mathrm{M}'$ equivale a hacer girar la figura media
+vuelta alrededor de $\mathrm{O}$ y a transportarla luego de $\mathrm{O}$ a
+$\mathrm{A}$: la nueva circunferencia es igual a la primera, y tangente a
+$\mathrm{O}x$ en $\mathrm{A}$, pero situada por encima de este eje. La parte de la curva $\dfrac{\alpha^2}{p^2}$ que se
+aleja notablemente del eje de las $x$ presenta, pues, sensiblemente la forma de
+una circunferencia.
+
+Por consiguiente, la curva real poseerá un punto doble y un bucle.
+
+El cálculo muestra que este bucle existe mientras\footnote{El original imprime el
+signo $>$ y, en consecuencia, dice a continuación «si la première devient plus
+petite» y «$\mathrm{R}_1$ doit être du même ordre que $\rho_1$ et $p_1$» (esto
+último con $p_1$ por $\mathrm{P}_1$). El valor límite es exacto, pero la
+desigualdad está invertida, como lo muestra el cálculo que sigue; con el signo
+impreso, además, el bucle no existiría en la hipótesis del
+§\hyperlink{par.139}{139}, en la que $\mathrm{R}_1$ es de orden $3/2$. Corregimos
+el signo y las dos frases.~(N.~del T.)}
+\[
+\frac{\mathrm{R}_1^2}{\rho_1\mathrm{P}_1}<\frac{16\mathrm{H}_1+\mathrm{P}_1}{16\mathrm{H}_1+4\mathrm{P}_1}.
+\]
+Para que haya un punto doble es preciso, en efecto, que dos valores positivos y
+distintos de $p$, que llamaremos $p$ y $q$, den el mismo valor de
+$\dfrac{\alpha^2}{p^2}$. Hagamos
+\[
+\mathrm{N}(p)=\mathrm{H}_1-\rho_1p^2-\sqrt{-1}\,p\mathrm{R}_1,
+\]
+de donde $h=-\left[\mathrm{N}(p)+\mathrm{P}_1\right]$ y
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}\,\frac{\mathrm{N}(p)}{\mathrm{N}(p)+\mathrm{P}_1}.
+\]
+La condición buscada es entonces
+\[
+q^2\,\mathrm{N}(p)\left[\mathrm{N}(q)+\mathrm{P}_1\right]
+=p^2\,\mathrm{N}(q)\left[\mathrm{N}(p)+\mathrm{P}_1\right].
+\]
+La diferencia de los dos miembros es divisible por $q-p$; suprimido este factor, y
+haciendo $p+q=s$, $pq=m$, la parte imaginaria y la parte real dan respectivamente
+\[
+\begin{gathered}
+s^2(\rho_1m-\mathrm{H}_1)=\mathrm{P}_1m\\
+\mathrm{H}_1(\mathrm{H}_1+\mathrm{P}_1)-\rho_1\mathrm{H}_1(s^2-2m)+\rho_1^2m^2-\mathrm{R}_1^2m=0.
+\end{gathered}
+\]
+Para que $p$ y $q$ sean reales, positivos y distintos es necesario y suficiente que
+$m$ y $s$ sean positivos y que $s^2$ sea mayor que $4m$; la primera ecuación
+muestra que, si se hace $\rho_1m=u$, esto equivale a
+\[
+\mathrm{H}_1<u<\mathrm{H}_1+\frac{\mathrm{P}_1}{4}.
+\]
+Llevando el valor de $s^2$ a la segunda, se encuentra
+\[
+\frac{\mathrm{R}_1^2}{\rho_1}=\frac{\mathrm{H}_1(\mathrm{H}_1+\mathrm{P}_1)}{u}
++2\mathrm{H}_1+u-\frac{\mathrm{H}_1\mathrm{P}_1}{u-\mathrm{H}_1}.
+\]
+La derivada del segundo miembro con respecto a $u$,
+\[
+1-\frac{\mathrm{H}_1^2}{u^2}+\mathrm{H}_1\mathrm{P}_1
+\left[\frac{1}{(u-\mathrm{H}_1)^2}-\frac{1}{u^2}\right],
+\]
+es positiva, puesto que $u$ es mayor que $\mathrm{H}_1$. Este miembro crece, pues,
+constantemente desde $-\infty$, para $u=\mathrm{H}_1$ (o desde 0, si
+$\mathrm{H}_1$ es nulo), hasta el valor
+\[
+\frac{\mathrm{H}_1\mathrm{P}_1+\dfrac{\mathrm{P}_1^2}{16}}{\mathrm{H}_1+\dfrac{\mathrm{P}_1}{4}}
+=\mathrm{P}_1\,\frac{16\mathrm{H}_1+\mathrm{P}_1}{16\mathrm{H}_1+4\mathrm{P}_1},
+\]
+que toma para $u=\mathrm{H}_1+\dfrac{\mathrm{P}_1}{4}$. Hay, por consiguiente, un
+punto doble, y uno solo, si $\dfrac{\mathrm{R}_1^2}{\rho_1}$ es inferior a este
+último valor, y no lo hay en el caso contrario.
+
+Si estas dos cantidades son iguales, se tiene un punto de retroceso, pues los dos
+valores $p$ y $q$ se confunden y la derivada de $\dfrac{\alpha^2}{p^2}$ se anula. Si
+la primera se hace mayor, el punto doble desaparece; el segundo miembro de la
+desigualdad es finito, lo que muestra que $\mathrm{R}_1$ debe ser a lo sumo del
+mismo orden que $\rho_1$ y $\mathrm{P}_1$ cuando el bucle existe.
+
+La curva en $\dfrac{\alpha}{p}$ tiene la misma marcha que la curva en
+$\dfrac{\alpha^2}{p^2}$. Sea, en efecto, $\mathrm{M}$ el punto que representa
+$\dfrac{\alpha^2}{p^2}$ (fig.~\ref{fig:v2-10:5}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.4\textwidth]{figuras/pdf/cap10-fig5.pdf}
+\caption{Construcción del punto $\mathrm{M}'$, representativo de
+$\alpha/p$, a partir del punto $\mathrm{M}$, representativo de
+$\alpha^2/p^2$.}
+\label{fig:v2-10:5}
+\end{figure}
+
+Para obtener el punto $\mathrm{M}'$ que representa $\dfrac{\alpha}{p}$, hay que
+trazar la bisectriz $\mathrm{OM}'$ del ángulo $x\mathrm{OM}$\footnote{El original
+imprime $\mathrm{O}x\mathrm{M}$; el vértice del ángulo es
+$\mathrm{O}$.~(N.~del T.)} y tomar
+$\mathrm{OM}'=\sqrt{\mathrm{OM}}$. Cuando $\mathrm{M}$ describe una curva con
+punto doble, lo mismo ocurre con $\mathrm{M}'$, y los puntos dobles se
+corresponden, puesto que dos valores de $\dfrac{\alpha}{p}$ que tienen el mismo
+cuadrado y cuya parte real $n$ es positiva son necesariamente iguales.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.75\textwidth]{figuras/pdf/cap10-fig6.pdf}
+\caption{Bucle poco pronunciado: el espectro presenta una dispersión normal.}
+\label{fig:v2-10:6}
+\end{figure}
+
+Las dimensiones del bucle son variables. Si $\rho_1$ deja de ser muy pequeño y
+$\mathrm{H}_1$ es notablemente mayor que $\mathrm{P}_1$, el bucle es muy
+pequeño. Cuando la curva se aleja de $\mathrm{O}x$, esto quiere decir que hay
+absorción; el bucle corresponde a una banda negra. Si es poco pronunciado, la
+perturbación es insignificante y el espectro presenta una dispersión normal
+(fig.~\ref{fig:v2-10:6}).
+
+Si el bucle está fuertemente acentuado (fig.~\ref{fig:v2-10:7}), como en el
+caso de un prisma de fucsina, por encima de cierto valor de $k$, es decir, para
+la porción del bucle situada por encima de cierta paralela $\mathrm{ED}$ al eje
+$\mathrm{OX}$, habrá absorción. De $\mathrm{A}$ a $\mathrm{B}$ tendremos el
+infrarrojo; de $\mathrm{B}$ a $\mathrm{C}$, el rojo; de $\mathrm{C}$ a
+$\mathrm{D}$, el amarillo; de $\mathrm{D}$ a $\mathrm{E}$, el verde absorbido,
+de donde una banda negra; de $\mathrm{E}$ a $\mathrm{F}$, el azul; de
+$\mathrm{F}$ a $\mathrm{G}$, el violeta; y, más allá, el ultravioleta.
+Proyectando sobre el eje de las $x$, obtendremos la variación del índice y,
+como lo muestra la figura, los colores ordenados por índice creciente se
+sucederán como sigue:
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.8\textwidth]{figuras/pdf/cap10-fig7.pdf}
+\caption{Bucle fuertemente acentuado: dispersión anómala de la fucsina.}
+\label{fig:v2-10:7}
+\end{figure}
+
+Azul, violeta, (banda oscura), rojo, amarillo.
+
+\noindent\anclapar{142}\textbf{142.} Damos cuenta mediante estas
+consideraciones de la existencia de una sola banda oscura en el espectro. Ahora
+bien, los espectros observados presentan un número muy grande de estas bandas
+oscuras.
+
+En nuestro análisis hemos admitido solamente tres clases de moléculas: las
+moléculas de éter y las moléculas materiales, unas móviles, otras inmóviles.
+Si, en lugar de una sola especie de moléculas materiales móviles, admitimos
+varias especies, el análisis nos explicará la presencia de un mayor número de
+bandas.
+
+Supongamos, en efecto, que haya moléculas materiales móviles de $n$ especies:
+sean $\xi_1,\xi_2,\ldots\xi_n$ las elongaciones de las moléculas de
+1.\textsuperscript{a}, 2.\textsuperscript{a},\ldots\ $n$.\textsuperscript{a}
+especie.
+
+Vamos a escribir las ecuaciones del movimiento suponiendo que haya solamente
+dos especies de moléculas materiales móviles.
+
+La ecuación del movimiento del éter será:
+\[
+\rho\,\frac{d^2\xi}{dt^2}=\frac{d^2\xi}{dz^2}+\mathrm{P}_1(\xi_1-\xi)+\mathrm{P}_2(\xi_2-\xi),
+\]
+el primer término del segundo miembro proviene de la elasticidad del éter; se
+reduce a $\dfrac{d^2\xi}{dz^2}$ para una onda plana paralela al plano de las
+$xy$. Los otros dos términos representan respectivamente la acción de las
+moléculas materiales móviles de primera y de segunda especie.
+
+Las ecuaciones del movimiento de las moléculas materiales móviles serán para la
+primera especie:
+\[
+\rho_1\,\frac{d^2\xi_1}{dt^2}=-\mathrm{H}_1\xi_1-\mathrm{R}_1\frac{d\xi_1}{dt}+\mathrm{P}_1(\xi-\xi_1),
+\]
+y para la segunda:\footnote{El original imprime $\rho^2$, con el índice como
+exponente, por $\rho_2$.~(N.~del T.)}
+\[
+\rho_2\,\frac{d^2\xi_2}{dt^2}=-\mathrm{H}_2\xi_2-\mathrm{R}_2\frac{d\xi_2}{dt}+\mathrm{P}_2(\xi-\xi_2).
+\]
+
+Hagamos, para satisfacer estas ecuaciones:
+\[
+\begin{aligned}
+\xi&=\mathrm{A}e^{\sqrt{-1}(\alpha z-pt)}\\
+\xi_1&=\mathrm{A}_1e^{\sqrt{-1}(\alpha z-pt)}\\
+\xi_2&=\mathrm{A}_2e^{\sqrt{-1}(\alpha z-pt)}
+\end{aligned}
+\]
+$\dfrac{\alpha}{p}$ tendrá por parte real el índice de refracción y por parte
+imaginaria $\dfrac{k}{p}$, siendo $k$ el coeficiente de absorción.
+
+Será necesario que:\footnote{El original imprime $\mathrm{P}_1\xi$ y
+$\mathrm{P}_2\xi$, sin el signo menos, en los segundos miembros de las dos
+últimas ecuaciones, y $\rho$ por $\rho_2$ en la última.~(N.~del T.)}
+\[
+\begin{aligned}
+h\xi=(\rho p^2-\alpha^2-\mathrm{P}_1-\mathrm{P}_2)\,\xi&=-\mathrm{P}_1\xi_1-\mathrm{P}_2\xi_2\\
+h_1\xi_1=(\rho_1p^2-\mathrm{H}_1-\mathrm{P}_1+\sqrt{-1}\,p\mathrm{R}_1)\,\xi_1&=-\mathrm{P}_1\xi\\
+h_2\xi_2=(\rho_2p^2-\mathrm{H}_2-\mathrm{P}_2+\sqrt{-1}\,p\mathrm{R}_2)\,\xi_2&=-\mathrm{P}_2\xi
+\end{aligned}
+\]
+
+Reemplacemos $\xi_1$ y $\xi_2$ por $-\dfrac{\mathrm{P}_1\xi}{h_1}$ y
+$-\dfrac{\mathrm{P}_2\xi}{h_2}$\footnote{El original imprime
+$\rho_1\xi_1/h_1$ y $\rho_2\xi_2/h_2$, expresiones evidentemente
+erróneas.~(N.~del T.)} en la primera ecuación, que se convierte, suprimiendo el
+factor $\xi$, en
+\[
+\rho p^2-\alpha^2-\mathrm{P}_1-\mathrm{P}_2=\frac{\mathrm{P}_1^2}{h_1}+\frac{\mathrm{P}_2^2}{h_2},
+\]
+y despejemos $\dfrac{\alpha^2}{p^2}$; encontramos:\footnote{El original imprime
+$\mathrm{P}_1/p$ y $\mathrm{P}_2/p$ por $\mathrm{P}_1/p^2$ y
+$\mathrm{P}_2/p^2$.~(N.~del T.)}
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}-\frac{\mathrm{P}_2}{p^2}
+-\frac{\mathrm{P}_1^2}{h_1p^2}-\frac{\mathrm{P}_2^2}{h_2p^2}
+\]
+
+Para discutir este resultado hay que construir, como ya lo hemos hecho, la
+curva que tiene por abscisa $n$ y por ordenada $\dfrac{k}{p}$.\footnote{El
+original imprime $p/k$ por $k/p$.~(N.~del T.)}
+
+Construiremos primero la curva que representa $\dfrac{\alpha^2}{p^2}$, haciendo
+las mismas hipótesis que en el párrafo precedente sobre el orden de magnitud de
+los coeficientes.
+
+Hagamos:
+\[
+\begin{gathered}
+\mathrm{H}_1+\mathrm{P}_1=\rho_1p_1^2\\
+\mathrm{H}_2+\mathrm{P}_2=\rho_2p_2^2
+\end{gathered}
+\]
+o bien:
+\[
+\begin{gathered}
+h_1=\rho_1(p^2-p_1^2)+\sqrt{-1}\,p\mathrm{R}_1\\
+h_2=\rho_2(p^2-p_2^2)+\sqrt{-1}\,p\mathrm{R}_2.
+\end{gathered}
+\]
+
+Mientras $p$ no esté próximo a $p_1$, la parte real de $h_1$ es de primer
+orden, y la parte imaginaria, que es de orden superior, puede
+despreciarse.\footnote{En los dos últimos términos de la fórmula siguiente
+falta en el original el factor $p^2$ en el denominador, y en la frase que la
+sigue se imprime $p_2$ por $p^2$.~(N.~del T.)}
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{P}_1}{p^2}-\frac{\mathrm{P}_2}{p^2}
+-\frac{\mathrm{P}_1^2}{p^2\rho_1(p^2-p_1^2)}-\frac{\mathrm{P}_2^2}{p^2\rho_2(p^2-p_2^2)}
+\]
+
+$\dfrac{\alpha^2}{p^2}$ es constantemente positivo y creciente con $p$; pues
+$\rho$ es el único término finito, y la descomposición en elementos simples del
+§\hyperlink{par.140}{140}, aplicada a cada especie, da
+\[
+\frac{\alpha^2}{p^2}=\rho-\frac{\mathrm{A}_1+\mathrm{A}_2}{p^2}
+-\frac{\mathrm{B}_1}{p^2-p_1^2}-\frac{\mathrm{B}_2}{p^2-p_2^2},\qquad
+\mathrm{A}_i=\frac{\mathrm{P}_i\mathrm{H}_i}{\mathrm{H}_i+\mathrm{P}_i},\quad
+\mathrm{B}_i=\frac{\mathrm{P}_i^2}{\mathrm{H}_i+\mathrm{P}_i},
+\]
+donde todos los coeficientes son positivos y cada término crece con $p$. Pero
+cuando $p$ llega a estar muy próximo a $p_1$, ya no se puede despreciar la
+parte imaginaria: hay absorción: la longitud de onda para la cual $p=p_1$
+corresponde a una raya de absorción. Del mismo modo, se mostraría que la
+longitud de onda para la cual $p=p_2$ corresponde también a una raya de
+absorción.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/pdf/cap10-fig8.pdf}
+\caption{Curva para dos especies de moléculas móviles: un bucle en la vecindad
+de $p=p_1$ y otro en la de $p=p_2$.}
+\label{fig:v2-10:8}
+\end{figure}
+
+La curva difiere primero muy poco del eje de las $x$; luego, en la vecindad de
+$p=p_1$, forma un bucle, se acerca en seguida a $\mathrm{O}x$, forma otro bucle
+en la vecindad de $p=p_2$ y vuelve de nuevo hacia el eje de las $x$
+(fig.~\ref{fig:v2-10:8}).
+
+Lo que acabamos de hacer para dos especies de moléculas móviles habríamos
+podido hacerlo para un número mayor; obtendremos otros tantos bucles y, por
+consiguiente, tantas rayas oscuras como especies de moléculas móviles
+consideremos.
+
+\section{Dificultades de esta teoría}
+
+\noindent\anclapar{143}\textbf{143. Dificultades de esta teoría.} — Hemos
+supuesto que la densidad $\rho$ del éter era finita, y la densidad $\rho_1$ de
+la materia infinitamente pequeña de primer orden. Es lo contrario de lo que
+habitualmente se figura: pues en general se representa el éter como una materia
+extremadamente sutil. Esta hipótesis parecerá menos sorprendente si se observa
+que $\rho_1$ y $\rho_2$ representan no la masa entera de la materia, sino
+solamente la de la materia móvil. Kirchhoff ha propuesto también considerar
+$\rho_1$ y $\rho_2$ como la densidad de átomos de éter condensados alrededor de
+las moléculas materiales.
+
+Otra dificultad resulta de la presencia de moléculas inmóviles. Nuestras
+ecuaciones no tienen en cuenta las acciones posibles de estas moléculas sobre
+el éter. Hemos supuesto que las moléculas móviles de primera especie no
+actuaban sobre las de segunda especie, y recíprocamente; para introducir estas
+acciones, bastaría añadir un término de la forma $\mathrm{Q}(\xi_1-\xi_2)$, lo
+que complicaría las ecuaciones, pero no cambiaría su forma.
+
+En lo que concierne a las moléculas inmóviles, vamos a ver que es posible
+dejarlas de lado introduciendo además una especie de moléculas móviles.
+
+Escribamos las ecuaciones del movimiento para tres clases de moléculas móviles,
+sin moléculas inmóviles.\footnote{El original imprime $\rho^1$, $\rho^2$,
+$\rho^3$, con los índices como exponentes, por $\rho_1$, $\rho_2$,
+$\rho_3$.~(N.~del T.)}
+\[
+\begin{aligned}
+\rho\,\frac{d^2\xi}{dt^2}&=\frac{d^2\xi}{dz^2}+\mathrm{P}_1(\xi_1-\xi)+\mathrm{P}_2(\xi_2-\xi)+\mathrm{P}_3(\xi_3-\xi)\\
+\rho_1\,\frac{d^2\xi_1}{dt^2}&=\mathrm{P}_1(\xi-\xi_1)+\mathrm{Q}(\xi_2-\xi_1)+\mathrm{S}(\xi_3-\xi_1)-\mathrm{R}_1\frac{d\xi_1}{dt}\\
+\rho_2\,\frac{d^2\xi_2}{dt^2}&=\mathrm{P}_2(\xi-\xi_2)+\mathrm{Q}(\xi_1-\xi_2)+\mathrm{T}(\xi_3-\xi_2)-\mathrm{R}_2\frac{d\xi_2}{dt}\\
+\rho_3\,\frac{d^2\xi_3}{dt^2}&=\mathrm{P}_3(\xi-\xi_3)+\cdots
+\end{aligned}
+\]
+
+Estas ecuaciones no contienen sino las diferencias $(\xi_1-\xi)$,
+$(\xi_2-\xi)$, etc. Si despreciamos los términos en $\mathrm{R}$, podremos
+reducir, mediante un cambio de variables, estas ecuaciones a la misma forma que
+las precedentes.
+
+Esta transformación será análoga a la que hacen los astrónomos para reducir el
+problema de los tres cuerpos. Consideremos, en efecto, tres astros, por
+ejemplo: el Sol, Júpiter y Saturno. El problema comporta dieciocho incógnitas,
+a saber: las coordenadas y las velocidades de estos tres astros; pero este
+número puede reducirse fácilmente a 12, si se consideran solamente los
+movimientos relativos; ordinariamente se refieren los dos planetas al Sol; pero
+las ecuaciones ya no conservan entonces la forma canónica de las ecuaciones de
+la Dinámica. Esta forma se conserva, por el contrario, si se refiere Júpiter al
+Sol, y Saturno al centro de gravedad de Júpiter y del Sol. Se puede hacer aquí
+algo del todo análogo. Bastará hacer:
+\[
+\begin{gathered}
+\xi_1'=\xi_2-\xi_1\\
+\xi_2'=\xi_3-\frac{\rho_2\xi_2+\rho_1\xi_1}{\rho_2+\rho_1}.
+\end{gathered}
+\]
+
+Se puede suponer que el centro de gravedad del sistema de las tres moléculas
+esté inmóvil, es decir, que
+\[
+\rho_1\xi_1+\rho_2\xi_2+\rho_3\xi_3=0;
+\]
+se tiene entonces,\footnote{Es una hipótesis simplificadora, y no una consecuencia
+de las ecuaciones: sumando las tres últimas, sin los términos en $\mathrm{R}$, se
+encuentra que la derivada segunda de $\rho_1\xi_1+\rho_2\xi_2+\rho_3\xi_3$ es
+$\mathrm{P}_1(\xi-\xi_1)+\mathrm{P}_2(\xi-\xi_2)+\mathrm{P}_3(\xi-\xi_3)$, que en
+general no es nula.~(N.~del T.)} designando por $\sigma$ la suma
+$\rho_1+\rho_2+\rho_3$,
+\[
+\begin{gathered}
+\xi_1=-\frac{\rho_2}{\rho_1+\rho_2}\,\xi_1'-\frac{\rho_3}{\sigma}\,\xi_2',\qquad
+\xi_2=\frac{\rho_1}{\rho_1+\rho_2}\,\xi_1'-\frac{\rho_3}{\sigma}\,\xi_2'\\
+\xi_3=\frac{\rho_1+\rho_2}{\sigma}\,\xi_2',
+\end{gathered}
+\]
+y el doble de la fuerza viva de las tres moléculas se reduce a dos cuadrados,
+\[
+\Sigma\rho_i\left(\frac{d\xi_i}{dt}\right)^2
+=\frac{\rho_1\rho_2}{\rho_1+\rho_2}\left(\frac{d\xi_1'}{dt}\right)^2
++\frac{\rho_3(\rho_1+\rho_2)}{\sigma}\left(\frac{d\xi_2'}{dt}\right)^2,
+\]
+como si solo hubiese dos moléculas, cuyas densidades fuesen los coeficientes de
+estos cuadrados. Las fuerzas, por su parte, se convierten en funciones lineales de
+$\xi$, $\xi_1'$ y $\xi_2'$: cada una de las dos ecuaciones contendrá un término en
+$\xi$, un término proporcional a su propia variable, que desempeña el papel del
+término en $\mathrm{H}_1+\mathrm{P}_1$, y un término proporcional a la otra variable,
+que representa la acción mutua de las dos especies, como el término en $\mathrm{Q}$
+de que hemos hablado más arriba.
+
+Todo ocurrirá entonces como si no existiesen sino dos clases de moléculas
+móviles. Del hecho de que la teoría de Helmholtz nos conduce a resultados
+conformes con los hechos observados, no podremos, pues, concluir la existencia
+de esas moléculas inmóviles.
+
+Se podría del mismo modo en la segunda ecuación reemplazar $\dfrac{d\xi_1}{dt}$
+por $\dfrac{d(\xi_1-\xi_2)}{dt}$\footnote{El original imprime
+$\dfrac{d(\xi_2-\xi_1)}{dt}$; con el factor $-\mathrm{R}_1$ que lo precede, este
+término aceleraría el movimiento relativo en lugar de
+frenarlo.~(N.~del T.)} admitiendo que la resistencia es proporcional
+a la velocidad relativa; este cambio no modificaría los resultados en lo que
+tienen de esencial; pues el papel del término en $\mathrm{R}$ es solamente
+introducir un término imaginario que no adquiere un valor sensible sino en la
+vecindad de los valores notables de $p$: $p_1$,
+$p_2$,\ldots\ $p_n$.\footnote{El original imprime
+«$p_1\ldots, p_2, p_n$».~(N.~del T.)}
+
+Por lo demás, cualquiera que sea la hipótesis que se haga a este respecto, es
+bastante difícil explicarse el origen de este rozamiento desde el momento en
+que se representan las moléculas separadas unas de otras.
+
+\section{Relación entre la absorción y la emisión}
+
+\noindent\anclapar{144}\textbf{144. Relación entre la absorción y la emisión.}
+— Cuando un rayo atraviesa un medio absorbente se dice a menudo que el medio
+absorbe los colores correspondientes a su período propio de vibración, lo que
+es conforme a la teoría de Helmholtz. Retomemos, en efecto, la ecuación:
+\[
+\rho_1\,\frac{d^2\xi_1}{dt^2}=-\mathrm{H}_1\xi_1+\mathrm{P}_1(\xi-\xi_1).
+\]
+
+Si el éter no existiera, se tendría\footnote{Debe entenderse: si el éter
+permaneciera inmóvil, $\xi=0$; si faltara por completo, desaparecería también el
+término en $\mathrm{P}_1$. El original imprime las dos fórmulas que siguen sin
+separación, como si fueran una sola.~(N.~del T.)}
+\[
+\rho_1\,\frac{d^2\xi_1}{dt^2}=-(\mathrm{H}_1+\mathrm{P}_1)\,\xi_1,\qquad
+\rho_1p_1^2=\mathrm{H}_1+\mathrm{P}_1,
+\]
+de donde
+\[
+\xi_1=e^{\sqrt{-1}\,p_1t},
+\]
+del mismo modo para $\xi_2,\ldots\xi_n$; los períodos propios del medio están
+dados, pues, por los valores $p_1,p_2,\ldots p_n$ de $p$ que corresponden a las
+rayas de absorción.
+
+Se supone ordinariamente que, cuando el rayo luminoso atraviesa un medio
+absorbente, las moléculas materiales, arrastradas por las de éter, entran en
+vibración. Si no hay concordancia entre los períodos, la amplitud de estas
+vibraciones permanece muy débil. Si hay concordancia, por el contrario, la
+amplitud va creciendo: las moléculas materiales absorben fuerza viva y sus
+vibraciones constituyen el calor. Según esta manera de ver, la amplitud de la
+elongación de las moléculas materiales crece cuando hay absorción.
+
+En la teoría de Helmholtz, la amplitud de elongación de las moléculas
+materiales permanece constante, pero hay un rozamiento que absorbe fuerza viva
+y la transforma en calor.
+
+Aunque la primera concepción no sea fácil de poner en ecuación, es probable que
+condujese a los mismos resultados que la de Helmholtz, incluso en lo que
+concierne a la dispersión anómala, pues en nuestras ecuaciones el término
+$\mathrm{R}_1$ nos ha servido solamente para expresar la existencia de la
+absorción.
+
+Daría cuenta, por otra parte, tal vez mejor que la de Helmholtz, de la emisión
+de las radiaciones por los cuerpos que las absorben. Las moléculas llevadas a
+alta temperatura vibran y comunican su energía a las moléculas de éter.
+
+Una parte de las dificultades que hemos encontrado provienen también de la
+hipótesis particular que hemos hecho sobre la naturaleza de la onda: como hemos
+considerado una onda plana, que llena todo el espacio, no puede haber
+radiación.
+
+\section{Teoría electromagnética de la dispersión}
+
+\noindent\anclapar{145}\textbf{145. Teoría electromagnética de la dispersión.}
+— Sabemos que un excitador posee un período propio y que, colocado en un campo
+eléctrico variable, entra en vibración y se convierte en un resonador.
+
+Para explicar los fenómenos de dispersión y de absorción, se ha supuesto la
+materia sembrada de pequeños conductores susceptibles de desempeñar así el
+papel de excitadores y de resonadores para las oscilaciones extremadamente
+rápidas que constituyen la luz.
+
+He aquí qué ventaja puede presentar esta concepción. En la teoría de Helmholtz
+estamos obligados, para explicar la existencia de $(n-1)$ rayas, a imaginar $n$
+especies de moléculas. Como las rayas son extremadamente numerosas, nos sería
+preciso admitir en cada molécula un número de átomos extremadamente
+considerable.
+
+Ahora bien, las rayas del espectro forman grupos que parecen seguir leyes
+análogas a las leyes de los sonidos armónicos, aunque mucho más complicadas;
+parece, pues, que debería poderse hallar una relación que permitiera deducir
+una cualquiera de estas rayas de las precedentes. Si tal relación existiera, el
+número de las rayas y el de los átomos deberían ser infinitos, lo que parece
+inadmisible.
+
+Ya este problema había llamado la atención de M.~Brillouin, quien había buscado
+diversas soluciones. La teoría electromagnética habría podido proporcionarle
+una nueva bastante satisfactoria.
+
+El medio está sembrado de excitadores de formas y de períodos diversos,
+repartidos en cierto número de grupos, que corresponden a las diversas clases
+de moléculas móviles de Helmholtz.
+
+Pero se sabe que un excitador es susceptible de una infinidad de vibraciones
+cuyos períodos obedecen a leyes análogas a las de los armónicos de una cuerda
+vibrante; en el caso de los excitadores lineales, estas leyes se reducen a
+estas últimas.
+
+Cada grupo de excitadores dará, pues, no una raya, sino una infinidad de rayas
+que se suceden conforme a cierta ley.
+
+Se volvería a hallar, por lo demás, salvo esta diferencia, una teoría
+enteramente análoga a la de Helmholtz.
+
+A cada categoría de estos excitadores corresponderá en las ecuaciones una de
+las componentes que hemos llamado $\xi_1,\xi_2\ldots\xi_n$. Las ecuaciones
+halladas tienen la misma forma que las que hemos escrito. Solamente la
+interpretación de los términos es diferente; en particular, los coeficientes
+$\rho_1,\rho_2\ldots\rho_n$ representarían los coeficientes de autoinducción de
+los excitadores, etc.; los coeficientes $\mathrm{H}_1+\mathrm{P}_1$,
+$\mathrm{H}_2+\mathrm{P}_2\ldots\mathrm{H}_n+\mathrm{P}_n$ representarían las
+capacidades,\footnote{Más exactamente, las inversas de las capacidades: la ecuación
+de un excitador de autoinducción $\mathrm{L}$, resistencia $\mathrm{R}$ y capacidad
+$\mathrm{C}$ es $\mathrm{L}\,\dfrac{d^2q}{dt^2}+\mathrm{R}\,\dfrac{dq}{dt}
++\dfrac{q}{\mathrm{C}}=0$, siendo $q$ la carga.~(N.~del T.)} etc.
+
+En fin, y es esta otra ventaja de esta teoría sobre la de Helmholtz, los
+términos en $\mathrm{R}_1,\mathrm{R}_2\ldots\mathrm{R}_n$ ya no suscitan la
+dificultad que he señalado más arriba. $\mathrm{R}_1,\mathrm{R}_2\ldots
+\mathrm{R}_n$ representan entonces las resistencias de nuestros excitadores, y
+la energía absorbida por lo que Helmholtz llama el rozamiento no es otra cosa
+que el calor de Joule.
+
+Las ecuaciones serían de una forma un poco más complicada que las de Helmholtz,
+porque habría que tener en cuenta la inducción mutua de los excitadores. Pero
+nada de lo esencial cambiaría. No ha lugar, por lo demás, a hacer una elección
+entre estas teorías diferentes. Sería muy prematuro. He querido solamente,
+mediante esta discusión, mostrar lo que es esencial en las hipótesis de
+Helmholtz, y lo que es secundario.

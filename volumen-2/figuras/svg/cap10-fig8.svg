@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="270" viewBox="30 20 1310 1040">
+  <rect x="30" y="20" width="1310" height="1040" fill="white"/>
+  <path d="M 142,40 L 150,1040" fill="none" stroke="#14315D" stroke-width="6.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 92,977 L 1295,960" fill="none" stroke="#14315D" stroke-width="6.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 200,919 C 260,920 320,919 370,912 C 430,902 485,887 527,866 C 555,852 573,832 573,805 C 573,781 557,766 534,766 C 510,766 495,782 495,808 C 495,835 508,855 527,866 C 580,895 670,915 755,915 C 850,915 930,895 992,864 C 1014,852 1028,830 1028,802 C 1028,778 1013,763 992,763 C 970,763 956,781 956,808 C 956,835 970,853 992,864 C 1040,884 1140,902 1298,901" fill="none" stroke="#9E1B32" stroke-width="6.67" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="178" y="100" font-family="'CMU Serif','Georgia',serif" font-size="59.0" font-style="italic" fill="#14315D" text-anchor="middle">y</text>
+  <text x="114" y="1038" font-family="'CMU Serif','Georgia',serif" font-size="59.0" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="1253" y="1025" font-family="'CMU Serif','Georgia',serif" font-size="59.0" font-style="italic" fill="#14315D" text-anchor="middle">x</text>
+</svg>
