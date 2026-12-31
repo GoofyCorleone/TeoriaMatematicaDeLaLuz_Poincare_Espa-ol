@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="163" viewBox="352 625 252 285">
+  <rect x="352" y="625" width="252" height="285" fill="white"/>
+  <path d="M 380,778 C 430,710 490,668 556,650" fill="none" stroke="#14315D" stroke-width="3.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 380,778 C 430,835 480,870 542,886" fill="none" stroke="#14315D" stroke-width="3.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 556,650 C 540,708 532,755 532,800 C 532,832 537,866 542,886" fill="none" stroke="#9E1B32" stroke-width="3.03" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="368" y="801" font-family="'CMU Serif','Georgia',serif" font-size="26.8" font-style="normal" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="562" y="656" font-family="'CMU Serif','Georgia',serif" font-size="26.8" font-style="normal" fill="#14315D" text-anchor="start">M<tspan font-size="18.8" font-style="normal" dy="5.4">2</tspan></text>
+  <text x="549" y="897" font-family="'CMU Serif','Georgia',serif" font-size="26.8" font-style="normal" fill="#14315D" text-anchor="start">M<tspan font-size="18.8" font-style="normal" dy="5.4">1</tspan></text>
+</svg>

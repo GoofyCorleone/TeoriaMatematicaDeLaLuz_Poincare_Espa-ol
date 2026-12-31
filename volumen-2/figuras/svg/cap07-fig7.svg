@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="172" viewBox="378 1065 440 350">
+  <rect x="378" y="1065" width="440" height="350" fill="white"/>
+  <path d="M 401,1110 L 789,1110" fill="none" stroke="#14315D" stroke-width="3.53" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 401,1110 L 675.4,1384.4" fill="none" stroke="#9E1B32" stroke-width="3.53" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 789,1110 A 388,388 0 0 1 675.4,1384.4" fill="none" stroke="#9E1B32" stroke-width="3.53" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="401" cy="1110" r="4.35" fill="#14315D"/>
+  <circle cx="789" cy="1110" r="4.35" fill="#14315D"/>
+  <circle cx="675.4" cy="1384.4" r="4.35" fill="#14315D"/>
+  <text x="394" y="1097" font-family="'CMU Serif','Georgia',serif" font-size="31.2" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="793" y="1097" font-family="'CMU Serif','Georgia',serif" font-size="31.2" font-style="normal" fill="#14315D" text-anchor="middle">A</text>
+  <text x="692" y="1406" font-family="'CMU Serif','Georgia',serif" font-size="31.2" font-style="normal" fill="#14315D" text-anchor="middle">B</text>
+</svg>

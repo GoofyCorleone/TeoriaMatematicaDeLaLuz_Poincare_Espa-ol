@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="137" viewBox="372 1448 368 250">
+  <rect x="372" y="1448" width="368" height="250" fill="white"/>
+  <path d="M 388,1669 L 692,1477" fill="none" stroke="#9E1B32" stroke-width="3.16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 388,1669 C 394,1650 408,1628 428,1614" fill="none" stroke="#14315D" stroke-width="3.16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 458,1592 C 476,1581 502,1577 529,1580" fill="none" stroke="#14315D" stroke-width="3.16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 529,1580 C 536,1560 546,1540 561,1525" fill="none" stroke="#14315D" stroke-width="3.16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 601,1496 C 626,1481 660,1478 681,1485" fill="none" stroke="#14315D" stroke-width="3.16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="388" cy="1669" r="3.89" fill="#14315D"/>
+  <circle cx="529" cy="1580" r="3.89" fill="#14315D"/>
+  <circle cx="692" cy="1477" r="3.89" fill="#14315D"/>
+  <text x="442" y="1611" font-family="'CMU Serif','Georgia',serif" font-size="28.0" font-style="italic" fill="#14315D" text-anchor="middle">r<tspan font-size="19.6" font-style="normal" dy="5.6">1</tspan></text>
+  <text x="580" y="1515" font-family="'CMU Serif','Georgia',serif" font-size="28.0" font-style="italic" fill="#14315D" text-anchor="middle">r<tspan font-size="19.6" font-style="normal" dy="5.6">0</tspan></text>
+  <text x="700" y="1478" font-family="'CMU Serif','Georgia',serif" font-size="28.0" font-style="normal" fill="#14315D" text-anchor="start">M<tspan font-size="19.6" font-style="normal" dy="5.6">0</tspan></text>
+  <text x="408" y="1686" font-family="'CMU Serif','Georgia',serif" font-size="28.0" font-style="normal" fill="#14315D" text-anchor="middle">M<tspan font-size="19.6" font-style="normal" dy="5.6">1</tspan></text>
+  <text x="536" y="1610" font-family="'CMU Serif','Georgia',serif" font-size="28.0" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+</svg>

@@ -1,0 +1,2521 @@
+% ============================================================
+% Capítulo VII (Volumen II) — Principio de Huygens
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§89-114, páginas impresas 123-181 (PDF 139-197)
+% ============================================================
+\chapter{Principio de Huygens}
+\label{cap:vol2-principio-huygens}
+
+\section{Estudio de la ecuación fundamental}
+
+\noindent\anclapar{89}\textbf{89. Estudio de la ecuación fundamental.} —
+Volvamos a la ecuación fundamental, y supongamos que la luz sea homogénea, es
+decir, que $\xi$ tenga la forma particular:
+\[
+\xi=\xi_1\cos pt+\xi_2\sin pt,
+\]
+no dependiendo $\xi_1,\xi_2$ sino de $x,y,z$. Como la ecuación fundamental no
+contiene el tiempo, la expresión siguiente, obtenida cambiando $t$ en
+$\left(t-\dfrac{\pi}{2p}\right)$, verificará también la ecuación
+\[
+\xi=\xi_1\sin pt-\xi_2\cos pt
+\]
+y, siendo lineal la ecuación, admitirá además como solución:
+\[
+(\xi_1-i\xi_2)\,e^{\sqrt{-1}\,pt}
+\]
+expresión obtenida sumando a la primera solución la segunda multiplicada por
+$\sqrt{-1}$.
+
+El valor de $\xi$ que corresponde al fenómeno físico será la parte real de esta
+última solución.
+
+Hagamos:
+\[
+\xi_1-\sqrt{-1}\,\xi_2=\xi_0.
+\]
+
+Entonces:
+\[
+\frac{d^2\xi_0e^{\sqrt{-1}\,pt}}{dt^2}=-p^2\xi_0e^{\sqrt{-1}\,pt}.
+\]
+
+Sustituyamos en la ecuación fundamental
+\[
+\mathrm{V}^2\Delta\xi=\frac{d^2\xi}{dt^2}
+\]
+y suprimamos el factor $e^{\sqrt{-1}\,pt}$; resulta:
+\[
+\mathrm{V}^2\Delta\xi_0=-p^2\xi_0
+\]
+o bien:
+\[
+\left\{
+\begin{aligned}
+\mathrm{V}^2\Delta\xi_1&=-p^2\xi_1\\
+\mathrm{V}^2\Delta\xi_2&=-p^2\xi_2.
+\end{aligned}
+\right.
+\]
+
+Hagamos, para abreviar, $\dfrac{p}{\mathrm{V}}=\alpha$; esto podrá escribirse:
+\[
+\Delta\xi+\alpha^2\xi=0.
+\]
+
+Tenemos así dos ecuaciones que considerar. Estas ecuaciones recuerdan por su
+forma la de Laplace $\Delta\xi=0$, que define el potencial newtoniano.
+
+\noindent\anclapar{90}\textbf{90.} Vamos a tratar de poner de relieve las
+relaciones que pueden existir, en razón de esta analogía, entre las funciones
+$\xi$ y el potencial newtoniano.
+
+A este efecto, supongamos que $\xi$ no dependa sino de $t$ y de $r$, estando $r$
+definido por la igualdad:
+\[
+r^2=x^2+y^2+z^2.
+\]
+
+Según una transformación bien conocida:\footnote{El original imprime
+$\mathrm{V}^2\,\dfrac{d^2\xi}{dr^2}+\dfrac{2}{r}\,\dfrac{d\xi}{dr}$; es una
+errata, pues el factor $\mathrm{V}^2$ afecta a los dos términos del
+laplaciano.~(N.~del T.)}
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\left(\frac{d^2\xi}{dr^2}
++\frac{2}{r}\,\frac{d\xi}{dr}\right).
+\]
+En efecto, si $\xi$ solo depende de $r$ y de $t$, se tiene
+\[
+\frac{d\xi}{dx}=\frac{x}{r}\,\frac{d\xi}{dr},\qquad
+\frac{d^2\xi}{dx^2}=\frac{x^2}{r^2}\,\frac{d^2\xi}{dr^2}
++\left(\frac{1}{r}-\frac{x^2}{r^3}\right)\frac{d\xi}{dr}\,;
+\]
+sumando a esta expresión las dos análogas, relativas a $y$ y a $z$, se halla
+$\Delta\xi=\dfrac{d^2\xi}{dr^2}+\dfrac{2}{r}\,\dfrac{d\xi}{dr}$.
+
+Haciendo $\xi=\dfrac{\varphi}{r}$, de donde
+\[
+\frac{d\xi}{dr}=\frac{1}{r}\,\frac{d\varphi}{dr}-\frac{\varphi}{r^2},\qquad
+\frac{d^2\xi}{dr^2}+\frac{2}{r}\,\frac{d\xi}{dr}
+=\frac{1}{r}\,\frac{d^2\varphi}{dr^2},
+\]
+esta ecuación se reduce a la forma de la ecuación de una cuerda vibrante:
+\[
+\frac{d^2\varphi}{dt^2}=\mathrm{V}^2\,\frac{d^2\varphi}{dr^2}
+\]
+cuya integral general es, como se sabe:
+\[
+\varphi=f(r-\mathrm{V}t)+f_1(r+\mathrm{V}t).
+\]
+
+Por consiguiente:
+\[
+\xi=\frac{f(r-\mathrm{V}t)}{r}+\frac{f_1(r+\mathrm{V}t)}{r}.
+\]
+
+Según la forma de la ecuación diferencial, $f$ y $f_1$ dan cada una soluciones
+particulares.
+
+Hemos supuesto que:\footnote{El original imprime
+$\xi_0=\xi_0e^{\sqrt{-1}\,pt}$; es una errata evidente por
+$\xi=\xi_0e^{\sqrt{-1}\,pt}$.~(N.~del T.)}
+\[
+\xi=\xi_0e^{\sqrt{-1}\,pt}.
+\]
+
+Para que así sea, como $\xi_0$ es función solamente de $r$, es preciso que
+$\dfrac{f(r-\mathrm{V}t)}{r}$ se reduzca a $f(r)\,e^{\sqrt{-1}\,pt}$, lo que exige
+que:
+\[
+f(r-\mathrm{V}t)=e^{-\sqrt{-1}\,\frac{p}{\mathrm{V}}(r-\mathrm{V}t)}
+\]
+como se tiene:
+\begin{gather*}
+e^{-\sqrt{-1}\,\frac{p}{\mathrm{V}}r}=e^{-\sqrt{-1}\,\alpha r}\\
+f(r-\mathrm{V}t)=e^{-\sqrt{-1}\,\alpha r}\,e^{\sqrt{-1}\,pt}.
+\end{gather*}
+En efecto, la derivada logarítmica de $f(r-\mathrm{V}t)$ con respecto a $t$, que es
+$-\mathrm{V}\,\dfrac{f'}{f}$, debe ser igual a $\sqrt{-1}\,p$; $\dfrac{f'}{f}$ es,
+pues, la constante $-\sqrt{-1}\,\dfrac{p}{\mathrm{V}}$, y $f$ es la exponencial
+escrita, salvo un factor constante.
+
+De donde:
+\[
+\xi=\frac{e^{-\sqrt{-1}\,\alpha r}\,e^{\sqrt{-1}\,pt}}{r}.
+\]
+
+Esta expresión verifica la ecuación:
+\[
+\Delta\xi+\alpha^2\xi=0\,;
+\]
+lo mismo ocurre con la función:
+\[
+\xi_0=\frac{e^{-\sqrt{-1}\,\alpha r}}{r}
+\]
+y con la siguiente:
+\[
+\xi_1=\frac{e^{+\sqrt{-1}\,\alpha r}}{r}
+\]
+obtenida cambiando $\alpha$ en $-\alpha$, puesto que la ecuación solo contiene
+$\alpha^2$.
+
+Por último, las partes reales e imaginarias de $\xi_0$ y $\xi_1$ son
+separadamente soluciones,\footnote{El original dice «$\xi_1$ et $\xi_2$»; las dos
+funciones que acaban de definirse son $\xi_0$ y $\xi_1$.~(N.~del T.)} lo que nos
+conduce finalmente a las soluciones:
+\[
+\xi=\frac{\cos\alpha r}{r}\qquad\qquad\xi=\frac{\sin\alpha r}{r}.
+\]
+
+La segunda de estas funciones presenta una circunstancia particular que debe
+fijar nuestra atención. Mientras que todas las demás se hacen infinitas para
+$r=0$, esta permanece finita e igual a $\alpha$ para $r=0$; además, $\xi$ es muy
+pequeño para $r$ muy grande.
+
+Parece, pues, que podemos satisfacer todas las condiciones del movimiento
+luminoso tomando:
+\[
+\xi=\frac{\sin\alpha r\,\cos pt}{r}.
+\]
+
+Ahora bien, si la función estuviera representada así en el origen del tiempo, el
+movimiento luminoso continuaría indefinidamente sin exigir la intervención de una
+energía extraña. Esta consecuencia nos advierte de inmediato que las soluciones
+de esta forma no pueden convenir a la cuestión. Volveremos más adelante sobre este
+punto.
+
+\noindent\anclapar{91}\textbf{91.} Volvamos a la solución:
+\[
+\xi=\frac{f(r-\mathrm{V}t)}{r}.
+\]
+
+Sean cierto número de puntos fijos que tengan por coordenadas
+$x_1,y_1,z_1\ldots$, $x_i,y_i,z_i\ldots$, $x_n,y_n,z_n$. Sean
+$r_1,\ldots r_i,\ldots r_n$ las distancias del punto móvil $(x,y,z)$ a cada uno de
+estos puntos fijos.
+
+Tendremos como soluciones particulares de nuestra ecuación:
+\[
+\begin{gathered}
+\xi_1=\frac{f_1(r_1-\mathrm{V}t)}{r_1}\\
+\xi_2=\frac{f_2(r_2-\mathrm{V}t)}{r_2}\\
+\makebox[8em]{\dotfill}\\
+\xi_n=\frac{f_n(r_n-\mathrm{V}t)}{r_n}
+\end{gathered}
+\]
+
+Siendo lineal la ecuación, la suma de estas funciones será también una
+solución:\footnote{En esta suma, así como en las otras dos de este párrafo, el
+original imprime $0$ como límite inferior; los puntos fijos están numerados de $1$
+a $n$.~(N.~del T.)}
+\[
+\xi=\sum_1^n\frac{f_i(r_i-\mathrm{V}t)}{r_i}.
+\]
+
+La ecuación de Laplace
+\[
+\Delta\xi=0
+\]
+admite como soluciones:
+\[
+\frac{1}{r_1},\qquad\frac{1}{r_2}\ldots\frac{1}{r_i}\ldots\frac{1}{r_n}
+\]
+y por consiguiente:
+\[
+\xi=\sum_1^n\frac{m_i}{r_i}.
+\]
+
+Cualesquiera que sean las constantes $m_i$, $\xi$ es entonces el potencial de las
+masas $m_1,m_2\ldots m_n$ situadas en los puntos $(x_1,y_1,z_1)\ldots
+(x_n,y_n,z_n)$.
+
+Vemos que la analogía es completa.
+
+Podemos decir, en efecto, que en los puntos fijos se encuentran masas atrayentes,
+siendo la ley de atracción tal que el potencial esté representado por:
+\[
+\xi=\sum_1^n\frac{f_i(r_i-\mathrm{V}t)}{r_i}.
+\]
+
+\noindent\anclapar{92}\textbf{92.} En el estudio del potencial newtoniano, se pasa
+del potencial de una masa atrayente aislada al de un volumen atrayente y al de una
+superficie atrayente; estos potenciales verifican todavía la ecuación de Laplace.
+
+Vamos a proceder del mismo modo:
+
+Sean $(x,y,z)$ las coordenadas del punto móvil, $(x',y',z')$ las del punto
+atrayente, $r$ su distancia:
+\[
+r^2=(x-x')^2+(y-y')^2+(z-z')^2
+\]
+
+Sea $d\tau'$ el elemento de volumen atrayente cuyo centro de gravedad está en el
+punto $(x',y',z')$. Consideremos la expresión:
+\[
+\xi=\int\frac{f\left(x',y',z',t-\dfrac{r}{\mathrm{V}}\right)}{r}\,d\tau',
+\]
+estando extendida la suma a todos los elementos del volumen atrayente.
+
+El elemento $d\tau'$ está multiplicado por una función de
+$\left(t-\dfrac{r}{\mathrm{V}}\right)$, función que varía además de un elemento a
+otro, puesto que depende de $(x',y',z')$.
+
+Hagamos para abreviar:\footnote{El original imprime
+$t-\dfrac{\mathrm{V}}{r}$ en el argumento de $f$; es una errata evidente por
+$t-\dfrac{r}{\mathrm{V}}$.~(N.~del T.)}
+\[
+\varphi=\frac{f\left(x',y',z',t-\dfrac{r}{\mathrm{V}}\right)}{r}
+\]
+resulta:
+\[
+\xi=\int\varphi\,d\tau'.
+\]
+
+$\varphi$ verificará la relación
+\[
+\frac{d^2\varphi}{dt^2}=\mathrm{V}^2\Delta\varphi.
+\]
+
+En efecto, $\varphi$ depende de las coordenadas $x',y',z'$ y $(x,y,z)$ y también de
+$t$; pero, si por un momento dejamos constantes las coordenadas $(x',y',z')$,
+$\varphi$ será solamente una función de $\left(t-\dfrac{r}{\mathrm{V}}\right)$
+dividida por $r$. Designando por $g$ esta función, se tiene, según lo que se ha visto
+en el §\hyperlink{par.90}{90},
+\[
+\Delta\varphi=\frac{1}{r}\,\frac{d^2(r\varphi)}{dr^2}
+=\frac{1}{\mathrm{V}^2}\,\frac{g''}{r}
+=\frac{1}{\mathrm{V}^2}\,\frac{d^2\varphi}{dt^2}.
+\]
+Si el punto $(x,y,z)$ es exterior al volumen atrayente,
+$\varphi$ permanece finito y tendremos:
+\[
+\frac{d^2\xi}{dt^2}=\int\frac{d^2\varphi}{dt^2}\,d\tau',
+\]
+puesto que podremos derivar bajo el signo $\int$. Del mismo modo:
+\[
+\Delta\xi=\int\Delta\varphi\,d\tau'
+\]
+y por consiguiente:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi.
+\]
+
+Luego $\xi$ satisface la ecuación fundamental fuera del volumen atrayente, del
+mismo modo que el potencial newtoniano satisface la ecuación de Laplace.
+
+\noindent\anclapar{93}\textbf{93.} En el interior del volumen atrayente el
+potencial ya no verifica la ecuación de Laplace, sino la de Poisson.
+
+Para saber lo que viene a ser $\dfrac{d^2\varphi}{dt^2}\ldots$, etc., en el
+interior del volumen atrayente, ya no podemos derivar bajo el signo $\int$,
+porque $\varphi$ se hace infinito para $r=0$.
+
+Hagamos:
+\[
+\varphi_1=\frac{f(x',y',z',t)}{r}.
+\]
+
+La diferencia $\varphi-\varphi_1$ ya no se hará infinita para $r=0$, puesto que el
+numerador se anula al mismo tiempo que el denominador.
+En efecto, desarrollando
+$f\left(x',y',z',t-\dfrac{r}{\mathrm{V}}\right)$ según las potencias de $r$, se
+tiene
+\[
+\varphi-\varphi_1=-\frac{1}{\mathrm{V}}\,\frac{df}{dt}
++\frac{r}{2\mathrm{V}^2}\,\frac{d^2f}{dt^2}-\cdots,
+\]
+donde las derivadas de $f$ se refieren al punto $(x',y',z')$ y al instante $t$.
+
+\[
+\xi_1=\int\varphi_1\,d\tau'=\int\frac{f(x',y',z',t)}{r}\,d\tau'
+\]
+representa el potencial newtoniano del volumen, lleno de una materia atrayente
+cuya densidad (variable con el tiempo) fuera
+$f(x',y',z',t)$.\footnote{En la integral anterior el original escribe
+$f(x,y,z,t)$; la densidad que se integra es la del punto atrayente,
+$f(x',y',z',t)$, como en la definición de $\varphi_1$ y en la frase que
+sigue.~(N.~del T.)}
+
+Por consiguiente, la ecuación de Poisson nos da:\footnote{En la relación (2), así
+como en las dos ecuaciones que se deducen de ella más abajo, el original escribe
+$f(x',y',z',t)$; la ecuación de Poisson hace intervenir la densidad en el punto
+$(x,y,z)$ donde se calcula el laplaciano, es decir, $f(x,y,z,t)$.~(N.~del T.)}
+\begin{equation}
+\tag{1}\label{eq:v2-07:1}
+\frac{d^2\xi_1}{dt^2}=\int\frac{d^2\varphi_1}{dt^2}\,d\tau'
+\end{equation}
+\begin{equation}
+\tag{2}\label{eq:v2-07:2}
+\Delta\xi_1=-4\pi f(x,y,z,t).
+\end{equation}
+
+Consideremos la expresión:
+\[
+\xi-\xi_1=\int(\varphi-\varphi_1)\,d\tau'.
+\]
+
+Como $\varphi-\varphi_1$ permanece finito, podemos derivar bajo el signo $\int$ y
+escribir:
+\begin{equation}
+\tag{3}\label{eq:v2-07:3}
+\frac{d^2\xi}{dt^2}-\frac{d^2\xi_1}{dt^2}
+=\int\left(\frac{d^2\varphi}{dt^2}-\frac{d^2\varphi_1}{dt^2}\right)d\tau'
+\end{equation}
+\[
+\Delta\xi-\Delta\xi_1=\int(\Delta\varphi-\Delta\varphi_1)\,d\tau'.
+\]
+Las derivadas segundas de $\varphi-\varphi_1$ con respecto a $x,y,z$ no se hacen
+infinitas, en efecto, sino como $\dfrac{1}{r}$, según el desarrollo precedente,
+puesto que $\Delta r=\dfrac{2}{r}$, y sus integrales permanecen finitas y
+determinadas.
+
+Ahora bien:
+\[
+\Delta\varphi=\frac{1}{\mathrm{V}^2}\,\frac{d^2\varphi}{dt^2}
+\qquad\text{y}\qquad\Delta\varphi_1=0.
+\]
+
+De donde:
+\begin{equation}
+\tag{4}\label{eq:v2-07:4}
+\Delta\xi-\Delta\xi_1=\frac{1}{\mathrm{V}^2}\int\frac{d^2\varphi}{dt^2}\,d\tau'
+\end{equation}
+
+Sumemos miembro a miembro (\hyperref[eq:v2-07:1]{1}) y
+(\hyperref[eq:v2-07:3]{3}) por una parte, (\hyperref[eq:v2-07:2]{2}) y
+(\hyperref[eq:v2-07:4]{4}) por la otra:
+\[
+\frac{d^2\xi}{dt^2}=\int\frac{d^2\varphi}{dt^2}\,d\tau'
+\]
+\[
+\Delta\xi=\frac{1}{\mathrm{V}^2}\int\frac{d^2\varphi}{dt^2}\,d\tau'
+-4\pi f(x,y,z,t),
+\]
+relación que es la generalización de la ecuación de Poisson y que puede escribirse
+también, reemplazando la integral por su valor sacado de la primera igualdad:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi+4\pi\mathrm{V}^2f(x,y,z,t).
+\]
+
+\noindent\anclapar{94}\textbf{94.} La misma generalización puede hacerse en el
+caso de una superficie atrayente.
+
+Sea $d\omega'$ el elemento de superficie que tiene por coordenadas $(x',y',z')$.
+\[
+\xi=\int\frac{f\left(x',y',z',t-\dfrac{r}{\mathrm{V}}\right)}{r}\,d\omega'
+=\int\varphi\,d\omega'.
+\]
+
+Fuera de la superficie atrayente, $\xi$ satisface la ecuación fundamental y es
+continuo, así como sus derivadas. Sobre la superficie misma, el potencial
+newtoniano es continuo cuando se atraviesa la superficie, pero no su derivada
+$\dfrac{d\mathrm{V}}{dn}$.
+
+En dos puntos infinitamente próximos situados sobre una misma normal, pero a uno y
+otro lado de la superficie, los valores de $\dfrac{d\mathrm{V}}{dn}$ difieren en
+$4\pi\delta$, siendo $\delta$ la densidad superficial.\footnote{En la derivada
+$\dfrac{d\mathrm{V}}{dn}$, $\mathrm{V}$ designa, como es usual en la teoría del
+potencial, el potencial newtoniano, y no la velocidad de propagación.~(N.~del T.)}
+
+Hagamos:
+\[
+\xi_1=\int\frac{f(x',y',z',t)}{r}\,d\omega'=\int\varphi_1\,d\omega',
+\]
+$\xi_1$ será el potencial newtoniano de la superficie supuesta recubierta de una
+masa atrayente que tiene por densidad $f(x',y',z',t)$
+\[
+\xi-\xi_1=\int(\varphi-\varphi_1)\,d\omega'.
+\]
+
+$\varphi-\varphi_1$ permanece finito para $r=0$: por consiguiente $\xi-\xi_1$ es
+continuo así como sus derivadas, puesto que $\xi-\xi_1$ y $\xi_1$ son continuos;
+lo mismo ocurre con su suma $\xi$.
+En efecto, según el desarrollo del §\hyperlink{par.93}{93}, $\varphi-\varphi_1$ y sus
+derivadas primeras permanecen finitas para $r=0$; la porción de la superficie
+infinitamente próxima al punto considerado no da, pues, a $\xi-\xi_1$ ni a sus
+derivadas sino una parte infinitamente pequeña.
+
+Por otra parte
+\[
+\frac{d\xi}{dn}=\frac{d(\xi-\xi_1)}{dn}+\frac{d\xi_1}{dn}.
+\]
+
+Ahora bien, $\dfrac{d(\xi-\xi_1)}{dn}$ es continuo; pero $\dfrac{d\xi_1}{dn}$ es
+discontinuo y, cuando se franquea la superficie, sufre un salto brusco de
+$4\pi f(x',y',z',t)$; lo mismo ocurrirá, pues, con $\dfrac{d\xi}{dn}$.
+
+Esta observación tiene una gran importancia a propósito de la aplicación del
+principio de Huygens, y quita la razón a Poisson en su controversia con Fresnel.
+Poisson quería, en efecto, que las ecuaciones aplicadas al caso de un punto
+exterior fueran también válidas para un punto interior, exigencia que no puede
+justificarse. Poisson hubiera debido tanto menos caer en este error cuanto que él
+mismo había mostrado que el potencial de una esfera no está representado por la
+misma función fuera y dentro de la esfera.
+
+Se sabe que las funciones que verifican la ecuación de Laplace $\Delta\xi=0$ gozan
+de las propiedades siguientes (principio de Dirichlet):
+
+Dada una superficie cerrada, si una función se anula sobre toda la superficie y
+satisface en todo punto exterior a la ecuación de Laplace, esta función es
+idénticamente nula.\footnote{Para el espacio exterior es preciso además que la
+función se anule en el infinito, como se dirá en el §\hyperlink{par.95}{95} para la
+ecuación del movimiento: $1-\dfrac{\mathrm{R}}{r}$ se anula sobre la esfera
+$r=\mathrm{R}$ y satisface fuera de ella a la ecuación de Laplace. Para el volumen
+interior, al que se refiere el ejemplo que sigue, esta condición no es
+necesaria.~(N.~del T.)}
+
+Si la función debe tomar sobre la superficie valores dados $\xi_0$, habrá una
+función y solo una que satisfaga esta condición.
+
+Esta propiedad no puede extenderse a las soluciones de la
+ecuación:\footnote{El original imprime
+$\dfrac{d^2\xi}{dt^2}+\alpha^2\Delta\xi=0$; es una errata: se trata de la
+ecuación $\Delta\xi+\alpha^2\xi=0$, a la que satisface la función
+$\dfrac{\sin\alpha r}{r}$ citada a continuación.~(N.~del T.)}
+\[
+\Delta\xi+\alpha^2\xi=0.
+\]
+
+En efecto, tomemos por ejemplo la función $\dfrac{\sin\alpha r}{r}$. Esta función
+verifica la ecuación, se anula sobre la esfera $r=\dfrac{\pi}{\alpha}$ y sin
+embargo no es idénticamente nula.
+
+Para que el principio de Dirichlet pudiera generalizarse, sería preciso que
+$\alpha^2$ fuera negativo. En efecto, si $\xi$ se anula sobre la superficie, el
+teorema de Green da
+\[
+\int\left[\left(\frac{d\xi}{dx}\right)^2+\left(\frac{d\xi}{dy}\right)^2
++\left(\frac{d\xi}{dz}\right)^2-\alpha^2\xi^2\right]d\tau=0\,;
+\]
+si $\alpha^2$ es negativo, todos los términos son positivos y $\xi$ debe ser
+idénticamente nula; si $\alpha^2$ es positivo, nada puede concluirse.
+
+\noindent\anclapar{95}\textbf{95.} Consideremos ahora la
+ecuación\footnote{El original imprime
+$\mathrm{V}^2\,\dfrac{d^2\xi}{dt^2}=\Delta\xi$; es una errata evidente por
+$\dfrac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi$, que es la forma utilizada en lo que
+sigue.~(N.~del T.)}
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi.
+\]
+
+Consideremos un volumen limitado por una superficie cerrada, sobre la cual se
+tenga constantemente $\xi=0$; supongamos que para $t=0$ sea $\xi=0$ y
+$\dfrac{d\xi}{dt}=0$, siendo la función $\xi$ una solución de la ecuación: $\xi$
+será idénticamente nulo.
+
+En efecto, tomemos la expresión:
+\[
+\mathrm{W}=\frac12\int\left[\left(\frac{d\xi}{dt}\right)^2
++\mathrm{V}^2\left\{\left(\frac{d\xi}{dx}\right)^2
++\left(\frac{d\xi}{dy}\right)^2
++\left(\frac{d\xi}{dz}\right)^2\right\}\right]d\tau,
+\]
+estando extendida la suma a todos los elementos del volumen.
+\[
+\frac{d\mathrm{W}}{dt}=\int\left(\frac{d\xi}{dt}\,\frac{d^2\xi}{dt^2}
++\mathrm{V}^2\sum\frac{d^2\xi}{dx\,dt}\,\frac{d\xi}{dx}\right)d\tau.
+\]
+
+Según el teorema de Green,
+\[
+\int\sum\frac{d\xi}{dx}\,\frac{d^2\xi}{dx\,dt}\,d\tau
+=\int\frac{d\xi}{dt}\,\frac{d\xi}{dn}\,d\omega
+-\int\frac{d\xi}{dt}\,\Delta\xi\,d\tau.
+\]
+
+Pero sobre la superficie $\xi=0$ y $\dfrac{d\xi}{dt}=0$: luego la primera integral
+es nula y queda solamente
+\[
+\frac{d\mathrm{W}}{dt}=\int\frac{d\xi}{dt}\left(\frac{d^2\xi}{dt^2}
+-\mathrm{V}^2\Delta\xi\right)d\tau,
+\]
+el paréntesis es idénticamente nulo; luego $\mathrm{W}=\mathrm{C}^{te}$.
+
+Para $t=0$, $\mathrm{W}$ es nulo por hipótesis.
+
+Por consiguiente $\mathrm{W}$ es idénticamente nulo. Como el coeficiente de
+$d\tau$ en $\mathrm{W}$ es una suma de cuadrados,\footnote{El original dice «dans
+$d\mathrm{W}$»; la suma de cuadrados es el coeficiente de $d\tau$ en
+$\mathrm{W}$.~(N.~del T.)} es preciso que cada uno de estos cuadrados sea nulo: es
+decir, que
+\[
+\frac{d\xi}{dt}=0\qquad\qquad\frac{d\xi}{dx}=\frac{d\xi}{dy}=\frac{d\xi}{dz}=0,
+\]
+dicho de otro modo, que $\xi$ sea idénticamente nulo.
+En efecto, siendo nulas sus cuatro derivadas, $\xi$ es una constante, y esta
+constante es nula, puesto que $\xi=0$ para $t=0$.
+
+Supongamos ahora que se den los valores que toman $\xi$ y $\dfrac{d\xi}{dt}$ en
+cada punto del volumen para $t=0$; sean por ejemplo $\xi=\alpha$,
+$\dfrac{d\xi}{dt}=\beta$, siendo $\alpha$ y $\beta$ funciones de las coordenadas
+$(x,y,z)$, y el valor de $\xi$ sobre la superficie límite: $\xi=\gamma$; $\gamma$
+será una función de $(x,y,z,t)$; supongamos además que en el interior del volumen
+$\xi$ verifique la ecuación:
+\[
+\frac{d^2\xi}{dt^2}-\mathrm{V}^2\Delta\xi=4\pi\mathrm{V}^2f(x,y,z,t),
+\]
+siendo $f$ una función dada.
+
+El problema está determinado y existe una sola función $\xi$ que cumple estas
+diversas condiciones.
+
+Admitamos, en efecto, que haya dos, $\xi$ y $\xi_1$, de suerte que para $t=0$
+\begin{gather*}
+\xi=\xi_1=\alpha\\
+\frac{d\xi}{dt}=\frac{d\xi_1}{dt}=\beta
+\end{gather*}
+sobre la superficie:
+\[
+\xi=\xi_1=\gamma,
+\]
+y que:
+\[
+\frac{d^2\xi_1}{dt^2}-\mathrm{V}^2\Delta\xi_1=4\pi\mathrm{V}^2f(x,y,z,t).
+\]
+
+Es fácil ver entonces que la función $\xi-\xi_1$ goza de las propiedades
+siguientes:
+
+Para $t=0$, $\xi-\xi_1$ es nulo, así como su derivada
+$\dfrac{d(\xi-\xi_1)}{dt}$.
+
+Sobre toda la superficie
+\[
+\xi-\xi_1=0
+\]
+y por último
+\[
+\frac{d^2(\xi-\xi_1)}{dt^2}=\mathrm{V}^2\Delta(\xi-\xi_1)
+\]
+
+Esta función es, pues, idénticamente nula y $\xi=\xi_1$.
+
+Es probable, sin que se haya podido todavía demostrarlo, que exista siempre una
+solución.
+
+Si consideráramos el volumen exterior a la superficie cerrada, añadiendo la
+condición de que $\xi$ sea nulo en el infinito, el teorema sería todavía
+verdadero para este volumen entero.
+
+Puede, pues, extenderse a todo el espacio y enunciarse como sigue:
+
+\textsc{Teorema.} — Si una función $\xi$ verifica la ecuación:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi+4\pi\mathrm{V}^2f(x,y,z,t)
+\]
+si para $t=0$ se tiene en todo punto del espacio
+\[
+\xi=0\qquad\qquad\frac{d\xi}{dt}=0
+\]
+y si $\xi$ se anula en el infinito, esta función $\xi$ está enteramente
+determinada.
+
+\noindent\anclapar{96}\textbf{96.} Al escribir la ecuación
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi
+\]
+para representar el movimiento del éter, hemos supuesto que este fluido no estaba
+sometido a otras fuerzas que las fuerzas de elasticidad, producidas por las
+acciones mutuas de las moléculas.
+
+Esta condición ya no se cumple en el punto donde existe una fuente luminosa;
+otras fuerzas se añaden entonces a las fuerzas de elasticidad y es preciso añadir
+al segundo miembro de la ecuación un término complementario, que es una función
+arbitraria de $(x,y,z,t)$:
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi+4\pi\mathrm{V}^2f(x,y,z,t)
+\]
+este término representa el efecto de las fuerzas que producen el movimiento
+luminoso de las fuentes.
+
+Siendo esto así, nos proponemos resolver el problema siguiente:
+
+Supongamos que antes del instante elegido como origen del tiempo y en ese mismo
+instante, es decir, para $t\leqq0$, todo esté en reposo, dicho de otro modo, que
+para:
+\[
+t\leqq0,\qquad\xi=\frac{d\xi}{dt}=0
+\]
+y que las fuerzas complementarias no comiencen a hacer sentir su acción sino a
+partir del origen del tiempo, entonces $f=0$ para $t\leqq0$, que, para $t>0$, $\xi$
+satisfaga la ecuación, siendo $f$ una función que consideraremos dada: siendo $f$
+nula en todas partes, salvo en las fuentes, donde esta función tiene un valor
+determinado — en fin, que $\xi$ se anule en el infinito. Hemos visto que este
+problema no admite sino una solución; se trata de hallar esta solución.
+
+Sean $(x,y,z)$ las coordenadas corrientes de un punto, $(x',y',z')$ las
+coordenadas del centro de gravedad de un elemento $d\tau'$ del volumen ocupado por
+las fuentes luminosas, $r$ la distancia de estos dos puntos.
+
+La función
+\[
+\xi=\int\frac{f\left(x',y',z',t-\dfrac{r}{\mathrm{V}}\right)d\tau'}{r},
+\]
+estando extendida la suma a todos los elementos $d\tau'$ del volumen ocupado por
+las fuentes, cumple las condiciones pedidas; $\xi$ es además función de $(x,y,z)$,
+puesto que $r$ depende de ellas.
+
+Sabemos que $\xi$ verifica la ecuación; queda por mostrar que las condiciones
+iniciales se cumplen.
+
+Ahora bien, hemos supuesto que $f$ es nula para $t\leqq0$, pero si $t$ es
+$\leqq0$ lo mismo ocurre \emph{a fortiori} con
+$\left(t-\dfrac{r}{\mathrm{V}}\right)$, siendo $r$ y $\mathrm{V}$ esencialmente
+positivos. $\xi$ será, pues, nulo puesto que la función bajo el signo $\int$ es
+nula, y lo mismo $\dfrac{d\xi}{dt}$.
+
+Por el contrario, la función
+\[
+\xi=\int\frac{f\left(x',y',z',t+\dfrac{r}{\mathrm{V}}\right)}{r}\,d\tau'
+\]
+aunque verifica la ecuación, no puede convenir, puesto que no se anula para
+$t\leqq0$.
+
+\noindent\anclapar{97}\textbf{97.} Supongamos ahora que $\xi$\footnote{Inútil es
+recordar que, para la interpretación física de las expresiones imaginarias que
+entran en estas ecuaciones, solo debe conservarse, conforme a las convenciones
+hechas anteriormente, la parte real.} sea de la forma:
+\[
+\xi=\xi_0e^{\sqrt{-1}\,pt}
+\]
+siendo $\xi_0$ una función de $(x,y,z)$. Haciendo
+$\alpha=\dfrac{p}{\mathrm{V}}$, la ecuación fundamental (primera forma) se
+convierte en:\footnote{Poincaré vuelve a comenzar aquí en (1) la numeración de sus
+ecuaciones. Conservamos la numeración de Poincaré.~(N.~del T.)}
+\setcounter{equation}{0}
+\begin{equation}
+\tag{1}\label{eq:v2-07:5}
+\Delta\xi+\alpha^2\xi=0.
+\end{equation}
+
+Consideremos la función:\footnote{El original imprime
+$e^{\sqrt{-1}\,\alpha r}$ en esta integral; la ley de atracción que se enuncia a
+continuación y la suma que sigue muestran que debe ser
+$e^{-\sqrt{-1}\,\alpha r}$.~(N.~del T.)}
+\[
+\xi=\int\frac{f(x',y',z')\,e^{-\sqrt{-1}\,\alpha r}}{r}\,d\tau'.
+\]
+
+Esta expresión representa el potencial de una masa atrayente que tiene una
+densidad $f(x',y',z')$ y siendo la ley de atracción tal que el potencial de la
+masa unidad sea $\dfrac{e^{-\sqrt{-1}\,\alpha r}}{r}$.
+
+$\xi$ satisface la ecuación (\hyperref[eq:v2-07:5]{1}) en todo punto exterior a las
+masas, puesto que cada elemento de la integral la satisface, según el
+§\hyperlink{par.90}{90}, y se puede derivar bajo el signo $\int$; y, como esta
+ecuación solo depende de $\alpha^2$, lo mismo ocurrirá con:
+\[
+\xi=\int\frac{f_1(x',y',z')\,e^{+\sqrt{-1}\,\alpha r}}{r}\,d\tau'.
+\]
+
+La suma
+\[
+\xi=\int\frac{f(x',y',z')\,e^{-\sqrt{-1}\,\alpha r}}{r}\,d\tau'
++\int\frac{f_1(x',y',z')\,e^{+\sqrt{-1}\,\alpha r}}{r}\,d\tau'
+\]
+verifica también la ecuación: encierra dos funciones arbitrarias; parece, pues,
+que deba convenir a la cuestión. Pero no es así, como vamos a mostrar.
+
+Sea, en efecto, una fuente de luz homogénea; tomemos como origen del tiempo el
+instante en que comienza el movimiento. Siendo periódico este movimiento, para
+$t>0$, $f$ será de la forma:
+\[
+f(x',y',z',t)=\varphi(x',y',z')\,e^{\sqrt{-1}\,pt}
+\]
+para $t<0$, se tiene $f=0$.
+
+Supongamos que $t$ sea bastante grande y $r$ bastante pequeño para que
+$t-\dfrac{r}{\mathrm{V}}>0$, o en otros términos, que el régimen esté
+establecido; entonces:
+\[
+\xi=\int\frac{\varphi(x',y',z')\,
+e^{\sqrt{-1}\,p\left(t-\frac{r}{\mathrm{V}}\right)}}{r}\,d\tau'
+=\int\frac{\varphi\, e^{\sqrt{-1}\,pt}\,e^{-\sqrt{-1}\,\alpha r}}{r}\,d\tau'
+\]
+$\alpha$ debe tener el signo $-$; es, pues, solamente la primera integral la que
+conviene a la cuestión. Por esta razón la solución
+$\dfrac{\sin\alpha r\,\cos pt}{r}$ no conviene a la cuestión, como se explicó
+más arriba.
+
+Estudiaremos, pues, en particular el caso en que la ley de atracción es tal que el
+potencial de la masa 1 colocada en el punto $(x',y',z')$ sea, a una distancia $r$,
+igual a $\dfrac{e^{-\sqrt{-1}\,\alpha r}}{r}$.
+
+\section{Principio de Huygens}
+
+\noindent\anclapar{98}\textbf{98. Principio de Huygens.} — Prosiguiendo el estudio
+de las analogías que presentan las funciones $\xi$ con el potencial newtoniano,
+podremos deducir de ellas, como lo hizo por primera vez Kirchhoff, el principio de
+Huygens como una generalización de una consecuencia del teorema de Green.
+
+Recordemos primero el enunciado de este teorema.
+
+Consideremos cierto volumen $\mathrm{T}$ limitado por una superficie cerrada
+$\mathrm{S}$: sean $d\tau$ un elemento del volumen $\mathrm{T}$, $d\omega$ un
+elemento de la superficie $\mathrm{S}$; $r$ es la distancia del punto $(x',y',z')$
+al centro de gravedad $(x,y,z)$ del elemento $d\omega$ de la superficie que limita
+el volumen. Las integrales dobles deben extenderse a todos los elementos $d\omega$
+de esta superficie; las integrales triples, a todos los elementos $d\tau$ de
+$\mathrm{T}$.
+
+Hay que distinguir dos casos:
+
+1.\textsuperscript{o} El punto $(x',y',z')$ es exterior al volumen $\mathrm{T}$;
+
+2.\textsuperscript{o} El punto $(x',y',z')$ es interior al volumen.
+
+Convengo, por último, en designar por $\xi'$ el valor de $\xi$ en el punto
+$(x',y',z')$. Se tiene, según el teorema de Green:
+\[
+\int\left(\xi\,\frac{d\varphi}{dn}-\varphi\,\frac{d\xi}{dn}\right)d\omega
+=\int(\xi\Delta\varphi-\varphi\Delta\xi)\,d\tau
+\]
+si las funciones $\xi$ y $\varphi$ son finitas y continuas, así como sus
+derivadas, en el interior del volumen $\mathrm{T}$.
+
+Supongamos ahora que, gozando todavía $\xi$ de todas estas propiedades, $\varphi$
+se haga infinita en un punto $(x',y',z')$ del interior del volumen, pero de tal
+manera que $\operatorname{\text{lím}}\varphi r=1$ para $r=0$. El enunciado del teorema debe entonces
+modificarse y hay que escribir:
+\[
+\int\left(\xi\,\frac{d\varphi}{dn}-\varphi\,\frac{d\xi}{dn}\right)d\omega
+=\int(\xi\Delta\varphi-\varphi\Delta\xi)\,d\tau-4\pi\xi',
+\]
+siendo $\xi'$ el valor de $\xi$ para $r=0$.
+
+Excluyamos, en efecto, del volumen $\mathrm{T}$ una esfera de radio muy pequeño
+$\varepsilon$ descrita desde el punto $(x',y',z')$ como centro. El teorema se aplica
+al volumen restante, a condición de añadir al primer miembro la integral extendida a
+esta esfera. La normal $n$ está dirigida siempre hacia el exterior del volumen y, por
+consiguiente, sobre la pequeña esfera, hacia su centro;
+$\dfrac{d\varphi}{dn}=-\dfrac{d\varphi}{dr}$ difiere entonces poco de
+$\dfrac{1}{\varepsilon^2}$ y, como la superficie es $4\pi\varepsilon^2$, el primer
+término tiende hacia $4\pi\xi'$; el segundo, en que $\varphi$ es del orden de
+$\dfrac{1}{\varepsilon}$, tiende hacia $0$. Pasando $4\pi\xi'$ al segundo miembro se
+obtiene la relación enunciada.
+
+Para aplicar este teorema al caso que nos ocupa, supongamos que $\xi$ verifique la
+ecuación:\footnote{La numeración vuelve a comenzar aquí en (1). Conservamos la
+numeración de Poincaré.~(N.~del T.)}
+\setcounter{equation}{0}
+\begin{equation}
+\tag{1}\label{eq:v2-07:6}
+\Delta\xi+\alpha^2\xi=0
+\end{equation}
+y que:
+\[
+\varphi=\frac{e^{-\sqrt{-1}\,\alpha r}}{r}\,;
+\]
+siendo $r$ la distancia de los dos puntos $(x',y',z')$ y $(x,y,z)$, se tendrá en
+efecto:
+\[
+\operatorname{\text{lím}}\varphi r=1\text{ para }r=0.
+\]
+
+Tendremos además:
+\begin{equation}
+\tag{2}\label{eq:v2-07:7}
+\Delta\varphi+\alpha^2\varphi=0,
+\end{equation}
+puesto que $\varphi$ es una de las soluciones halladas en el
+§\hyperlink{par.90}{90}.
+
+Multipliquemos (\hyperref[eq:v2-07:6]{1}) por $\varphi$, la segunda por $-\xi$ y
+sumemos:
+\[
+\varphi\Delta\xi-\xi\Delta\varphi=0.
+\]
+
+En la fórmula de Green, la integral del segundo miembro desaparecerá, pues, y
+quedará:\footnote{En el primer término de la integral el original imprime
+$\dfrac{d\varphi}{dn}$, sin el factor $\xi$; es una errata evidente.~(N.~del T.)}
+\[
+\int\left(\xi\,\frac{d\varphi}{dn}-\varphi\,\frac{d\xi}{dn}\right)d\omega=
+\left|\begin{array}{l}
+0,\\[6pt]
+-4\pi\xi'
+\end{array}\right.
+\]
+$0$, si el punto $(x',y',z')$ es exterior; $-4\pi\xi'$, si el punto es interior al
+volumen $\mathrm{T}$.
+
+Podemos además escribir, permutando los acentos:
+\[
+\int\left(\xi'\,\frac{d\varphi'}{dn}-\varphi'\,\frac{d\xi'}{dn}\right)d\omega'=
+\left|\begin{array}{l}
+0\\[6pt]
+-4\pi\xi
+\end{array}\right.
+\]
+$\xi'$ será el valor de $\xi$ en el punto $(x',y',z')$, centro de gravedad de
+$d\omega'$, es decir, en un punto de la superficie límite $\mathrm{S}$; $\varphi'$,
+que depende de $r$, es función a la vez de $x,y,z$ y de $x',y',z'$.
+
+\noindent\anclapar{99}\textbf{99.} ¿Se aplica todavía el teorema cuando el volumen
+$\mathrm{T}$ considerado es la porción del espacio exterior a cierta superficie
+$\mathrm{S}$?
+
+Sea $\mathrm{S}'$ una esfera cuyo radio $\mathrm{R}$ sea muy grande y pueda
+considerarse como un infinitamente grande de primer orden.
+
+Se podrá entonces aplicar el teorema al volumen $\mathrm{T}$ comprendido entre la
+superficie $\mathrm{S}$ y la esfera $\mathrm{S}'$, puesto que este volumen no se
+extiende al infinito. Se tendrá, pues:\footnote{En la segunda integral el original
+imprime $\dfrac{d\varphi'}{d}$, con la $n$ omitida.~(N.~del T.)}
+\[
+\int_{\mathrm{S}}\left(\xi'\,\frac{d\varphi'}{dn}-\varphi'\,\frac{d\xi'}{dn}\right)d\omega'
++\int_{\mathrm{S}'}\left(\xi'\,\frac{d\varphi'}{dn}-\varphi'\,\frac{d\xi'}{dn}\right)d\omega'
+=0\text{ o }-4\pi\xi
+\]
+la primera integral está extendida a la superficie $\mathrm{S}$ y la segunda a la
+esfera $\mathrm{S}'$. Para que el teorema se aplique a la región del espacio
+exterior a $\mathrm{S}$, basta que
+\[
+\operatorname{\text{lím}}\int_{\mathrm{S}'}\left(\xi'\,\frac{d\varphi'}{dn}
+-\varphi'\,\frac{d\xi'}{dn}\right)d\omega'=0,
+\]
+cuando $\mathrm{R}$ crece indefinidamente.
+
+Es claro, ante todo, que $\varphi'$ y $\dfrac{d\varphi'}{dn}$ son infinitamente
+pequeños de primer orden, y que se tiene, despreciando los infinitamente pequeños
+de segundo orden:
+\[
+\varphi'=\frac{e^{-\sqrt{-1}\,\alpha r}}{\mathrm{R}}\,;\qquad
+\frac{d\varphi'}{dn}=-\sqrt{-1}\,\alpha\,
+\frac{e^{-\sqrt{-1}\,\alpha r}}{\mathrm{R}}.
+\]
+
+Por otra parte, hemos visto al final del §\hyperlink{par.97}{97} que, si $\xi$
+representa la proyección sobre el eje de las $x$ del desplazamiento de una
+molécula de éter, se tendrá:
+\begin{equation}
+\tag{3}\label{eq:v2-07:8}
+\xi=\int\frac{\psi(x',y',z')\,e^{\sqrt{-1}\,pt}\,
+e^{-\sqrt{-1}\,\alpha r'}\,d\tau'}{r'},
+\end{equation}
+$d\tau'$ representa un elemento de volumen ocupado por las fuentes luminosas,
+$x',y',z'$ son las coordenadas de este elemento; $\psi$ es una función de
+$x',y',z'$, y $r'$ la distancia de $x,y,z$ a $x',y',z'$. Si el punto $x,y,z$ está
+sobre la esfera $\mathrm{S}'$, y el radio de esta esfera es muy grande,
+$\dfrac{1}{\mathrm{R}}$ diferirá muy poco de $\dfrac{1}{r'}$ y resultará, salvo
+infinitamente pequeños de segundo orden:\footnote{El original escribe $r$ en los
+exponentes de estas dos integrales, y $d\tau$ en la segunda, donde corresponde
+$r'$ y $d\tau'$, como en la ecuación
+(\hyperref[eq:v2-07:8]{3}).~(N.~del T.)}
+\[
+\xi'=\frac{1}{\mathrm{R}}\int\psi\,
+e^{\sqrt{-1}\,pt-\sqrt{-1}\,\alpha r'}\,d\tau'\,;\qquad
+\frac{d\xi'}{dn}=\frac{-i\alpha}{\mathrm{R}}\int\psi\,
+e^{\sqrt{-1}\,pt-\sqrt{-1}\,\alpha r'}\,d\tau'.
+\]
+
+Pues $\dfrac{dr'}{dn}$ es igual a 1 salvo infinitamente pequeños. La cantidad bajo
+el signo $\int$ es, pues, de tercer orden, y como la superficie de la esfera es
+muy grande, de segundo orden, la integral tiende hacia 0. \emph{El teorema es,
+pues, verdadero; pero, para que así sea, no basta que $\xi$ se anule en el
+infinito, es preciso además que sea de la forma}
+(\hyperref[eq:v2-07:8]{3}).
+En efecto, los términos de segundo orden de $\xi'\,\dfrac{d\varphi'}{dn}$ y de
+$\varphi'\,\dfrac{d\xi'}{dn}$ son ambos iguales a
+$-\sqrt{-1}\,\alpha\,\xi'\varphi'$ y se destruyen en la diferencia.
+
+De aquí resulta que, si se dan los valores de $\xi$ y de $\dfrac{d\xi}{dn}$ en
+todos los puntos de la superficie límite $\mathrm{S}$, la fórmula da el valor de
+$\xi$ en un punto cualquiera del volumen $\mathrm{T}$. Pero, en general, solo será
+posible darse arbitrariamente uno de los sistemas de valores, ya sea $\xi$, ya sea
+$\dfrac{d\xi}{dn}$, porque estas funciones están ligadas por una relación, que
+expresa que la integral es nula en un punto exterior.
+
+Además, en general es imposible calcular $\dfrac{d\xi'}{dn}$ cuando se da $\xi'$.
+
+\noindent\anclapar{100}\textbf{100.} Pero en el caso particular del movimiento del
+éter nos será posible, aprovechando la pequeñez de la longitud de onda, es decir,
+la magnitud de $\alpha$, calcular con una aproximación suficiente
+$\dfrac{d\xi'}{dn}$, dado $\xi'$.
+
+En el sistema de coordenadas curvilíneas $(u,v,w)$, que ya hemos empleado en el
+§\hyperlink{par.87}{87},\footnote{El original remite aquí al §88; estas coordenadas
+se introducen en el §\hyperlink{par.87}{87}.~(N.~del T.)} podemos representar $\xi$ por
+\[
+\xi'=\mathrm{A}e^{\sqrt{-1}\,p\left(t-\frac{w}{\mathrm{V}}\right)}
+\]
+$\mathrm{A}$ es una función de $(u,v,w)$ cuyas derivadas son todas finitas; el
+segundo factor, por el contrario, varía rápidamente, siendo $p$ muy grande
+\begin{gather*}
+\xi'=\mathrm{A}e^{\sqrt{-1}\,pt}\,e^{-\sqrt{-1}\,\alpha w}\\
+\frac{d\xi'}{dn}=\frac{d\mathrm{A}}{dn}\,e^{\sqrt{-1}\,pt}\,e^{-\sqrt{-1}\,\alpha w}
++\mathrm{A}e^{\sqrt{-1}\,pt}\left(-\sqrt{-1}\,\alpha\,
+e^{-\sqrt{-1}\,\alpha w}\right)\frac{dw}{dn}.
+\end{gather*}
+
+Siendo muy grande el factor $\alpha$, el primer término puede despreciarse frente
+al segundo y queda:
+\[
+\frac{d\xi'}{dn}=\xi'\,\frac{dw}{dn}\left(-\sqrt{-1}\,\alpha\right).
+\]
+
+Sea $\mathrm{S}$ la superficie considerada (fig.~\ref{fig:v2-07:1}); tracemos la
+superficie $w$ y la superficie infinitamente próxima $w+dw$. — Tracemos en el punto
+$\mathrm{M}$ de la intersección de $\mathrm{S}$ con $w$ la normal a $\mathrm{S}$:
+sea $\mathrm{M}_2$ el punto en que encuentra la superficie $w+dw$
+\[
+\mathrm{MM}_2=dn\,;
+\]
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/pdf/cap07-fig1.pdf}
+\caption{La superficie $\mathrm{S}$ cortada por las superficies $w$ y $w+dw$, con
+las normales $\mathrm{MM}_1$ a la superficie $w$ y $\mathrm{MM}_2$ a
+$\mathrm{S}$.}
+\label{fig:v2-07:1}
+\end{figure}
+
+\noindent tracemos igualmente la normal $\mathrm{MM}_1$ a la superficie $w$:
+\[
+\mathrm{MM}_1=dw
+\]
+\[
+\frac{dw}{dn}=\frac{\mathrm{MM}_1}{\mathrm{MM}_2}
+=\cos(\mathrm{M}_2\mathrm{MM}_1)=\cos\theta.
+\]
+
+Por consiguiente:\footnote{El original imprime
+$\dfrac{d\xi'}{dn}=\xi'\cos\theta$, omitiendo el factor
+$-\sqrt{-1}\,\alpha$, que sí figura en la sustitución
+siguiente.~(N.~del T.)}
+\[
+\frac{d\xi'}{dn}=-\sqrt{-1}\,\alpha\,\xi'\cos\theta.
+\]
+
+Por otra parte:
+\[
+\varphi'=\frac{e^{-\sqrt{-1}\,\alpha r}}{r},
+\]
+\[
+\frac{d\varphi'}{dn}=\frac{d\varphi'}{dr}\,\frac{dr}{dn}
+=\frac{d\varphi'}{dr}\cos\psi,
+\]
+siendo $\psi$ el ángulo bajo el cual la superficie $\mathrm{S}$ es cortada por la
+esfera de radio $r$ descrita desde el punto $(x,y,z)$ como
+centro.\footnote{Aquí $\psi$ designa un ángulo, y no la función $\psi(x',y',z')$
+de la ecuación (\hyperref[eq:v2-07:8]{3}).~(N.~del T.)}
+\[
+\frac{d\varphi'}{dn}=\left(-\sqrt{-1}\,\alpha\,
+\frac{e^{-\sqrt{-1}\,\alpha r}}{r}
+-\frac{e^{-\sqrt{-1}\,\alpha r}}{r^2}\right)\cos\psi.
+\]
+A causa de la magnitud de $\alpha$,\footnote{En la expresión anterior el original
+imprime el segundo miembro sin el factor $\cos\psi$ y con $r_2$ en lugar de
+$r^2$.~(N.~del T.)} el segundo término es despreciable y queda
+\[
+\frac{d\varphi'}{dn}=-\sqrt{-1}\,\alpha\,
+\frac{e^{-\sqrt{-1}\,\alpha r}}{r}\cos\psi.
+\]
+
+Sustituyamos en nuestra fórmula:
+\[
+\int\left[\xi'\left(-\sqrt{-1}\,\alpha\,
+\frac{e^{-\sqrt{-1}\,\alpha r}}{r}\cos\psi\right)
+-\frac{e^{-\sqrt{-1}\,\alpha r}}{r}
+\left(-\sqrt{-1}\,\alpha\,\xi'\cos\theta\right)\right]d\omega'
+=\begin{cases}-4\pi\xi\\[4pt] 0\end{cases}
+\]
+o bien:
+\[
+\int\xi'e^{-\sqrt{-1}\,\alpha r}\,\frac{d\omega'}{r}
+\left(-\sqrt{-1}\,\alpha\cos\psi+\sqrt{-1}\,\alpha\cos\theta\right)
+=\begin{cases}-4\pi\xi\\[4pt] 0\end{cases}
+\]
+
+En las aplicaciones se elige siempre como superficie $\mathrm{S}$ la superficie de
+la onda, propagándose la luz hacia el exterior; la normal correspondiente a las
+$w$ crecientes está dirigida hacia el exterior: en general se considera un punto
+del espacio exterior a $\mathrm{S}$; $\dfrac{d\xi}{dn}$ se refiere, pues, a la
+normal interior y hay que tomar $\theta=\pi$ o $\cos\theta=-1$.
+En efecto, siendo $\mathrm{T}$ el espacio exterior a $\mathrm{S}$, la normal $n$, que
+sale de $\mathrm{T}$, penetra en el interior de $\mathrm{S}$, mientras que la de las
+$w$ crecientes se aleja de él; las dos direcciones son opuestas. En cuanto a $\psi$,
+es el ángulo de $n$ con la prolongación del radio $r$ más allá de $\mathrm{S}$, o, lo
+que es lo mismo, el de la normal exterior con la recta que va del elemento $d\omega'$
+al punto $(x,y,z)$. El paréntesis se reduce, pues, a
+$-\sqrt{-1}\,\alpha\,(1+\cos\psi)$, y se tiene:
+\begin{enunciado}{Principio de Huygens (forma de Kirchhoff)}
+\[
+\int\frac{-\sqrt{-1}\,\alpha\,\xi'\,e^{-\sqrt{-1}\,\alpha r}\,(1+\cos\psi)}{r}\,
+d\omega'=\begin{cases}0\\[4pt] -4\pi\xi\end{cases}
+\]
+relación que expresa el principio de Huygens.
+\end{enunciado}
+
+Comparemos, en efecto, las consecuencias de esta relación con las del principio de
+Huygens tal como lo aplica Fresnel.
+
+\noindent\anclapar{101}\textbf{101.} Fresnel supone que $\xi$ es conocido sobre
+la superficie $\mathrm{S}$, por ejemplo, en la forma:
+\[
+\xi=\varphi(x',y',z')\,e^{\sqrt{-1}\,pt}\,;
+\]
+considera a continuación los puntos de $\mathrm{S}$ como centros de perturbación
+y se propone calcular cuál será la perturbación en un punto exterior
+$\mathrm{P}$ $(x,y,z)$ (fig.~\ref{fig:v2-07:2}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.38\textwidth]{figuras/pdf/cap07-fig2.pdf}
+\caption{La superficie $\mathrm{S}$, el punto $\mathrm{M}$ sobre ella y el punto
+exterior $\mathrm{P}$; $\psi$ es el ángulo de la normal en $\mathrm{M}$ con
+$\mathrm{MP}$.}
+\label{fig:v2-07:2}
+\end{figure}
+
+A este efecto, admite que la perturbación procedente del elemento $d\omega'$, de
+coordenadas $(x',y',z')$, situado sobre $\mathrm{S}$, está representada en el
+punto $\mathrm{P}$ por:
+\[
+\varphi(x',y',z')\,e^{\sqrt{-1}\,p\left(t-\frac{r}{\mathrm{V}}\right)}\,d\omega'\,
+\frac{f(\psi)}{r}\,;
+\]
+supone así que la amplitud de la perturbación varía en razón inversa de la
+distancia $r$ del punto $\mathrm{P}$ al punto $\mathrm{M}$ $(x',y',z')$, y que
+además varía con la dirección $\mathrm{MP}$ según cierta función $f(\psi)$ del
+ángulo $\psi$ que forma la normal a $d\omega'$ con $\mathrm{MP}$.
+
+Fresnel no hace por lo demás ninguna hipótesis sobre la forma de esta función
+$f$; supone solamente que pasa por un máximo para $\psi=0$; a causa de la
+magnitud de $\dfrac{p}{\mathrm{V}}=\alpha$,\footnote{El original dice «à cause de
+la petitesse de $\dfrac{p}{\mathrm{V}}=\alpha$»; $\alpha$ es, por el contrario,
+una cantidad muy grande, puesto que la longitud de onda es muy
+pequeña.~(N.~del T.)} el
+resultado será, por otra parte, independiente de la forma de $f$.
+
+Por último, para obtener la perturbación total, Fresnel hace a continuación la
+suma de las perturbaciones parciales; esta suma puede escribirse:
+\[
+\xi=\int\frac{f(\psi)\,\xi'\,e^{-\sqrt{-1}\,\alpha r}\,d\omega'}{r}.
+\]
+
+En efecto:
+\[
+\varphi(x',y',z')\,e^{\sqrt{-1}\,p\left(t-\frac{r}{\mathrm{V}}\right)}
+=\xi'\,e^{-\sqrt{-1}\,\alpha r}.
+\]
+
+Para identificar esta expresión de $\xi$ con la que hemos hallado, basta hacer en
+ella:
+\[
+f(\psi)=\frac{\sqrt{-1}\,\alpha}{4\pi}\,(1+\cos\psi).
+\]
+En efecto, la relación del §\hyperlink{par.100}{100}, dividida por $-4\pi$, da para un
+punto exterior
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{4\pi}\int
+\frac{(1+\cos\psi)\,\xi'\,e^{-\sqrt{-1}\,\alpha r}\,d\omega'}{r}.
+\]
+
+Solo que hay que observar bien que esta fórmula no es válida sino para un punto
+exterior a la superficie, es decir, que forme parte del volumen $\mathrm{T}$
+considerado; en un punto que no formara parte de este volumen la integral sería
+nula.
+
+Queda ahora calcular esta integral, lo que exige el conocimiento de $\xi'$.
+
+Fresnel supone que $\xi'$ es nulo sobre la pantalla y tiene en los demás puntos
+el mismo valor que si la pantalla no existiera; que en el interior de
+$\mathrm{S}$ la intensidad tiene también el mismo valor que en ausencia de la
+pantalla, y en fin, que las condiciones que deben cumplirse no dependen de la
+naturaleza de esta última.
+
+Hagamos para abreviar:
+\[
+\xi'\,(1+\cos\psi)=\mathrm{X}'.
+\]
+Hay que calcular:
+\[
+\int\frac{\mathrm{X}'e^{-\sqrt{-1}\,\alpha r}}{r}\,d\omega'.
+\]
+
+Desde el punto $\mathrm{P}$ como centro describamos una esfera de radio $r$ que
+corta a la superficie $\mathrm{S}$ según cierta curva $\mathrm{MN}$, y después
+otra de radio $r+dr$ que cortará a $\mathrm{S}$ según una curva
+$\mathrm{M'N'}$ infinitamente poco diferente de $\mathrm{MN}$; entre estas dos
+curvas se encuentra una banda infinitamente delgada. Consideremos la integral:
+\[
+\int\mathrm{X}'\,d\omega'
+\]
+extendida a todos los elementos de esta banda; esta integral será infinitamente
+pequeña, sea $r\sigma\,dr$; $r$ puede considerarse como una constante para todos
+los elementos de esta banda. Resultará entonces:\footnote{El original escribe la
+última integral como $\int\sigma'e^{\sqrt{-1}\,\alpha r}\,dr$; la simplificación
+por $r$ da $\sigma$, sin acento, y el exponente conserva el signo $-$, como en
+el §\hyperlink{par.102}{102}.~(N.~del T.)}
+\[
+\int\mathrm{X}'\,d\omega'\,\frac{e^{-\sqrt{-1}\,\alpha r}}{r}
+=\int r\sigma\,dr\,\frac{e^{-\sqrt{-1}\,\alpha r}}{r}
+=\int\sigma\,e^{-\sqrt{-1}\,\alpha r}\,dr.
+\]
+
+\noindent\anclapar{102}\textbf{102.} En lo que sigue tomaremos en general como
+superficie límite $\mathrm{S}$ una superficie de la onda, y la mayor parte del
+tiempo supondremos esférica esta onda.
+
+Sea, pues, $\mathrm{O}$ el centro de esta onda (fig.~\ref{fig:v2-07:3}),
+$\mathrm{P}$ el punto considerado, $(x,y,z)$ sus coordenadas, $\mathrm{M}$ el
+centro de gravedad de $d\omega'$, $(x',y',z')$ sus coordenadas; $r$ será la
+distancia $\mathrm{MP}$ y $\psi$ el ángulo que forma la normal $\mathrm{OM}$ a la
+esfera con $\mathrm{MP}$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.6\textwidth]{figuras/pdf/cap07-fig3.pdf}
+\caption{La onda esférica de centro $\mathrm{O}$, los meridianos que pasan por
+$\mathrm{Q}$ y $\mathrm{Q'}$ y los paralelos $r$ y $r+dr$, que recortan el
+cuadrilátero $abcd$.}
+\label{fig:v2-07:3}
+\end{figure}
+
+Unamos $\mathrm{PO}$; esta recta encuentra a la esfera en los puntos
+$\mathrm{Q}$ y $\mathrm{Q'}$. Si describimos desde el punto $\mathrm{P}$ como
+centro, como hace un momento, dos esferas de radio $r$ y $r+dr$, las dos curvas
+$\mathrm{MN}$, $\mathrm{M'N'}$ se reducirán a dos círculos menores de la esfera
+$\mathrm{S}$, que tienen por polo $\mathrm{Q}$, y que llamaremos para abreviar
+círculos $r$ y $r+dr$. Estos dos círculos menores limitarán una banda
+infinitamente delgada y tendremos
+\[
+\sigma r\,dr=\int\mathrm{X}'\,d\omega',
+\]
+estando extendida la integral a todos los elementos de la banda.
+
+Hagamos un cambio de coordenadas y tomemos para determinar la posición de un
+punto de la esfera $\mathrm{S}$ su distancia $r$ al punto $\mathrm{P}$, y el
+ángulo $\varphi$ que forma el plano $\mathrm{MOP}$ con un plano fijo que pasa
+también por $\mathrm{OP}$.
+
+Tracemos por $\mathrm{OP}$ dos planos infinitamente próximos $\varphi$ y
+$\varphi+d\varphi$; estos dos planos cortan a la esfera según dos meridianos que
+pasan por $\mathrm{Q}$ y $\mathrm{Q'}$. Estos dos meridianos y los dos paralelos
+$r$ y $r+dr$ recortan sobre la esfera un pequeño cuadrilátero $abcd$ que será el
+elemento $d\omega'$. Un cálculo muy sencillo muestra que
+\[
+d\omega'=\frac{\mathrm{R}}{a}\,r\,dr\,d\varphi,
+\]
+siendo $\mathrm{R}$ el radio de la esfera y $a$ la distancia $\mathrm{OP}$. En
+efecto, si $\gamma$ es el ángulo $\mathrm{MOP}$, el triángulo $\mathrm{MOP}$ da
+\[
+r^2=\mathrm{R}^2+a^2-2a\mathrm{R}\cos\gamma,\qquad
+r\,dr=a\mathrm{R}\sin\gamma\,d\gamma\,;
+\]
+por otra parte, los lados del cuadrilátero son $\mathrm{R}\,d\gamma$ y
+$\mathrm{R}\sin\gamma\,d\varphi$, de modo que
+$d\omega'=\mathrm{R}^2\sin\gamma\,d\gamma\,d\varphi$, y basta eliminar
+$\sin\gamma\,d\gamma$. Por
+consiguiente\footnote{A partir de aquí el original escribe $\mathrm{X}$, sin
+acento, en lugar de $\mathrm{X}'$.~(N.~del T.)}
+\[
+\sigma=\frac{\mathrm{R}}{a}\int\mathrm{X}\,d\varphi.
+\]
+
+Hay que fijar ahora los límites de esta integral.
+
+Si la esfera está enteramente iluminada, hay que integrar entre $\varphi=0$ y
+$\varphi=2\pi$.
+
+Si hay una pantalla, pueden presentarse dos casos: o bien el círculo $r$ está
+enteramente iluminado, y entonces hay que integrar también entre $0$ y $2\pi$;
+o bien el círculo $r$ está en parte sobre la pantalla y hay que integrar entre
+los valores de $\varphi$, $\varphi_1$ y $\varphi_2$, que corresponden a los
+bordes de la pantalla.
+
+Supongamos que hayamos calculado $\sigma$: tenemos
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{4\pi}\int\sigma\,e^{-\sqrt{-1}\,\alpha r}\,dr.
+\]
+
+Integremos por partes observando que
+\[
+e^{-\sqrt{-1}\,\alpha r}\,dr
+=-d\,\frac{e^{-\sqrt{-1}\,\alpha r}}{\sqrt{-1}\,\alpha}
+\]
+\[
+\xi=-\frac{\sigma}{4\pi}\,e^{-\sqrt{-1}\,\alpha r}
++\frac{1}{4\pi}\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr,
+\]
+donde
+\[
+\sigma'=\frac{d\sigma}{dr}.
+\]
+
+Para calcular el valor del término integrado, hay que saber cuál es el menor
+valor que puede tomar $r$. Pueden presentarse dos casos:
+
+1.\textsuperscript{o} El punto $\mathrm{Q}$ está sobre la parte iluminada de la
+esfera: el límite inferior de $r$ es entonces $\mathrm{PQ}$.
+
+Por otra parte, en la expresión
+\[
+\sigma=\frac{\mathrm{R}}{a}\int\mathrm{X}\,d\varphi,
+\]
+se puede mirar $\mathrm{X}$ como una constante sobre el círculo $r$, y resulta:
+\begin{align*}
+\sigma&=\frac{\mathrm{R}}{a}\,\mathrm{X}\int_0^{2\pi}d\varphi
+=2\pi\,\frac{\mathrm{R}}{a}\,\mathrm{X}\\
+&=2\pi\,\frac{\mathrm{R}}{a}\,\xi'_0\,(1+\cos\psi).
+\end{align*}
+
+Ahora bien, en el punto $\mathrm{Q}$,\footnote{El original dice «au point
+$\mathrm{O}$»; el punto donde $\psi=0$ es el polo $\mathrm{Q}$ ($\mathrm{O}$ es
+el centro de la onda).~(N.~del T.)} $\psi=0$ y $\cos\psi=1$, lo que da en
+definitiva
+\[
+\sigma=4\pi\,\frac{\mathrm{R}}{a}\,\xi'_0.
+\]
+
+En el límite inferior, el término enteramente conocido se reduce, pues, a:
+\[
+-\frac{\mathrm{R}}{a}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}.
+\]
+
+2.\textsuperscript{o} El punto $\mathrm{Q}$ está sobre la pantalla. $r_0$ es la
+más corta distancia de $\mathrm{P}$ al borde de la pantalla; para
+$r=r_0-\varepsilon$, el círculo $r_0-\varepsilon$ está por entero sobre la
+pantalla y $\sigma=0$; para $r=r_0+\varepsilon$, hay por el contrario un arco
+infinitamente pequeño del círculo sobre la porción iluminada; $\sigma$ es
+infinitamente pequeño y tiende hacia $0$ al mismo tiempo que $\varepsilon$; el
+término enteramente conocido es, pues, nulo en el límite inferior.
+
+Hay que hacer la misma discusión para el límite superior $r_1$.
+
+En efecto, si la esfera está enteramente iluminada, o al menos si el punto
+$\mathrm{Q'}$ está sobre la parte iluminada, $r_1=\mathrm{PQ'}$ y
+\[
+\sigma=2\pi\,\frac{\mathrm{R}}{a}\,\mathrm{X}
+=2\pi\,\frac{\mathrm{R}}{a}\,\xi'_0\,(1+\cos\psi)\,;
+\]
+solo que en el punto $\mathrm{Q'}$ se tiene\footnote{El original imprime «au
+point $\varphi'$»; se trata del punto $\mathrm{Q'}$.~(N.~del T.)}
+\[
+\psi=\pi\qquad\qquad\cos\psi=-1,
+\]
+y por consiguiente $\sigma$ es nulo.
+
+Si $\mathrm{Q'}$ está sobre la pantalla,\footnote{El original dice «Si
+$\mathrm{Q}$ est sur l'écran»; el caso opuesto al que acaba de examinarse, en
+que $r_1$ es la mayor distancia al borde, es el de $\mathrm{Q'}$ sobre la
+pantalla.~(N.~del T.)} $r_1$ es la mayor distancia de
+$\mathrm{P}$ al borde de la pantalla; para $r=r_1-\varepsilon$, hay sobre la
+parte iluminada un arco infinitamente pequeño del círculo $r_1-\varepsilon$; este
+arco tiende hacia $0$ al mismo tiempo que $\varepsilon$. Luego en el límite
+superior $\sigma$ es también nulo. — Estos resultados se extienden a los casos
+en que la superficie límite no es una esfera; cuando el punto no está sobre la
+pantalla, se halla, llamando $\mathrm{C}_1$ y $\mathrm{C}_2$ a los centros de
+curvatura principales situados sobre la normal $\mathrm{PQ}$
+\[
+\sigma=4\pi\,\xi'_0\,
+\sqrt{\frac{\mathrm{QC}_1\cdot\mathrm{QC}_2}{\mathrm{PC}_1\cdot\mathrm{PC}_2}}.
+\]
+En efecto, si $x$ e $y$ son las coordenadas de un punto próximo a $\mathrm{Q}$,
+contadas en el plano tangente según las direcciones principales, se tiene, como se
+verá en el §\hyperlink{par.113}{113},
+\[
+r=r_0+\frac{\mathrm{PC}_1}{2\,\mathrm{PQ}\cdot\mathrm{QC}_1}\,x^2
++\frac{\mathrm{PC}_2}{2\,\mathrm{PQ}\cdot\mathrm{QC}_2}\,y^2.
+\]
+La curva $r=\text{const.}$ es, pues, una elipse cuya área es
+\[
+2\pi r_0\,(r-r_0)\,
+\sqrt{\frac{\mathrm{QC}_1\cdot\mathrm{QC}_2}{\mathrm{PC}_1\cdot\mathrm{PC}_2}}\,;
+\]
+diferenciando se obtiene el área de la banda y, como $\mathrm{X}=2\xi'_0$ en el punto
+$\mathrm{Q}$, basta escribir que $\sigma r_0\,dr$ es el producto de esta área por
+$2\xi'_0$. Para la esfera, $\mathrm{QC}_1=\mathrm{QC}_2=\mathrm{R}$,
+$\mathrm{PC}_1=\mathrm{PC}_2=a$, y se vuelve a hallar $4\pi\,\dfrac{\mathrm{R}}{a}\,\xi'_0$.
+
+\noindent\anclapar{103}\textbf{103.} Volvamos al caso de la esfera. — Resulta
+de lo que precede que el término enteramente conocido es nulo en el límite
+superior, que en el límite inferior es nulo si el punto $\mathrm{Q}$ está sobre
+la pantalla, y si el punto $\mathrm{Q}$ no está sobre la pantalla, es igual a
+\[
+\frac{\mathrm{R}}{a}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}.
+\]
+En efecto, del valor del término integrado en el límite superior, que es nulo, hay que
+restar su valor en el límite inferior.
+
+En general la integral del segundo miembro es despreciable, y se tiene
+simplemente
+\[
+\xi=\frac{\mathrm{R}}{a}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}.
+\]
+
+En estas condiciones, $\xi$ tiene, pues, el mismo valor en el punto $\mathrm{P}$
+que en el punto $\mathrm{Q}$, salvo el factor
+$\dfrac{\mathrm{R}}{a}\,e^{-\sqrt{-1}\,\alpha r_0}$, que expresa la variación de
+la amplitud con la distancia $\left(\dfrac{\mathrm{R}}{a}\right)$ y la
+diferencia de fase $\left(e^{-\sqrt{-1}\,\alpha r_0}\right)$; se halla por
+consiguiente el mismo valor de $\xi$ que en la teoría geométrica de las sombras.
+
+— Si el punto $\mathrm{P}$ está en el interior de la esfera, $\mathrm{X}$ es
+nulo en el punto $\mathrm{Q'}$ y en el punto $\mathrm{Q}$, pues en cada uno de
+estos puntos $\psi=\pi$ y $\cos\psi=-1$; luego $\sigma=0$ y $\xi=0$.
+
+\noindent\anclapar{104}\textbf{104.} Puesto que despreciando la integral
+\[
+\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr
+\]
+volvemos a hallar las propiedades geométricas de las sombras, es esta integral la
+que debe representar la influencia de los fenómenos de difracción.
+
+La integración debe efectuarse entre los límites $r_0$ y $r_1$. Dividiremos este
+intervalo en intervalos parciales: en unos, $\sigma'$ permanecerá finito; en los
+otros, $\sigma'$ se hará muy grande, del orden de $\alpha$. Podremos despreciar
+los intervalos en que $\sigma'$ permanece finito, como vamos a mostrar.
+
+Sea, en efecto, $r_2-r_3$ uno de estos intervalos; podemos siempre admitir que
+$\sigma'$ varía constantemente en el mismo sentido, es decir, que $\sigma''$
+conserva siempre el mismo signo, sin lo cual no tendríamos más que subdividir el
+intervalo $r_2-r_3$ en intervalos parciales en que este signo no cambiara.
+
+Integremos por partes:
+\[
+\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr
+=-\frac{\sigma'\,e^{-\sqrt{-1}\,\alpha r}}{\sqrt{-1}\,\alpha}
++\frac{1}{\sqrt{-1}\,\alpha}\int\sigma''\,e^{-\sqrt{-1}\,\alpha r}\,dr.
+\]
+
+El término integrado es despreciable; en efecto, $e^{-\sqrt{-1}\,\alpha r}$ es
+de módulo igual a $1$;\footnote{El original dice que $e^{\sqrt{-1}\,\alpha r}$
+«est $<1$»; esta exponencial imaginaria tiene módulo igual a $1$. Las
+desigualdades que siguen, y las análogas de más adelante, deben entenderse entre
+módulos y con el signo $\leqq$.~(N.~del T.)} $\sigma'$ es finito; la razón $\dfrac{\sigma'}{\alpha}$ es despreciable,
+puesto que $\alpha$ es muy grande; por otra parte, puesto que $\sigma''$ tiene
+siempre el mismo signo:
+\[
+\int\sigma''\,e^{-\sqrt{-1}\,\alpha r}\,dr<\int\sigma''\,dr
+\]
+o bien
+\[
+\int\sigma''\,e^{-\sqrt{-1}\,\alpha r}\,dr<\sigma'_3-\sigma'_2
+\]
+esta cantidad es finita; su cociente por $\alpha$ es, pues, despreciable.
+En efecto, siendo el módulo de la exponencial igual a $1$, el de la primera integral no
+puede exceder de la integral de los valores absolutos de $\sigma''$, y esta es igual al
+valor absoluto de $\sigma'_3-\sigma'_2$, puesto que $\sigma''$ no cambia de signo.
+Nos bastará, por consiguiente, tener en cuenta los intervalos en que $\sigma'$
+se hace muy grande, del mismo orden de magnitud que $\alpha$.
+
+Representemos el borde de la pantalla: sean $\mathrm{M}_1$, $\mathrm{M}_2$ los
+puntos en que el círculo $r$ encuentra este borde (fig.~\ref{fig:v2-07:4}).
+
+$\mathrm{X}_1$, $\varphi_1$ los valores de $\mathrm{X}$ y de $\varphi$ en
+$\mathrm{M}_1$, $\mathrm{X}_2$, $\varphi_2$ esos valores en $\mathrm{M}_2$.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.42\textwidth]{figuras/pdf/cap07-fig4.pdf}
+\caption{Los círculos $r$ y $r+dr$, de polo $\mathrm{Q}$, y el borde de la
+pantalla, que encuentran en $\mathrm{M}_1$, $\mathrm{M}_2$ y $\mathrm{M}'_1$,
+$\mathrm{M}'_2$.}
+\label{fig:v2-07:4}
+\end{figure}
+
+Tendremos:
+\[
+\frac{a}{\mathrm{R}}\,\sigma=\int_{\varphi_1}^{\varphi_2}\mathrm{X}\,d\varphi.
+\]
+
+Demos a $r$ un incremento $dr$; obtenemos el círculo $r+dr$, que encuentra el
+borde de la pantalla en $\mathrm{M}'_1$ y $\mathrm{M}'_2$; el valor de $\varphi$
+en $\mathrm{M}'_1$ será $\varphi_1+d\varphi_1$, y en $\mathrm{M}'_2$,
+$\varphi_2+d\varphi_2$.
+
+Apliquemos la regla de las variaciones bajo el signo $\int$
+\[
+\frac{a}{\mathrm{R}}\,\sigma'=\int\frac{d\mathrm{X}}{dr}\,d\varphi
++\mathrm{X}_1\,\frac{d\varphi_1}{dr}-\mathrm{X}_2\,\frac{d\varphi_2}{dr}.
+\]
+No sabemos cómo varía $\mathrm{X}$, pero admitiremos que $\mathrm{X}$ varía muy
+lentamente a lo largo de la superficie, puesto que la fase debe permanecer la
+misma; $\dfrac{d\mathrm{X}}{dr}$ será finito y también
+$\displaystyle\int\frac{d\mathrm{X}}{dr}\,d\varphi$; este término será
+despreciable, puesto que no consideramos sino los intervalos en que $\sigma'$ es
+muy grande y podemos por consiguiente despreciar en la expresión de $\sigma'$ los
+términos que son solamente de magnitud finita.
+
+Supongamos que se recorra el borde de la pantalla en el sentido indicado por la
+flecha; sea $s$ el arco descrito en este sentido:
+\begin{gather*}
+\overline{\mathrm{M}'_2\mathrm{M}_2}=ds_2\\
+\overline{\mathrm{M}_1\mathrm{M}'_1}=ds_1
+\end{gather*}
+
+Cuando se camina en el sentido de la flecha, $\varphi_2$ disminuye en
+$d\varphi_2$, $\varphi_1$ aumenta en $d\varphi_1$.
+
+Hagamos\footnote{El original escribe $\varphi'_1=\dfrac{d\varphi}{ds}$, y más
+abajo señala los puntos $\mathrm{M}'_1$ y $\mathrm{M}_2$; se trata de la derivada
+$\varphi'$ y de sus valores en $\mathrm{M}_1$ y $\mathrm{M}_2$.~(N.~del T.)}
+\[
+\varphi'=\frac{d\varphi}{ds}
+\]
+y sean $\varphi'_1$ y $\varphi'_2$ los valores de $\varphi'$ respectivamente en
+los puntos $\mathrm{M}_1$ y $\mathrm{M}_2$
+\begin{gather*}
+d\varphi_1=\varphi'_1\,ds_1\\
+d\varphi_2=-\varphi'_2\,ds_2
+\end{gather*}
+y sustituyendo resultará:\footnote{El original escribe
+$d\varphi_2=\varphi'_2\,ds_2$ y omite $dr$ en el primer miembro de la relación
+que sigue. Por otra parte, la derivada de
+$\int_{\varphi_1}^{\varphi_2}\mathrm{X}\,d\varphi$ contiene
+$\mathrm{X}_2\,\dfrac{d\varphi_2}{dr}-\mathrm{X}_1\,\dfrac{d\varphi_1}{dr}$; los signos
+que da Poincaré, y que conservamos, suponen que el arco iluminado va de $\varphi_2$ a
+$\varphi_1$, es decir, que $\mathrm{Q}$ está sobre la pantalla; si $\mathrm{Q}$ está en la parte iluminada, la integral a lo largo
+del borde cambia de signo. La discusión de su orden de magnitud no se
+altera.~(N.~del T.)}
+\[
+\frac{a}{\mathrm{R}}\,\sigma'\,dr=\mathrm{X}_1\varphi'_1\,ds_1
++\mathrm{X}_2\varphi'_2\,ds_2,
+\]
+y multiplicando por $e^{-\sqrt{-1}\,\alpha r}$ e integrando:
+\[
+\frac{a}{\mathrm{R}}\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr
+=\int\mathrm{X}\,\varphi'\,e^{-\sqrt{-1}\,\alpha r}\,ds
+=\int\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}\,d\varphi,
+\]
+estando contada esta integral a lo largo del borde de la pantalla y solamente en
+los intervalos en que $\sigma'$ es del mismo orden de magnitud que $\alpha$.
+
+Supongamos, pues, que $\mathrm{M}_1\mathrm{M}_2$ sea un arco tal que $\sigma'$ y
+por consiguiente $\dfrac{d\varphi}{dr}$ sea del orden de $\alpha$: hay que ver si
+la integral
+\[
+\int_{\varphi_1}^{\varphi_2}\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}\,d\varphi
+\]
+será finita o no.
+
+Admitamos que $\varphi$ varíe siempre en el mismo sentido, de $\varphi_1$ a
+$\varphi_2$, y vaya por ejemplo creciendo: $d\varphi$ será $>0$. $\mathrm{X}$
+permanece inferior a cierta cantidad finita $\mathrm{L}$.
+$e^{-\sqrt{-1}\,\alpha r}$ es de módulo igual a $1$. Luego
+\[
+\int_{\varphi_1}^{\varphi_2}\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}\,d\varphi
+<\int_{\varphi_1}^{\varphi_2}\mathrm{L}\,d\varphi
+=\mathrm{L}\,(\varphi_2-\varphi_1).
+\]
+
+Por consiguiente, son necesarias dos condiciones para que la integral sea
+finita:\footnote{Aquí «finita» tiene el sentido de no despreciable, es decir, de
+una magnitud sensible.~(N.~del T.)}
+
+1.\textsuperscript{o} $\dfrac{d\varphi}{dr}$ debe ser del orden de $\alpha$;
+$\dfrac{dr}{d\varphi}$ del orden de $\dfrac{1}{\alpha}$ o de la longitud de onda
+$\lambda$;
+
+2.\textsuperscript{o} $\varphi_2-\varphi_1$, es decir, el ángulo bajo el cual se
+ve el arco $\mathrm{M}_1\mathrm{M}_2$ desde $\mathrm{Q}$, debe ser finito.
+
+Pueden presentarse dos casos:
+
+1.\textsuperscript{o} El arco $\mathrm{M}_1\mathrm{M}_2$ es finito: como $r$
+debe ser sensiblemente constante, es preciso que $\mathrm{M}_1\mathrm{M}_2$
+difiera poco de un arco de círculo;
+
+2.\textsuperscript{o} El arco $\mathrm{M}_1\mathrm{M}_2$ es infinitamente
+pequeño; para que se vea desde $\mathrm{Q}$ bajo un ángulo finito
+(fig.~\ref{fig:v2-07:5}), es necesario entonces que este arco pase muy cerca del
+punto $\mathrm{Q}$, y por consiguiente que la recta $\mathrm{OP}$ pase muy cerca
+del borde de la pantalla.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.3\textwidth]{figuras/pdf/cap07-fig5.pdf}
+\caption{El arco $\mathrm{M}_1\mathrm{M}_2$ visto desde el punto $\mathrm{Q}$.}
+\label{fig:v2-07:5}
+\end{figure}
+
+\noindent\anclapar{105}\textbf{105.} Supongamos que estas últimas condiciones se
+cumplan.
+
+Podremos tomar solamente las porciones de la pantalla vecinas a $\mathrm{Q}$,
+que son las únicas que tienen influencia, reducir la esfera a su plano tangente y
+el círculo $\mathrm{M}_1\mathrm{M}_2$ a una recta; en fin, puesto que no nos
+alejamos de $\mathrm{Q}$, considerar $\mathrm{X}$ como una constante, por ejemplo
+$\mathrm{X}=1$.
+
+Tracemos $\mathrm{QH}$ perpendicular al borde de la pantalla
+(fig.~\ref{fig:v2-07:6}). Hagamos:
+\begin{gather*}
+\mathrm{QH}=\delta\qquad\qquad\mathrm{MH}=x\qquad\qquad
+\widehat{\mathrm{MQH}}=\varphi\\
+\varphi=\operatorname{arc\,tg}\frac{x}{\delta}.
+\end{gather*}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.48\textwidth]{figuras/pdf/cap07-fig6.pdf}
+\caption{El borde rectilíneo de la pantalla, con el pie $\mathrm{H}$ de la
+perpendicular trazada desde $\mathrm{Q}$.}
+\label{fig:v2-07:6}
+\end{figure}
+
+Como, en cuanto uno se aparta por poco que sea de $\mathrm{Q}$, las porciones
+situadas más allá no tienen ya, por decirlo así, influencia, dará lo mismo
+conservar los límites precedentes o bien, lo que será más cómodo, tomar como
+límites $x=-\infty$ y $x=+\infty$, o $\varphi=-\dfrac{\pi}{2}$ y
+$\varphi=+\dfrac{\pi}{2}$. Tendremos así que calcular
+\[
+\int_{-\infty}^{+\infty}e^{-\sqrt{-1}\,\alpha r}\,d\varphi,
+\]
+donde los límites son los de la variable $x$.
+
+Sea $r_0=\mathrm{PH}$
+\[
+r=\sqrt{r_0^2+x^2}.
+\]
+
+Como $x$ es muy pequeño, podemos desarrollar el segundo miembro, limitándonos a
+los dos primeros términos:
+\[
+r=r_0+\frac{x^2}{2r_0},
+\]
+por otra parte:
+\[
+d\varphi=\frac{\delta\,dx}{x^2+\delta^2}.
+\]
+
+Sustituyendo en nuestra integral, toma la forma
+\[
+e^{-\sqrt{-1}\,\alpha r_0}\int_{-\infty}^{+\infty}
+e^{-\frac{\sqrt{-1}\,\alpha}{2r_0}x^2}\,\frac{\delta\,dx}{x^2+\delta^2},
+\]
+es la integral de Fresnel. Hemos visto (primer volumen, §93) cómo se le puede dar
+su forma habitual; pero no es esa la que quiero darle aquí.
+
+Por una transformación conveniente, se vuelve a hallar la fórmula dada por
+M.~Gilbert.
+
+Observemos, en efecto, que siendo par la función bajo el signo $\int$:
+\[
+\int_{-\infty}^{+\infty}e^{-\frac{\sqrt{-1}\,\alpha}{2r_0}x^2}\,
+\frac{\delta\,dx}{x^2+\delta^2}
+=2\int_0^{\infty}e^{-\frac{\sqrt{-1}\,\alpha}{2r_0}x^2}\,
+\frac{\delta\,dx}{x^2+\delta^2}
+\]
+lo que reduce a calcular
+\[
+\int_0^{\infty}e^{-\frac{\sqrt{-1}\,\alpha}{2r_0}x^2}\,
+\frac{\delta\,dx}{x^2+\delta^2}.
+\]
+$x$ describiendo el eje $\mathrm{OA}$ de las cantidades reales.
+
+Tracemos una recta $\mathrm{OB}$ inclinada $45^\circ$ sobre $\mathrm{OA}$ y desde
+el punto $\mathrm{O}$, con un radio muy grande, describamos el arco de círculo
+$\mathrm{AB}$ (fig.~\ref{fig:v2-07:7}). Como en el interior del sector
+$\mathrm{OAB}$ la integral no presenta ningún punto singular, es indiferente
+tomar el camino directo $\mathrm{OA}$ o el camino $\mathrm{OBA}$. Pero a lo largo
+de $\mathrm{BA}$, la integral es tanto más pequeña cuanto mayor es el radio
+$\mathrm{OA}$; no hay, pues, diferencia entre los dos caminos $\mathrm{OA}$ y
+$\mathrm{OB}$.
+En efecto, sobre este arco $x=\mathrm{L}e^{-\sqrt{-1}\,\theta}$, siendo $\mathrm{L}$ el
+radio y estando $\theta$ comprendido entre $0$ y $\dfrac{\pi}{4}$; el módulo de la
+exponencial es $e^{-\frac{\alpha\mathrm{L}^2}{2r_0}\sin2\theta}$, que no excede de $1$,
+y el de $\dfrac{\delta\,dx}{x^2+\delta^2}$ es a lo sumo
+$\dfrac{\delta\mathrm{L}\,d\theta}{\mathrm{L}^2-\delta^2}$; la integral no excede, pues,
+de $\dfrac{\pi\delta\mathrm{L}}{4(\mathrm{L}^2-\delta^2)}$, que tiende hacia $0$ cuando
+$\mathrm{L}$ crece indefinidamente. Los polos $x=\pm\sqrt{-1}\,\delta$ son, por lo
+demás, exteriores al sector.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.45\textwidth]{figuras/pdf/cap07-fig7.pdf}
+\caption[El sector $\mathrm{OAB}$ en el plano de la variable compleja.]{El sector
+$\mathrm{OAB}$, de ángulo $45^\circ$, en el plano de la variable compleja. El
+original traza $\mathrm{OB}$ por encima de $\mathrm{OA}$; aquí se traza por debajo,
+a $-45^\circ$, que es la recta sobre la que $y$ es real en la sustitución que
+sigue.~(N.~del T.)}
+\label{fig:v2-07:7}
+\end{figure}
+
+Hagamos:
+\[
+\frac{\alpha x^2}{2r_0}=-\sqrt{-1}\,y^2
+\]
+o bien:
+\[
+x=\sqrt{-\sqrt{-1}}\;y\,\sqrt{\frac{2r_0}{\alpha}}
+\]
+$y$ será real cuando se vaya de $\mathrm{O}$ a $\mathrm{B}$; como se tiene entonces
+\[
+dx=\sqrt{-\sqrt{-1}}\,\sqrt{\frac{2r_0}{\alpha}}\,dy,\qquad
+x^2+\delta^2=\delta^2-\sqrt{-1}\,y^2\,\frac{2r_0}{\alpha},
+\]
+la integral se escribirá:\footnote{En esta integral el original omite el factor
+$\sqrt{-\sqrt{-1}}$ procedente de $dx$, y en la siguiente escribe
+$e^{-\sqrt{-1}\,y^2}$ en lugar de $e^{-y^2}$.~(N.~del T.)}
+\[
+\int_0^{\infty}\frac{e^{-y^2}\,\delta\,\sqrt{-\sqrt{-1}}\,
+\sqrt{\dfrac{2r_0}{\alpha}}\,dy}
+{\delta^2-\sqrt{-1}\,y^2\,\dfrac{2r_0}{\alpha}}.
+\]
+
+Hagamos, por último:
+\[
+\frac{2r_0}{\alpha\delta^2}=\beta^2,
+\]
+hallamos, dividiendo por $\delta^2$ los dos términos de la fracción:
+\[
+\int_0^{\infty}\frac{e^{-y^2}\,\sqrt{-\sqrt{-1}}\,\beta\,dy}
+{1-\sqrt{-1}\,y^2\beta^2}
+\]
+es la forma dada por M.~Gilbert, salvo las notaciones.
+
+Para que la integral sea sensible, es preciso que $\delta$ sea muy pequeño. En
+efecto, estando $\beta$ como factor, es necesario que $\beta$ sea finito, lo que
+exige que $2r_0$ y $\alpha\delta^2$ sean del mismo orden de magnitud.
+$\delta^2$ debe, pues, ser del mismo orden que $\dfrac{r_0}{\alpha}$ o que
+$r_0\lambda$; $\delta$ será del orden de $\sqrt{r_0\lambda}$.
+
+Como $r_0$ es del orden de nuestras unidades habituales, se ve que la anchura de
+las franjas será comparable a la raíz cuadrada de la longitud de onda.
+
+Si $r_0$ se hace del mismo orden de magnitud que $\delta$, $\delta^2$ es del
+orden de $\dfrac{\delta}{\alpha}$ y $\delta$ del orden de $\dfrac{1}{\alpha}$ o
+de $\lambda$; las franjas se hacen, pues, cada vez más finas cuando uno se
+aproxima a la pantalla.
+
+\section[Ondas reflejadas o refractadas]{Principio de Huygens aplicado a las ondas reflejadas o refractadas}
+
+\noindent\anclapar{106}\textbf{106. Principio de Huygens aplicado a las ondas
+reflejadas o refractadas.} — En el estudio que acabamos de hacer del principio de
+Huygens, hemos supuesto que la luz salida de la fuente llegaba al punto
+$\mathrm{P}$ sin haber sufrido ni reflexión ni refracción.
+
+El principio puede extenderse a los casos en que las ondas se han reflejado o
+refractado. Pero en las aplicaciones hay que sustituir la exponencial
+$e^{-\sqrt{-1}\,\alpha r}$ por la exponencial $e^{-\sqrt{-1}\,p\tau}$, donde
+$\tau$ representa el tiempo que emplea la luz en ir de la fuente al punto
+$\mathrm{P}$, teniendo en cuenta los medios refringentes.
+
+La demostración puede hacerse como precedentemente, pero es más complicada,
+porque es imposible separar entonces las tres componentes $\xi,\eta,\zeta$. —
+Admitiremos, pues, el resultado sin repetir la demostración (la demostración es
+análoga a la que hemos dado en la \emph{Théorie de l'Élasticité}, §50).
+
+\section{Corrección relativa a las líneas focales}
+
+\noindent\anclapar{107}\textbf{107. Corrección relativa a las líneas focales.} —
+M.~Gouy, en un trabajo reciente, ha mostrado que en el cálculo de la cantidad
+$r$ era necesario introducir una corrección relativa a las líneas focales.
+Recordemos lo que son las líneas focales.
+
+Sean $\mathrm{S}$ la superficie de la onda, $\mathrm{M}$ un punto de esta
+superficie; la normal a $\mathrm{S}$ en el punto $\mathrm{M}$ será un rayo
+luminoso. Sean $\mathrm{C}_1$ y $\mathrm{C}_2$ los centros de curvatura
+principales situados sobre esta normal (fig.~\ref{fig:v2-07:8}); consideremos los
+puntos infinitamente próximos a $\mathrm{M}$ y el haz de las normales trazadas
+por cada uno de ellos. Este haz forma un pincel de rayos luminosos
+extremadamente fino. Un plano perpendicular a $\mathrm{C}_1\mathrm{C}_2$
+determina en este haz una sección que, en general, será infinitamente pequeña. Si
+este plano pasa por $\mathrm{C}_1$ o por $\mathrm{C}_2$, esta sección se reduce a
+una línea infinitamente pequeña que se llama línea focal. Si los puntos
+$\mathrm{C}_1$ y $\mathrm{C}_2$ están confundidos, la sección se reduce a un
+punto, que es un foco.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.45\textwidth]{figuras/pdf/cap07-fig8.pdf}
+\caption{La superficie de onda $\mathrm{S}$ y las tres posiciones del punto
+$\mathrm{P}$, sobre la normal en $\mathrm{M}$, respecto de los centros de
+curvatura $\mathrm{C}_1$ y $\mathrm{C}_2$.}
+\label{fig:v2-07:8}
+\end{figure}
+
+La corrección que hay que hacer es la siguiente:
+
+De la diferencia de fase $\delta$ que resulta de la diferencia de marcha
+$\Delta$, hay que restar $\dfrac{\pi}{2}$ si uno de los rayos que interfieren ha
+pasado por una línea focal; hay que restar $\pi$ si ha pasado por un foco.
+
+M.~Gouy ha dado de ello una demostración experimental repitiendo la experiencia de
+los espejos de Fresnel con un espejo plano y un espejo cóncavo; las franjas
+observadas más allá del centro de curvatura del espejo presentan una franja
+central negra.
+
+Ha dado igualmente de este hecho una demostración analítica que voy a reproducir
+con modificaciones bastante grandes.
+
+1. \emph{Ondas esféricas.} — Consideremos cierta función $\mathrm{F}(r)$ sujeta a
+las condiciones siguientes: $\mathrm{F}(r)$ es nula para todo valor de
+$r$,\footnote{El original dice «pour toute valeur de $x$»; la variable es
+$r$.~(N.~del T.)} salvo los comprendidos entre dos límites determinados $r_0$ y
+$r_1$; además, $\mathrm{F}(r_0)=\mathrm{F}(r_1)=0$.
+
+Supongamos que una función $\xi$ de $r$ y de $t$ sea solución de la ecuación
+fundamental
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi,
+\]
+que para $t=0$ se reduzca a
+\[
+\frac{\mathrm{F}(r)}{r},
+\]
+y por consiguiente sea nula para todo valor de $r$ no comprendido entre $r_0$ y
+$r_1$; que para $t=0$ se tenga
+\[
+\frac{d\xi}{dt}=\mathrm{V}\,\frac{\mathrm{F}'(r)}{r},
+\]
+en fin, que $\xi$, finita y continua en todo el espacio, así como sus derivadas,
+se anule en el infinito; esta función $\xi$ estará enteramente determinada, como
+hemos visto en el §\hyperlink{par.95}{95}. Si esta función existe, no hay más que
+una sola. Ahora bien, la función\footnote{Poincaré vuelve a comenzar aquí en (1)
+la numeración de sus ecuaciones. Conservamos la numeración de
+Poincaré.~(N.~del T.)}
+\setcounter{equation}{0}
+\begin{equation}
+\xi=\frac{\mathrm{F}(\mathrm{V}t+r)-\mathrm{F}(\mathrm{V}t-r)}{r}
+\tag{1}\label{eq:v2-07:9}
+\end{equation}
+satisface la ecuación fundamental; permanece finita y continua, así como sus
+derivadas, en todo el espacio; no podría haber duda sino para el origen, es decir,
+para $r=0$.
+
+Pero para $r=0$ los dos términos del numerador se destruyen; luego el numerador y
+el denominador se anulan simultáneamente y, por consiguiente, $\xi$ permanece
+finita en la vecindad del origen e incluso puede, si $r$ es bastante pequeño,
+desarrollarse según las potencias crecientes de $r$ y también de $(x,y,z)$. En
+efecto, el numerador cambia de signo cuando se cambia $r$ en $-r$: luego su
+desarrollo por la fórmula de Maclaurin no contiene más que potencias impares de
+$r$. Como hay que dividir por $r$, el cociente $\xi$ no encerrará más que
+potencias pares; se desarrollará, pues, según las potencias de $r^2$ y, por
+consiguiente, según las potencias de $x^2+y^2+z^2$.
+Se tiene, en efecto,
+\[
+\xi=2\left[\mathrm{F}'(\mathrm{V}t)+\frac{r^2}{1\cdot2\cdot3}\,
+\mathrm{F}'''(\mathrm{V}t)+\cdots\right].
+\]
+Por otra parte, la función (\hyperref[eq:v2-07:9]{1}) es de la forma hallada en el
+§\hyperlink{par.90}{90}, con $f_1(r+\mathrm{V}t)=\mathrm{F}(\mathrm{V}t+r)$ y
+$f(r-\mathrm{V}t)=-\mathrm{F}(\mathrm{V}t-r)$; por eso satisface la ecuación
+fundamental.
+
+Para $t=0$,
+\[
+\xi=\frac{\mathrm{F}(r)-\mathrm{F}(-r)}{r}.
+\]
+
+Pero siendo $\mathrm{F}(r)$ nula para todo valor de $r$ no comprendido entre los
+valores positivos $r_0$ y $r_1$, es \emph{a fortiori} nula para los valores
+negativos de $r$: luego $\mathrm{F}(-r)=0$ y
+\[
+(\xi)_{t=0}=\frac{\mathrm{F}(r)}{r}.
+\]
+
+Del mismo modo
+\[
+\left(\frac{d\xi}{dt}\right)_{t=0}
+=\mathrm{V}\,\frac{\mathrm{F}'(r)-\mathrm{F}'(-r)}{r},
+\]
+y como $\mathrm{F}'(-r)=0$
+\[
+\left(\frac{d\xi}{dt}\right)_{t=0}=\mathrm{V}\,\frac{\mathrm{F}'(r)}{r}.
+\]
+
+La función (\hyperref[eq:v2-07:9]{1}) satisface, pues, todas las condiciones del
+problema. Ahora bien, hemos visto que este problema no puede admitir más que una
+sola solución; luego la función (\hyperref[eq:v2-07:9]{1}) es la solución única
+del problema propuesto.
+
+\noindent\anclapar{108}\textbf{108.} Supongamos primero que
+\[
+\mathrm{V}t<r_0,
+\]
+se tendrá \emph{a fortiori}
+\[
+\mathrm{V}t-r<r_0,
+\]
+y por consiguiente
+\[
+\mathrm{F}(\mathrm{V}t-r)=0\,;
+\]
+queda
+\[
+\xi=\frac{\mathrm{F}(\mathrm{V}t+r)}{r}.
+\]
+
+Este valor de $\xi$ representa una onda esférica convergente, es decir, que se
+propaga hacia el centro de la esfera.
+
+Si por el contrario
+\[
+\mathrm{V}t>r_1\qquad\text{o}\qquad\mathrm{V}t+r>r_1
+\]
+es entonces
+\[
+\mathrm{F}(\mathrm{V}t+r)=0,
+\]
+y
+\[
+\xi=-\frac{\mathrm{F}(\mathrm{V}t-r)}{r}.
+\]
+
+La onda es divergente, es decir, se propaga alejándose del centro de la esfera.
+Para
+\[
+r_0<\mathrm{V}t<r_1,
+\]
+tendremos una combinación de las dos.
+
+Vemos, pues, que $\xi$ cambia de signo cuando la onda esférica de convergencia se
+vuelve divergente. — Supongamos, para fijar las ideas, que en el tiempo $t=t_0$,
+$r=r_0$, es decir, que la onda esté en $\mathrm{M}_0$, y que en el tiempo
+$t=t_1$, $r=r_1$, la onda esté en $\mathrm{M}_1$,\footnote{El original dice aquí
+$\mathrm{M}_0$; se trata del punto $\mathrm{M}_1$, como muestran la figura y lo
+que sigue.~(N.~del T.)} del otro lado del centro $\mathrm{O}$
+(fig.~\ref{fig:v2-07:9}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.42\textwidth]{figuras/pdf/cap07-fig9.pdf}
+\caption{Los puntos $\mathrm{M}_0$ y $\mathrm{M}_1$, a uno y otro lado del centro
+$\mathrm{O}$ de la onda esférica.}
+\label{fig:v2-07:9}
+\end{figure}
+
+Si
+\[
+\mathrm{V}\,(t_1-t_0)=r_0+r_1
+\]
+la onda habrá recorrido, durante el tiempo $(t_1-t_0)$, el camino $r_0+r_1$.
+
+En el punto $\mathrm{M}_0$, en el instante $t_0$, la onda es convergente
+\[
+\xi=\frac{\mathrm{F}(\mathrm{V}t_0+r_0)}{r_0}.
+\]
+
+En el punto $\mathrm{M}_1$, en el instante $t_1$, la onda es divergente
+\[
+\xi=-\frac{\mathrm{F}(\mathrm{V}t_1-r_1)}{r_1}
+=-\frac{\mathrm{F}(\mathrm{V}t_0+r_0)}{r_1},
+\]
+puesto que la relación $\mathrm{V}\,(t_1-t_0)=r_0+r_1$ da
+$\mathrm{V}t_1-r_1=\mathrm{V}t_0+r_0$.
+
+Por consiguiente, el valor de $\xi$ en el punto $\mathrm{M}_1$ en el instante
+$t_1$ es el mismo que en el punto $\mathrm{M}_0$ en el instante $t_0$, salvo el
+factor $\dfrac{r_0}{r_1}$ \emph{y salvo el signo};\footnote{El original imprime el factor
+$\dfrac{r_1}{r_0}$; las dos expresiones anteriores muestran que es
+$\dfrac{r_0}{r_1}$.~(N.~del T.)} hay, pues, una
+diferencia de fase de $\pi$, correspondiente a un retardo de
+$\dfrac{\lambda}{2}$. Tendremos, pues, que introducir esta corrección cuando una
+onda pase por un foco. Podría objetarse que una onda de esta naturaleza, es
+decir, tal que $\xi,\eta,\zeta$ sean funciones de $t$ y de $r$ solamente, no
+podría ser transversal, pero es fácil extender el resultado a una onda esférica
+cualquiera.
+
+\noindent\anclapar{109}\textbf{109.} Si hubiéramos escogido para $\xi$ la forma
+siguiente:
+\[
+\xi=\frac{d}{dx}\,\frac{\mathrm{F}(\mathrm{V}t+r)-\mathrm{F}(\mathrm{V}t-r)}{r},
+\]
+$\xi$ verificaría todavía la ecuación fundamental, sería finita y continua, así
+como sus derivadas, incluso para $r=0$. Para
+\[
+\mathrm{V}t<r_0
+\]
+se tiene
+\[
+\xi=\frac{d}{dx}\,\frac{\mathrm{F}(\mathrm{V}t+r)}{r},
+\]
+la onda es convergente.
+La derivación con respecto a $x$ puede, en efecto, permutarse con las que figuran en la
+ecuación fundamental, y, como la función derivada se desarrolla según las potencias de
+$x^2+y^2+z^2$, sus derivadas permanecen finitas en el origen.
+
+Para
+\[
+\mathrm{V}t>r_1
+\]
+\[
+\xi=-\frac{d}{dx}\,\frac{\mathrm{F}(\mathrm{V}t-r)}{r}
+\]
+la onda es divergente.\footnote{En esta última expresión el original omite el
+signo $-$, sin el cual no habría el cambio de signo que se afirma a
+continuación.~(N.~del T.)}
+
+$\xi$ cambia también de signo cuando la onda cambia de naturaleza al pasar por un
+foco.
+
+Seríamos conducidos a las mismas conclusiones tomando para $\xi$ una derivada de
+orden cualquiera, tomada un número cualquiera de veces con respecto a cada una de
+las variables $(x,y,z)$, de
+$\dfrac{\mathrm{F}(\mathrm{V}t+r)-\mathrm{F}(\mathrm{V}t-r)}{r}$, o incluso una
+combinación lineal de estas derivadas. Estas conclusiones se aplican también a
+una onda esférica cualquiera que, como hemos visto en el
+§\hyperlink{par.82}{82},\footnote{El original remite al número~90; las
+combinaciones lineales de derivadas se trataron en el número~82.~(N.~del T.)}
+puede siempre ponerse bajo esta forma; $\xi,\eta$ y $\zeta$ igualadas a
+combinaciones lineales de las derivadas de funciones de $r$ y de $t$.
+
+\section{Paso de las ondas por una línea focal}
+
+\noindent\anclapar{110}\textbf{110. Paso de las ondas por una línea focal.} —
+Vamos a considerar primero un caso particular sencillo, el de las ondas
+cilíndricas.
+
+Sea $\rho$ la distancia del punto $(x,y,z)$ al eje de las $x$
+\[
+\rho^2=y^2+z^2.
+\]
+
+Si se tiene
+\[
+\xi=f(\rho,t)
+\]
+la onda será cilíndrica; las superficies de onda serán cilindros que tienen
+$\mathrm{O}x$ por eje.
+
+Por un cálculo fácil se halla
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\left(\frac{d^2\xi}{d\rho^2}
++\frac{1}{\rho}\,\frac{d\xi}{d\rho}\right)
+\]
+o bien\footnote{La numeración vuelve a comenzar aquí en (1). Conservamos la
+numeración de Poincaré.~(N.~del T.)}
+\setcounter{equation}{0}
+\begin{equation}
+\frac{\rho}{\mathrm{V}^2}\,\frac{d^2\xi}{dt^2}-\rho\,\frac{d^2\xi}{d\rho^2}
+-\frac{d\xi}{d\rho}=0.
+\tag{1}\label{eq:v2-07:10}
+\end{equation}
+En efecto, $\xi$ no depende de $x$, y se tiene
+\[
+\frac{d\xi}{dy}=\frac{y}{\rho}\,\frac{d\xi}{d\rho},\qquad
+\frac{d^2\xi}{dy^2}=\frac{y^2}{\rho^2}\,\frac{d^2\xi}{d\rho^2}
++\left(\frac{1}{\rho}-\frac{y^2}{\rho^3}\right)\frac{d\xi}{d\rho}\,;
+\]
+sumando a esta expresión la que se obtiene cambiando $y$ en $z$, se halla
+$\Delta\xi=\dfrac{d^2\xi}{d\rho^2}+\dfrac{1}{\rho}\,\dfrac{d\xi}{d\rho}$.
+
+Digo que
+\[
+\xi=\int_{-1}^{+1}\frac{\mathrm{F}(z\rho+\mathrm{V}t)\,dz}{\sqrt{1-z^2}}
+\]
+es la integral de esta ecuación, siendo $z$ una variable de integración, y no ya la
+coordenada del mismo nombre.
+
+La integral general debería contener dos funciones arbitrarias; pero la que hemos
+dado es la más general entre las integrales de la ecuación que permanecen finitas
+para $\rho=0$. Verifiquemos que $\xi$ es en efecto una solución de la ecuación
+(\hyperref[eq:v2-07:10]{1}):\footnote{El original imprime $r^2\mathrm{F}''$ en la expresión de
+$\dfrac{d^2\xi}{d\rho^2}$, $z\mathrm{F}''$ en la de $\dfrac{d\xi}{d\rho}$ y
+$-z\mathrm{F}''$ en el corchete; deben ser $z^2\mathrm{F}''$, $z\mathrm{F}'$ y
+$-z\mathrm{F}'$.~(N.~del T.)}
+\begin{gather*}
+\frac{d^2\xi}{dt^2}=\int_{-1}^{+1}\frac{\mathrm{V}^2\mathrm{F}''\,dz}
+{\sqrt{1-z^2}}\\
+\frac{d^2\xi}{d\rho^2}=\int_{-1}^{+1}\frac{z^2\mathrm{F}''\,dz}{\sqrt{1-z^2}}\\
+\frac{d\xi}{d\rho}=\int_{-1}^{+1}\frac{z\mathrm{F}'\,dz}{\sqrt{1-z^2}}.
+\end{gather*}
+
+Sustituyamos en la ecuación (\hyperref[eq:v2-07:10]{1}); es preciso que
+\[
+\int_{-1}^{+1}\frac{dz}{\sqrt{1-z^2}}\left[\rho\,\mathrm{F}''\,(1-z^2)
+-z\mathrm{F}'\right]=0.
+\]
+
+Ahora bien
+\[
+\int dz\left(\rho\,\mathrm{F}''\sqrt{1-z^2}
+-\frac{z\mathrm{F}'}{\sqrt{1-z^2}}\right)
+=\sqrt{1-z^2}\;\mathrm{F}'(z\rho+\mathrm{V}t)
+\]
+esta expresión se anula en los dos límites $-1$ y $+1$.
+En efecto, las derivadas de $\sqrt{1-z^2}$ y de $\mathrm{F}'(z\rho+\mathrm{V}t)$ con
+respecto a $z$ son $-\dfrac{z}{\sqrt{1-z^2}}$ y $\rho\,\mathrm{F}''$; la derivada del
+producto es, pues, la función bajo el signo $\int$.
+
+— Como suponemos el movimiento periódico, vamos a dar a la función arbitraria
+$\mathrm{F}$ una forma particular.
+
+Teniendo $p$ siempre la misma significación y siendo $\alpha$ igual a
+$\dfrac{p}{\mathrm{V}}=\dfrac{2\pi}{\lambda}$, haremos:
+\[
+\mathrm{F}(z\rho+\mathrm{V}t)=\cos(\alpha z\rho+\alpha\mathrm{V}t)
+=\cos(\alpha z\rho+pt).
+\]
+
+Entonces $\xi$ se convertirá en:
+\begin{align*}
+\xi&=\int_{-1}^{+1}\frac{\cos(\alpha z\rho+pt)\,dz}{\sqrt{1-z^2}}\\
+&=\int_{-1}^{+1}\frac{\cos\alpha z\rho\,dz}{\sqrt{1-z^2}}\,\cos pt
+-\int_{-1}^{+1}\frac{\sin\alpha z\rho\,dz}{\sqrt{1-z^2}}\,\sin pt.
+\end{align*}
+
+La segunda integral es nula, pues la segunda función bajo el signo $\int$ es
+impar, y los límites son iguales y de signo contrario.
+
+Queda, pues
+\[
+\xi=\int_{-1}^{+1}\frac{\cos\alpha z\rho}{\sqrt{1-z^2}}\,dz\,\cos pt,
+\]
+de donde
+\[
+\frac{d^2\xi}{dt^2}=-p^2\xi.
+\]
+
+Sustituyamos este valor en la ecuación (\hyperref[eq:v2-07:10]{1}) y dividamos por
+$-\rho$:\footnote{El original imprime
+$\dfrac{1}{\rho}\,\dfrac{d^2\xi}{d\rho^2}$ en el segundo término; debe ser
+$\dfrac{1}{\rho}\,\dfrac{d\xi}{d\rho}$.~(N.~del T.)}
+\[
+\alpha^2\xi+\frac{1}{\rho}\,\frac{d\xi}{d\rho}+\frac{d^2\xi}{d\rho^2}=0.
+\]
+
+Volvemos a caer en la ecuación que define la función de Bessel, luego:
+\[
+\xi=\mathrm{J}_0(\alpha\rho)\,;
+\]
+es la única entre las integrales de esta ecuación lineal que se reduce a 1 para
+$\rho=0$. Por otra parte:
+\[
+(\xi)_{\rho=0}=\int_{-1}^{+1}\frac{dz}{\sqrt{1-z^2}}\,\cos pt=\pi\cos pt,
+\]
+como se ve haciendo $z=\sin\theta$, lo que reduce la integral a
+$\displaystyle\int_{-\frac{\pi}{2}}^{+\frac{\pi}{2}}d\theta$; y $\xi$ no difiere de
+$\mathrm{J}_0(\alpha\rho)$ sino por un factor independiente de $\rho$.
+
+Por consiguiente:
+\[
+\xi=\mathrm{J}_0(\alpha\rho)\,\pi\cos pt.
+\]
+
+Busquemos un valor aproximado de $\mathrm{J}_0(\rho)$ cuando $\rho$ se hace muy
+grande:
+\[
+\pi\,\mathrm{J}_0(\rho)=\int_{-1}^{+1}\frac{\cos z\rho}{\sqrt{1-z^2}}\,dz
+=2\int_0^1\frac{\cos(z\rho)}{\sqrt{1-z^2}}\,dz
+\]
+puesto que la función bajo el signo $\int$ es par. Haciendo:
+\[
+\varphi=\int_0^1\frac{e^{\sqrt{-1}\,z\rho}}{\sqrt{1-z^2}}\,dz
+\]
+podemos escribir:
+\[
+\frac{\pi}{2}\,\mathrm{J}_0(\rho)=\text{parte real de }\varphi.
+\]
+
+Tomemos una nueva variable $u$ definida por la condición:
+\begin{gather*}
+z\rho=\rho-u\\
+dz=-\frac{du}{\rho}.
+\end{gather*}
+
+Para
+\[
+z=0,\qquad u=\rho\qquad\text{y para}\qquad z=1,\qquad u=0.
+\]
+
+Sustituyamos en la expresión de $\varphi$.\footnote{El original imprime $\rho z$ en el denominador del primer
+radicando, donde debe ser $\rho^2$, y $e^{\sqrt{-1}\,u}$ en la última
+integral, donde debe ser $e^{-\sqrt{-1}\,u}$.~(N.~del T.)}
+\begin{align*}
+\varphi&=\int_{\rho}^{0}\frac{-\,e^{\sqrt{-1}\,(\rho-u)}\,\dfrac{du}{\rho}}
+{\sqrt{1-\dfrac{(\rho-u)^2}{\rho^2}}}\\
+&=\int_0^{\rho}\frac{e^{\sqrt{-1}\,(\rho-u)}\,du}{\sqrt{\rho^2-(\rho-u)^2}}
+=\int_0^{\rho}\frac{e^{\sqrt{-1}\,(\rho-u)}\,du}{\sqrt{u\,(2\rho-u)}}\\
+&=\frac{e^{\sqrt{-1}\,\rho}}{\sqrt{2\rho}}\int_0^{\rho}
+\frac{e^{-\sqrt{-1}\,u}\,du}{\sqrt{u\left(1-\dfrac{u}{2\rho}\right)}}
+\end{align*}
+
+Si suponemos que $\rho$ sea muy grande, $\dfrac{u}{2\rho}$ será despreciable
+frente a la unidad y podremos tomar $\infty$ como límite superior.
+\[
+\varphi=\frac{e^{\sqrt{-1}\,\rho}}{\sqrt{2\rho}}\int_0^{\infty}
+\frac{e^{-\sqrt{-1}\,u}\,du}{\sqrt{u}}
+\]
+
+Esta última integral es conocida: se reduce fácilmente, por lo demás, a las
+integrales de Fresnel, pues haciendo $u=y^2$ se convierte en
+\[
+2\int_0^{\infty}e^{-\sqrt{-1}\,y^2}\,dy=\sqrt{\frac{\pi}{2}}\,(1-\sqrt{-1})\,;
+\]
+su valor es $\sqrt{\pi}\,e^{-\sqrt{-1}\,\frac{\pi}{4}}$. De donde:
+\[
+\varphi=\sqrt{\frac{\pi}{2\rho}}\,e^{\sqrt{-1}\left(\rho-\frac{\pi}{4}\right)}
+\]
+y:
+\[
+\frac{\pi}{2}\,\mathrm{J}_0(\rho)=\sqrt{\frac{\pi}{2\rho}}
+\cos\left(\rho-\frac{\pi}{4}\right)
+\quad\text{y}\quad
+\mathrm{J}_0(\rho)=\sqrt{\frac{2}{\pi\rho}}\cos\left(\rho-\frac{\pi}{4}\right)
+\]
+
+Por consiguiente:
+\[
+\xi=\pi\cos pt\,\sqrt{\frac{2}{\pi\alpha\rho}}\,
+\cos\left(\alpha\rho-\frac{\pi}{4}\right)
+\]
+
+\noindent\anclapar{111}\textbf{111.} Supongamos primero que la onda sea
+convergente y se vuelva divergente. Parte de un punto $\mathrm{M}_0$ situado a
+una distancia $\rho_0$ del eje de las $x$, atraviesa este eje y va a parar al
+punto $\mathrm{M}_1$, situado a una distancia $\rho_1$ — ha recorrido, pues, un
+camino $\rho_0+\rho_1$. — Admitamos para simplificar que los puntos
+$\mathrm{M}_0$ y $\mathrm{M}_1$ corresponden a máximos del coseno: la fase será
+allí nula; es preciso, pues, que:
+\[
+\alpha\rho-\frac{\pi}{4}=2\mathrm{K}\pi,
+\]
+lo que da:
+\begin{gather*}
+\alpha\rho_0-\frac{\pi}{4}=2\mathrm{K}_0\pi\\
+\alpha\rho_1-\frac{\pi}{4}=2\mathrm{K}_1\pi
+\end{gather*}
+o bien, reemplazando $\alpha$ por $\dfrac{2\pi}{\lambda}$ y dividiendo por
+$\dfrac{2\pi}{\lambda}$:
+\begin{gather*}
+\rho_0-\frac{\lambda}{8}=\mathrm{K}_0\lambda\\
+\rho_1-\frac{\lambda}{8}=\mathrm{K}_1\lambda\\
+\rho_0+\rho_1=(\mathrm{K}_0+\mathrm{K}_1)\,\lambda+\frac{\lambda}{4}.
+\end{gather*}
+
+El camino recorrido es, pues, igual no a un número entero de longitudes de onda,
+sino a un número entero de longitudes de onda aumentado en
+$\dfrac{\lambda}{4}$.
+
+El paso por la línea focal exige, pues, en el cálculo de las fases una corrección
+de $\dfrac{\lambda}{4}$.
+
+\noindent\anclapar{112}\textbf{112.} La aplicación del principio de Huygens nos
+conducirá a la misma conclusión:
+
+Sean $\mathrm{S}$ una superficie cualquiera; $\mathrm{P}$ un punto exterior;
+$\mathrm{PQ}$ una normal a $\mathrm{S}$; $\mathrm{M}$ el centro de gravedad de un
+elemento $d\omega'$ de $\mathrm{S}$, de coordenadas $(x',y',z')$
+(fig.~\ref{fig:v2-07:10}). Conservando las notaciones que hemos adoptado,
+tendremos para la primera componente $\xi$ de la vibración en el punto
+$\mathrm{P}$:\footnote{El original imprime $dz$ en lugar de $dr$ en las dos
+integrales en $\sigma$ y $\sigma'$, y el término integrado sin el factor
+$\dfrac{1}{4\pi}$. Omite además $dr$ en la
+integral en $\sigma'$ que sigue a la ecuación (\hyperref[eq:v2-07:11]{2}).~(N.~del T.)}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.45\textwidth]{figuras/pdf/cap07-fig10.pdf}
+\caption{La superficie $\mathrm{S}$, la normal $\mathrm{PQ}$, el centro de
+curvatura $\mathrm{C}$ y el elemento en $\mathrm{M}$.}
+\label{fig:v2-07:10}
+\end{figure}
+\begin{align*}
+\xi&=\frac{\sqrt{-1}\,\alpha}{4\pi}\int
+\frac{\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}\,d\omega'}{r}\\
+&=\frac{\sqrt{-1}\,\alpha}{4\pi}\int\sigma\,e^{-\sqrt{-1}\,\alpha r}\,dr\\
+&=-\frac{\sigma}{4\pi}\,e^{-\sqrt{-1}\,\alpha r}
++\frac{1}{4\pi}\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr
+\end{align*}
+
+Si el punto $\mathrm{Q}$ no está muy cerca del borde de la pantalla, las porciones
+de la integral relativas a los elementos $d\omega'$ vecinos al punto
+$\mathrm{Q}$ son las únicas que ejercen una influencia sensible sobre el valor de
+la integral. (En el caso en que desde el punto $\mathrm{P}$ se puedan trazar
+varias normales a la superficie $\mathrm{S}$, habría que tomar los elementos
+$d\omega'$ vecinos al pie de cada una de estas normales.) Por consiguiente, el
+valor de la integral no cambiará si se extiende la suma a una porción cualquiera
+de la superficie $\mathrm{S}$ que rodee al punto $\mathrm{Q}$, y será todavía el
+mismo si la suma se extiende a la superficie $\mathrm{S}$ entera. Hemos visto,
+por otra parte, que la integral
+$\displaystyle\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr$ es en general
+despreciable.
+
+Para tratar primero un caso particular sencillo, supongamos que, en la vecindad
+del punto $\mathrm{Q}$, la superficie $\mathrm{S}$ sea una porción de esfera
+cóncava hacia el lado de $\mathrm{P}$ y que extendamos la integral a este
+casquete esférico. Sea $\mathrm{C}$ el centro de la esfera.
+
+Pueden presentarse dos casos:
+
+1.\textsuperscript{o} El punto $\mathrm{P}$ se encuentra entre $\mathrm{Q}$ y
+$\mathrm{C}$; entonces, de todos los puntos del casquete esférico, $\mathrm{Q}$
+es el más próximo a $\mathrm{P}$; los límites de integración son
+$r_0=\mathrm{PQ}$ y $r_1$;
+
+2.\textsuperscript{o} El punto $\mathrm{P}$ está más allá de $\mathrm{C}$;
+entonces $\mathrm{Q}$ es el punto del casquete más alejado de $\mathrm{P}$; los
+límites de integración son $r_1$ y $r_0=\mathrm{PQ}$, siendo $r_1$ la distancia
+más corta de $\mathrm{P}$ a la curva $\mathrm{L}$ que limita el casquete.
+
+En los dos casos, sabemos que (§\hyperlink{par.102}{102}):
+\[
+\sigma=2\pi\,\frac{\mathrm{R}}{a}\,\mathrm{X}_0
+\]
+siendo $\mathrm{R}$ el radio de la esfera y $a$ la distancia $\mathrm{PC}$,
+$\mathrm{X}_0$ el valor de $\mathrm{X}$ en el punto $\mathrm{Q}$. Ahora bien, en
+este punto $\mathrm{Q}$, el ángulo que hemos llamado $\psi$ es nulo y
+$\cos\psi=1$, luego:
+\[
+\mathrm{X}_0=\xi'_0\,(1+\cos\psi)=2\xi'_0
+\]
+y:
+\begin{equation}
+\sigma=4\pi\,\frac{\mathrm{R}}{a}\,\xi'_0.
+\tag{2}\label{eq:v2-07:11}
+\end{equation}
+
+Para evaluar $\xi$, como hemos visto que
+$\displaystyle\int\sigma'\,e^{-\sqrt{-1}\,\alpha r}\,dr$ era despreciable, basta
+sustituir los límites en el término integrado. Para el límite que corresponde al
+borde $\mathrm{L}$ se tiene $\sigma=0$; para el que corresponde al punto
+$\mathrm{Q}$, $\sigma$ tiene el valor (\hyperref[eq:v2-07:11]{2}). Solo que en el
+caso en que los puntos están en el orden $\mathrm{QPC}$, este último límite es el
+límite inferior; cuando los puntos están en el orden $\mathrm{QCP}$, es el límite
+superior. Por consiguiente, hay que cambiar el signo cuando se pasa de un caso al
+otro y escribir:
+\begin{align*}
+(\mathrm{QPC})&\qquad\xi=\frac{\mathrm{R}}{a}\,\xi'_0\,
+e^{-\sqrt{-1}\,\alpha r_0}.\\
+(\mathrm{QCP})&\qquad\xi=-\frac{\mathrm{R}}{a}\,\xi'_0\,
+e^{-\sqrt{-1}\,\alpha r_0}.
+\end{align*}
+En efecto, el término integrado toma en el punto $\mathrm{Q}$ el valor
+$-\dfrac{\mathrm{R}}{a}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}$; este valor debe restarse
+si $\mathrm{Q}$ corresponde al límite inferior, y tomarse tal cual si corresponde al
+límite superior.
+
+Todo ocurre, pues, como si $\xi$ cambiara de signo por el paso de la onda a
+través de un foco; hay una pérdida de fase de $\pi$, correspondiente a un retardo
+de $\dfrac{\lambda}{2}$.
+
+\noindent\anclapar{113}\textbf{113.} Razonamientos análogos se aplican a una
+superficie $\mathrm{S}$ cualquiera, sin hacer hipótesis sobre la forma de esta
+superficie en la vecindad del punto $\mathrm{Q}$.
+
+Siempre con las mismas notaciones tendremos en el punto $\mathrm{P}$:\footnote{El original antepone un signo $-$ a $\mathrm{X}$ en esta
+integral.~(N.~del T.)}
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{4\pi}\int
+\frac{\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}\,d\omega'}{r}
+\]
+
+Tomemos otro sistema de coordenadas con el punto $\mathrm{P}$ como origen; el eje
+de las $z$ será $\mathrm{QP}$ y los planos de las $xz$ y de las $yz$ serán las
+secciones principales de la superficie en el punto $\mathrm{Q}$. Un punto
+$\mathrm{M}$ de la superficie tendrá por coordenadas $(x,y,z)$; (suprimimos los
+acentos, lo que no tiene inconveniente puesto que hemos tomado $\mathrm{P}$ como
+origen). Este punto es el centro de gravedad de un elemento $d\omega'$ que forma
+con el plano de las $xy$ un ángulo que llamaremos $\varphi$. Por consiguiente:\footnote{El original escribe aquí $\mathrm{X}'$; es la misma cantidad
+$\mathrm{X}$ que figura antes y después.~(N.~del T.)}
+\[
+d\omega'=\frac{dx\,dy}{\cos\varphi}
+\]
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{4\pi}\int
+\frac{\mathrm{X}\,e^{-\sqrt{-1}\,\alpha r}}{r\cos\varphi}\,dx\,dy.
+\]
+
+Sabemos que basta extender la integración a los elementos vecinos a $\mathrm{Q}$.
+$\mathrm{M}$ estará, pues, siempre muy cerca de $\mathrm{Q}$. La expresión bajo
+$\int$ se compone de dos factores:
+
+1.\textsuperscript{o} $\dfrac{\mathrm{X}}{r\cos\varphi}$, que no varía
+rápidamente y tiene sensiblemente el mismo valor en $\mathrm{M}$ y en
+$\mathrm{Q}$;
+
+2.\textsuperscript{o} $e^{-\sqrt{-1}\,\alpha r}$, que varía por el contrario muy
+rápidamente, pues su derivada
+$-\sqrt{-1}\,\alpha\,e^{-\sqrt{-1}\,\alpha r}$ es muy grande, puesto que
+$\alpha$ es muy grande.
+
+Podremos, pues, tomar en la evaluación de la suma el factor
+$\dfrac{\mathrm{X}}{r\cos\varphi}$ con el valor que tiene en $\mathrm{Q}$.
+
+En el punto $\mathrm{Q}$:
+\[
+r=\mathrm{PQ}=r_0\qquad\xi'=\xi'_0\qquad\psi=\varphi=0
+\]
+luego:
+\[
+\frac{\mathrm{X}}{r\cos\varphi}=\frac{2\xi'_0}{r_0}
+\]
+
+En cuanto al segundo factor $e^{-\sqrt{-1}\,\alpha r}$,\footnote{El original
+imprime $e^{-\sqrt{-1}\,\alpha\tau}$.~(N.~del T.)} hay que calcular su valor en
+el punto $\mathrm{M}$, es decir, el valor de $r$ en este punto. Ahora bien, siendo
+$\mathrm{C}_1$ y $\mathrm{C}_2$ los centros de curvatura principales de la
+superficie $\mathrm{S}$ en el punto $\mathrm{Q}$, y estando el punto
+$\mathrm{M}$ muy cerca de $\mathrm{Q}$, se demuestra que:
+\[
+r=r_0+mx^2+ny^2
+\]
+haciendo:
+\[
+m=\frac{\mathrm{PC}_1}{2\,\mathrm{QP}\,.\,\mathrm{QC}_1}\qquad\qquad
+n=\frac{\mathrm{PC}_2}{2\,\mathrm{QP}\,.\,\mathrm{QC}_2}
+\]
+En efecto, en la vecindad de $\mathrm{Q}$ la superficie se aparta de su plano tangente,
+hacia el lado de $\mathrm{P}$, en la cantidad
+$\dfrac{x^2}{2\,\mathrm{QC}_1}+\dfrac{y^2}{2\,\mathrm{QC}_2}$; se tiene, pues,
+\[
+r^2=\left(r_0-\frac{x^2}{2\,\mathrm{QC}_1}-\frac{y^2}{2\,\mathrm{QC}_2}\right)^2
++x^2+y^2,
+\]
+de donde, despreciando los términos de orden superior al segundo,
+\[
+r=r_0+\frac{x^2}{2}\left(\frac{1}{r_0}-\frac{1}{\mathrm{QC}_1}\right)
++\frac{y^2}{2}\left(\frac{1}{r_0}-\frac{1}{\mathrm{QC}_2}\right),
+\]
+y basta observar que $r_0=\mathrm{QP}$ y que
+$\mathrm{QC}_1-\mathrm{QP}=\mathrm{PC}_1$, $\mathrm{QC}_2-\mathrm{QP}=\mathrm{PC}_2$.
+
+Los segmentos se toman con su signo; convendremos, pues, en considerar
+$\mathrm{PC}$ como positivo si el punto $\mathrm{C}$ está a la derecha de
+$\mathrm{P}$, como negativo si el punto $\mathrm{C}$ está a la izquierda.
+
+Esta expresión de $r$ no es más que un valor aproximado, obtenido considerando
+$x$ e $y$ como infinitamente pequeños de primer orden y despreciando los
+infinitamente pequeños de orden superior al segundo.
+
+La expresión de $\xi$ tomará, pues, la forma:
+\[
+\frac{\sqrt{-1}\,\alpha}{4\pi}\int\frac{2\xi'_0}{r_0}\,
+e^{-\sqrt{-1}\,\alpha\,(r_0+mx^2+ny^2)}\,dx\,dy.
+\]
+
+Hagamos, para poner los signos en evidencia:
+\begin{gather*}
+\mu=+\sqrt{|\,m\,|}\\
+\nu=+\sqrt{|\,n\,|}
+\end{gather*}
+representando $|\,m\,|$ y $|\,n\,|$ los valores absolutos de $m$ y de $n$.
+\[
+\mu\nu=\sqrt{|\,mn\,|}=\sqrt{\left|\frac{\mathrm{PC}_1\,.\,\mathrm{PC}_2}
+{4\,\overline{\mathrm{QP}}^2\,.\,\mathrm{QC}_1\,.\,\mathrm{QC}_2}\right|}
+\]
+o bien, haciendo:
+\begin{gather*}
+h=\sqrt{\left|\frac{\mathrm{PC}_1\,.\,\mathrm{PC}_2}
+{\mathrm{QC}_1\,.\,\mathrm{QC}_2}\right|}\\
+\mu\nu=\frac{h}{2r_0}.
+\end{gather*}
+
+\noindent\anclapar{114}\textbf{114.} Hay que distinguir tres casos:
+
+\textsc{Primer caso.} — Los puntos están en el orden
+$\mathrm{QPC}_1\mathrm{C}_2$ (fig.~\ref{fig:v2-07:8}) (1); dicho de otro modo,
+para ir de $\mathrm{Q}$ a $\mathrm{P}$, el rayo no encuentra ninguna línea focal;
+entonces:
+\[
+m=+\mu^2\qquad\qquad n=+\nu^2.
+\]
+
+\textsc{Segundo caso.} — Los puntos están en el orden
+$\mathrm{QC}_1\mathrm{PC}_2$ (fig.~\ref{fig:v2-07:8}) (2); el rayo que va de
+$\mathrm{Q}$ a $\mathrm{P}$ encuentra una sola línea focal.
+\[
+m=-\mu^2\qquad\qquad n=+\nu^2.
+\]
+
+\textsc{Tercer caso.} — Los puntos están en el orden
+$\mathrm{QC}_1\mathrm{C}_2\mathrm{P}$ (fig.~\ref{fig:v2-07:8})\footnote{El
+original remite aquí a la «fig.~29»; se trata de la misma
+figura~\ref{fig:v2-07:8}.~(N.~del T.)} (3), el rayo encuentra dos líneas focales:
+\[
+m=-\mu^2\qquad\qquad n=-\nu^2.
+\]
+
+En este último entra el caso particular en que, estando confundidos
+$\mathrm{C}_1$ y $\mathrm{C}_2$, el rayo pasa por un foco.
+
+Transformemos la integral reuniendo estos tres casos en una misma fórmula;
+tendremos:
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{2\pi}\,\frac{\xi'_0}{r_0}\,
+e^{-\sqrt{-1}\,\alpha r_0}\int e^{-\sqrt{-1}\,\alpha\,(\pm\mu^2x^2\pm\nu^2y^2)}
+\,dx\,dy.
+\]
+
+Como ya hemos dicho, las porciones de la superficie vecinas a $\mathrm{Q}$ son las
+únicas que tienen influencia; sin cambiar el valor de $\xi$ podemos, pues, tomar
+como límites $-\infty$ y $+\infty$.
+
+La integral se descompondrá entonces en un producto de otras dos:\footnote{El original imprime aquí $4\pi$ en el denominador, en lugar de
+$2\pi$.~(N.~del T.)}
+\[
+\xi=\frac{\sqrt{-1}\,\alpha}{2\pi}\,\frac{\xi'_0}{r_0}\,
+e^{-\sqrt{-1}\,\alpha r_0}
+\int_{-\infty}^{+\infty}e^{\mp\sqrt{-1}\,\alpha\mu^2x^2}\,dx
+\int_{-\infty}^{+\infty}e^{\mp\sqrt{-1}\,\alpha\nu^2y^2}\,dy.
+\]
+
+El valor de estas integrales es conocido. Se sabe, en efecto, que:
+\[
+\int_{-\infty}^{+\infty}e^{\sqrt{-1}\,x^2}\,dx
+=\sqrt{\frac{\pi}{2}}\,(1+\sqrt{-1}).
+\]
+
+Haciendo $x=\mu\sqrt{\alpha}\,x'$, se halla fácilmente:
+\[
+\int_{-\infty}^{+\infty}e^{\sqrt{-1}\,\alpha\mu^2x^2}\,dx
+=\sqrt{\frac{\pi}{2\alpha}}\;\frac{1+\sqrt{-1}}{\mu}
+\]
+o bien, cambiando $\sqrt{-1}$ en $-\sqrt{-1}$:
+\[
+\int_{-\infty}^{+\infty}e^{-\sqrt{-1}\,\alpha\mu^2x^2}\,dx
+=\sqrt{\frac{\pi}{2\alpha}}\;\frac{1-\sqrt{-1}}{\mu}
+\]
+o bien, reuniendo estos dos resultados
+\[
+\int_{-\infty}^{+\infty}e^{\mp\sqrt{-1}\,\alpha\mu^2x^2}\,dx
+=\frac{1}{\mu}\sqrt{\frac{\pi}{2\alpha}}\,(1\mp\sqrt{-1})
+\]
+y del mismo modo\footnote{El original imprime $\dfrac{1}{\mu}$ en esta última igualdad, en
+lugar de $\dfrac{1}{\nu}$.~(N.~del T.)}
+\[
+\int_{-\infty}^{+\infty}e^{\mp\sqrt{-1}\,\alpha\nu^2y^2}\,dy
+=\frac{1}{\nu}\sqrt{\frac{\pi}{2\alpha}}\,(1\mp\sqrt{-1})
+\]
+
+Sustituyamos en $\xi$, observando que $\mu\nu=\dfrac{h}{2r_0}$:
+\begin{align*}
+\xi&=\frac{\sqrt{-1}\,\alpha}{2\pi}\,\frac{\xi'_0}{r_0}\,
+e^{-\sqrt{-1}\,\alpha r_0}\,\frac{1}{\mu\nu}\,\frac{\pi}{2\alpha}\,
+(1\mp\sqrt{-1})\,(1\mp\sqrt{-1})\\
+&=\frac{\sqrt{-1}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{2h}\,
+(1\mp\sqrt{-1})\,(1\mp\sqrt{-1}).
+\end{align*}
+
+Si el rayo no atraviesa ninguna línea focal hay que tomar $m=+\mu^2$,
+$n=+\nu^2$, y por consiguiente
+\[
+(1-\sqrt{-1})\,(1-\sqrt{-1})
+\]
+\[
+\xi=\frac{\sqrt{-1}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{2h}\,
+(1-\sqrt{-1})^2=\frac{\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{h}.
+\]
+
+Si el rayo encuentra una sola línea focal,
+\[
+m=-\mu^2\qquad\qquad n=+\nu^2
+\]
+\[
+\xi=\frac{\sqrt{-1}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{2h}\,
+(1+\sqrt{-1})(1-\sqrt{-1})
+=\frac{\sqrt{-1}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{h}.
+\]
+
+Por último, si el rayo encuentra dos líneas focales o un foco:
+\[
+m=-\mu^2\qquad\qquad n=-\nu^2
+\]
+\[
+\xi=\frac{\sqrt{-1}\,\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{2h}\,
+(1+\sqrt{-1})^2=-\frac{\xi'_0\,e^{-\sqrt{-1}\,\alpha r_0}}{h}.
+\]
+Se tiene, en efecto, $(1-\sqrt{-1})^2=-2\sqrt{-1}$,
+$(1+\sqrt{-1})(1-\sqrt{-1})=2$ y $(1+\sqrt{-1})^2=2\sqrt{-1}$.
+
+Los valores de $\xi$ son los mismos en los tres casos, salvo los factores $1$,
+$\sqrt{-1}$, $-1$, es decir, $1$, $e^{\sqrt{-1}\,\frac{\pi}{2}}$,
+$e^{\sqrt{-1}\,\pi}$: la fase $\alpha r_0$ queda disminuida en $\dfrac{\pi}{2}$ en el
+segundo caso y en $\pi$ en el tercero; hay que restar, pues, en el segundo caso, de la diferencia de
+marcha $\dfrac{\lambda}{4}$, y en el tercero restar $\dfrac{\lambda}{2}$.

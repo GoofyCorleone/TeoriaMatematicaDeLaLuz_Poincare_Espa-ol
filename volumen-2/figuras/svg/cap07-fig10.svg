@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="229" viewBox="388 830 500 530">
+  <rect x="388" y="830" width="500" height="530" fill="white"/>
+  <path d="M 550,865 C 565.8,865.2 585.5,867.3 600,870 C 614.5,872.7 624.8,874.7 637,881 C 649.2,887.3 663.7,896.8 673,908 C 682.3,919.2 689.5,936.8 693,948 C 696.5,959.2 695.5,968.2 694,975 C 692.5,981.8 690.5,984.8 684,989 C 677.5,993.2 664.7,994.0 655,1000 C 645.3,1006.0 633.3,1015.5 626,1025 C 618.7,1034.5 614.0,1047.0 611,1057 C 608.0,1067.0 607.8,1074.8 608,1085 C 608.2,1095.2 608.7,1107.7 612,1118 C 615.3,1128.3 620.3,1137.8 628,1147 C 635.7,1156.2 647.5,1166.7 658,1173 C 668.5,1179.3 682.8,1179.5 691,1185 C 699.2,1190.5 703.7,1196.5 707,1206 C 710.3,1215.5 711.5,1229.3 711,1242 C 710.5,1254.7 708.5,1270.3 704,1282 C 699.5,1293.7 692.7,1303.0 684,1312 C 675.3,1321.0 663.5,1330.2 652,1336 C 640.5,1341.8 626.7,1344.8 615,1347 C 603.3,1349.2 594.8,1349.8 582,1349 C 569.2,1348.2 553.3,1346.2 538,1342 C 522.7,1337.8 505.0,1332.3 490,1324 C 475.0,1315.7 459.7,1303.8 448,1292 C 436.3,1280.2 426.7,1266.3 420,1253 C 413.3,1239.7 410.5,1229.2 408,1212 C 405.5,1194.8 406.0,1167.8 405,1150 C 404.0,1132.2 401.7,1123.3 402,1105 C 402.3,1086.7 404.0,1063.8 407,1040 C 410.0,1016.2 414.2,983.3 420,962 C 425.8,940.7 434.0,925.0 442,912 C 450.0,899.0 457.5,891.2 468,884 C 478.5,876.8 491.3,872.2 505,869 C 518.7,865.8 534.2,864.8 550,865 Z" fill="none" stroke="#14315D" stroke-width="4.01" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 609,1085 L 865,1085" fill="none" stroke="#9E1B32" stroke-width="4.01" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 710,1077 L 710,1093" fill="none" stroke="#14315D" stroke-width="4.01" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="609" cy="1085" r="4.94" fill="#14315D"/>
+  <circle cx="865" cy="1085" r="4.94" fill="#14315D"/>
+  <circle cx="626" cy="1025" r="4.94" fill="#14315D"/>
+  <text x="638" y="871" font-family="'CMU Serif','Georgia',serif" font-size="35.5" font-style="normal" fill="#14315D" text-anchor="middle">S</text>
+  <text x="606" y="1020" font-family="'CMU Serif','Georgia',serif" font-size="35.5" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="590" y="1098" font-family="'CMU Serif','Georgia',serif" font-size="35.5" font-style="normal" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="711" y="1118" font-family="'CMU Serif','Georgia',serif" font-size="35.5" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <text x="857" y="1115" font-family="'CMU Serif','Georgia',serif" font-size="35.5" font-style="normal" fill="#14315D" text-anchor="middle">P</text>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="222" viewBox="835 1195 430 415">
+  <rect x="835" y="1195" width="430" height="415" fill="white"/>
+  <path d="M 1048,1213 L 1048,1597" fill="none" stroke="#14315D" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 857,1420 L 1048,1311" fill="none" stroke="#9E1B32" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 857,1420 L 1048,1420" fill="none" stroke="#9E1B32" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 1048,1311 L 1242,1420" fill="none" stroke="#9E1B32" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7.5,8.0"/>
+  <path d="M 1048,1420 L 1242,1420" fill="none" stroke="#9E1B32" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7.5,8.0"/>
+  <path d="M 931.7,1377.4 A 86,86 0 0 1 943,1420" fill="none" stroke="#14315D" stroke-width="3.23" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6.0,6.0"/>
+  <circle cx="857" cy="1420" r="3.98" fill="#14315D"/>
+  <circle cx="1048" cy="1420" r="3.98" fill="#14315D"/>
+  <circle cx="1048" cy="1311" r="3.98" fill="#14315D"/>
+  <circle cx="1242" cy="1420" r="3.98" fill="#14315D"/>
+  <text x="925" y="1408" font-family="'CMU Serif','Georgia',serif" font-size="28.6" font-style="italic" fill="#14315D" text-anchor="middle">φ</text>
+  <text x="1026" y="1307" font-family="'CMU Serif','Georgia',serif" font-size="28.6" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="857" y="1452" font-family="'CMU Serif','Georgia',serif" font-size="28.6" font-style="normal" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="1068" y="1449" font-family="'CMU Serif','Georgia',serif" font-size="28.6" font-style="normal" fill="#14315D" text-anchor="middle">H</text>
+  <text x="1244" y="1449" font-family="'CMU Serif','Georgia',serif" font-size="28.6" font-style="normal" fill="#14315D" text-anchor="middle">P</text>
+</svg>

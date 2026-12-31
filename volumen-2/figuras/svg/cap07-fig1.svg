@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="210" viewBox="525 525 660 425">
+  <rect x="525" y="525" width="660" height="425" fill="white"/>
+  <path d="M 618,933 C 625.3,920.8 644.3,886.3 662,860 C 679.7,833.7 704.0,799.7 724,775 C 744.0,750.3 761.5,732.0 782,712 C 802.5,692.0 823.2,674.0 847,655 C 870.8,636.0 897.0,615.7 925,598 C 953.0,580.3 1000.0,557.2 1015,549" fill="none" stroke="#14315D" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 546,785 C 556.3,779.5 588.3,762.0 608,752 C 627.7,742.0 649.0,732.0 664,725 C 679.0,718.0 680.0,717.3 698,710 C 716.0,702.7 747.2,689.8 772,681 C 796.8,672.2 819.0,665.2 847,657 C 875.0,648.8 907.3,638.5 940,632 C 972.7,625.5 1025.8,620.3 1043,618" fill="none" stroke="#14315D" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 554,853 C 565.0,847.5 591.7,833.0 620,820 C 648.3,807.0 693.2,787.2 724,775 C 754.8,762.8 775.7,755.3 805,747 C 834.3,738.7 865.8,731.2 900,725 C 934.2,718.8 991.7,712.5 1010,710" fill="none" stroke="#14315D" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 724,775 L 698,710" fill="none" stroke="#9E1B32" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 724,775 L 663,725" fill="none" stroke="#9E1B32" stroke-width="3.50" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="724" cy="775" r="4.31" fill="#14315D"/>
+  <circle cx="698" cy="710" r="4.31" fill="#14315D"/>
+  <circle cx="663" cy="725" r="4.31" fill="#14315D"/>
+  <text x="1029" y="556" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="normal" fill="#14315D" text-anchor="middle">S</text>
+  <text x="1052" y="625" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="italic" fill="#14315D" text-anchor="start"><tspan>w</tspan> + <tspan>dw</tspan></text>
+  <text x="1027" y="716" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="italic" fill="#14315D" text-anchor="middle">w</text>
+  <text x="739" y="803" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="691" y="694" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="normal" fill="#14315D" text-anchor="middle">M<tspan font-size="21.7" font-style="normal" dy="6.2">1</tspan></text>
+  <text x="640" y="718" font-family="'CMU Serif','Georgia',serif" font-size="31.0" font-style="normal" fill="#14315D" text-anchor="middle">M<tspan font-size="21.7" font-style="normal" dy="6.2">2</tspan></text>
+</svg>

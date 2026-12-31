@@ -123,6 +123,22 @@ nota en contrario.
 | système triple orthogonal | sistema triple ortogonal | coordenadas curvilíneas ortogonales (Vol. II, cap. VI, §87) |
 | section droite | sección recta | Vol. II, cap. VI, §87 |
 | coordonnées polaires | coordenadas polares | aquí, lo que hoy se llama coordenadas esféricas (Vol. II, cap. VI, §88) |
+| potentiel newtonien / masse attirante | potencial newtoniano / masa atrayente | Vol. II, cap. VII, §90-94; lo mismo «volumen atrayente», «superficie atrayente» |
+| équation de Laplace / de Poisson | ecuación de Laplace / de Poisson | Vol. II, cap. VII, §89, §93 |
+| principe de Dirichlet | principio de Dirichlet | unicidad de la función armónica con valores dados en la superficie (Vol. II, cap. VII, §94) |
+| théorème de Green | teorema de Green | Vol. II, cap. VII, §95, §98 |
+| corde vibrante | cuerda vibrante | Vol. II, cap. VII, §90 |
+| centre d'ébranlement / ébranlement | centro de perturbación / perturbación | Vol. II, cap. VII, §101 |
+| terme tout connu | término enteramente conocido | el término integrado, por oposición a la integral que queda (Vol. II, cap. VII, §102) |
+| bord de l'écran | borde de la pantalla | Vol. II, cap. VII, §102-105 |
+| petit cercle (d'une sphère) | círculo menor | Vol. II, cap. VII, §102 |
+| régime établi | régimen establecido | Vol. II, cap. VII, §97 |
+| ligne focale / foyer | línea focal / foco | Vol. II, cap. VII, §107 |
+| centres de courbure principaux | centros de curvatura principales | Vol. II, cap. VII, §102, §107 |
+| onde convergente / divergente | onda convergente / divergente | Vol. II, cap. VII, §108 |
+| onde cylindrique | onda cilíndrica | Vol. II, cap. VII, §110 |
+| fonction de Bessel | función de Bessel | $\mathrm{J}_0$ (Vol. II, cap. VI, §85; cap. VII, §110) |
+| calotte sphérique | casquete esférico | Vol. II, cap. VII, §112 |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 

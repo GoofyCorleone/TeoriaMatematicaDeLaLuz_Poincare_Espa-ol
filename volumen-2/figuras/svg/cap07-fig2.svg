@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="182" height="188" viewBox="410 580 372 385">
+  <rect x="410" y="580" width="372" height="385" fill="white"/>
+  <path d="M 427,833 a 112,113 0 1 0 224,0 a 112,113 0 1 0 -224,0" fill="none" stroke="#14315D" stroke-width="3.54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 540,835 L 650,604" fill="none" stroke="#14315D" stroke-width="3.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="13.6,9.5"/>
+  <path d="M 588,733 L 759,594" fill="none" stroke="#9E1B32" stroke-width="3.54" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 624.4,657.3 A 84,84 0 0 1 653.2,680.0" fill="none" stroke="#14315D" stroke-width="3.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.3,7.1"/>
+  <circle cx="588" cy="733" r="4.35" fill="#14315D"/>
+  <text x="655" y="650" font-family="'CMU Serif','Georgia',serif" font-size="31.3" font-style="italic" fill="#14315D" text-anchor="middle">ψ</text>
+  <text x="697" y="682" font-family="'CMU Serif','Georgia',serif" font-size="31.3" font-style="italic" fill="#14315D" text-anchor="middle">r</text>
+  <text x="762" y="633" font-family="'CMU Serif','Georgia',serif" font-size="31.3" font-style="normal" fill="#14315D" text-anchor="middle">P</text>
+  <text x="614" y="751" font-family="'CMU Serif','Georgia',serif" font-size="31.3" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="672" y="834" font-family="'CMU Serif','Georgia',serif" font-size="31.3" font-style="normal" fill="#14315D" text-anchor="middle">S</text>
+</svg>

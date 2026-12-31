@@ -24,8 +24,8 @@ semestre 1891-1892, redactadas por M. Lamotte y D. Hurmuzescu.
 
 En el Volumen I, página de PDF = página impresa + 16 en todo el libro. En
 este volumen **eso no se cumple de principio a fin**:
-- Confirmado: offset +16 en los Capítulos I a VI (impresas 1-122 = PDF
-  17-138). El Capítulo VII empieza en PDF 139.
+- Confirmado: offset +16 en los Capítulos I a VII (impresas 1-181 = PDF
+  17-197). El Capítulo VIII empieza en PDF 198.
 - Confirmado: PDF ~305-308 = impresas ~305-308 (cerca del final, tabla de
   materias) → offset ~0 ahí.
 
@@ -78,12 +78,14 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    offset +16 confirmado). §§80-88. Ondas esféricas, haces muy delgados, luz
    no paralela. Traducido y verificado; erratas del original de 1892
    documentadas con nota. 2 figuras; sin caja `enunciado`.
-7. **Principio de Huygens** — impresas 123-183 (≈61 pp., **el más extenso
-   del volumen** — dividir en 2-3 partes secuenciales). Ecuación
-   fundamental, aplicación a ondas reflejadas/refractadas, líneas focales
-   y focos, ondas esféricas/cilíndricas/de forma cualquiera.
+7. ✅ **Principio de Huygens** — impresas 123-181 (PDF 139-197, offset +16
+   confirmado), el más extenso del volumen. §§89-114. Ecuación fundamental,
+   principio de Huygens, ondas reflejadas y refractadas, líneas focales y
+   focos. Traducido en tres partes y verificado; erratas del original de 1892
+   documentadas con nota. 10 figuras (Figs. 13-22).
 8. **Problema general de la difracción. Hipótesis de Kirchhoff** —
-   impresas 184-198 (≈15 pp.). Experiencias de Gouy, integrales de Fresnel.
+   impresas 182-198 (≈17 pp., empieza en PDF 198). §115 en adelante.
+   Experiencias de Gouy, integrales de Fresnel.
 9. **Difracción de las ondas convergentes** — impresas 199-228 (≈30 pp.).
    Ondas cilíndricas/esféricas, polarización por difracción.
 10. **Teoría de la dispersión de Helmholtz** — impresas 229-256 (≈28 pp.).
@@ -133,6 +135,8 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
   como está impreso; falta cotejarlo con la publicación original.
 - §75: la conductibilidad del cobre (1,25·10⁻⁴) parece baja; se conserva
   sin nota por ser el dato que usa Poincaré.
+- §106: la remisión a la «Théorie de l'Élasticité», §50, no se pudo cotejar.
+- §105: no se comprobó la atribución de la fórmula a M. Gilbert.
 
 **Orden sugerido**: secuencial, I → XII, salvo que se decida lo contrario.
 No hay necesidad de un "capítulo piloto" nuevo — el estilo y el flujo ya
