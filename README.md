@@ -17,6 +17,10 @@ Ambas obras son de dominio público. Las fuentes originales en francés
 la Universidad de Michigan y del Observatorio de Harvard) se conservan en
 [`fuentes-originales/`](fuentes-originales/) como referencia de la
 traducción.
+Al escaneo del Volumen II de Google Books le faltan las páginas impresas
+225-240; por eso se incluye además una copia completa, tomada de
+[Internet Archive](https://archive.org/details/thoriemathma00poin)
+(`TheorieMathematiqueDeLaLumiere_2_completo.pdf`).
 
 ## Qué es este proyecto
 
@@ -35,7 +39,7 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** 🚧 **Volumen II en curso** (8 de 12 capítulos). El
+✅ **Volumen I completo.** 🚧 **Volumen II en curso** (9 de 12 capítulos). El
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -92,7 +96,7 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   materias de los 12 capítulos confirmada contra el original, estructura de
   carpetas, portada, y reutilización de la plantilla, la paleta y el glosario
   del Volumen I. No requiere un nuevo capítulo piloto.
-- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 8 de 12.** Cada
+- 🚧 **Etapa 2 (traducción capítulo por capítulo) — en curso, 9 de 12.** Cada
   capítulo se traduce, se amplían sus cálculos, se vectorizan sus figuras y se
   verifica ecuación por ecuación antes de darlo por cerrado.
   - ✅ Capítulo I — Teoría elástica de la luz.
@@ -104,7 +108,7 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   - ✅ Capítulo VII — Principio de Huygens (el más extenso del volumen).
   - ✅ Capítulo VIII — Problema general de la difracción. Hipótesis de
     Kirchhoff.
-  - ⬜ Capítulo IX — Difracción de las ondas convergentes.
+  - ✅ Capítulo IX — Difracción de las ondas convergentes.
   - ⬜ Capítulo X — Teoría de la dispersión de Helmholtz.
   - ⬜ Capítulo XI — Dispersión y absorción por los medios anisótropos.
   - ⬜ Capítulo XII — Polarización rotatoria. Teoría de M. Mallard.

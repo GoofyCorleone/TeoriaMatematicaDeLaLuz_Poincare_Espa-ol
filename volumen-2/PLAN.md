@@ -37,6 +37,16 @@ Las páginas de PDF que se dan más abajo junto a cada capítulo son solo una
 estimación de partida (calculada con el offset +16 confirmado al inicio);
 verificarlas y corregirlas al empezar cada capítulo.
 
+**Al escaneo de `fuentes-originales/` le faltan las páginas impresas 225-240**
+(un pliego): salta de la 224 (PDF 240) a la 241 (PDF 241). Eso explica que el
+offset pase de +16 a 0. Afecta al final del Capítulo IX y al comienzo del X.
+Hay una copia completa en
+`../fuentes-originales/TheorieMathematiqueDeLaLumiere_2_completo.pdf`, tomada
+de Internet Archive, `thoriemathma00poin`
+(<https://archive.org/details/thoriemathma00poin>), donde página de PDF =
+impresa + 12 (comprobado en las impresas 199-226). El Capítulo IX ocupa las
+impresas 199-226 y el X empieza en la 227.
+
 ## Capítulos (confirmados contra la tabla de materias original)
 
 Páginas impresas y tamaño aproximado de cada capítulo:
@@ -88,9 +98,12 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    Experiencias de Gouy, integrales de Fresnel. Traducido y verificado;
    erratas del original de 1892 documentadas con nota. 6 figuras (Figs.
    23-28); la 24 corrige la permutación de M y M' del original.
-9. **Difracción de las ondas convergentes** — impresas 199-228 (≈30 pp.).
-   Ondas cilíndricas/esféricas, polarización por difracción.
-10. **Teoría de la dispersión de Helmholtz** — impresas 229-256 (≈28 pp.).
+9. ✅ **Difracción de las ondas convergentes** — impresas 199-226. §§123-135.
+   Ondas cilíndricas y esféricas, polarización por difracción. Traducido y
+   verificado sobre la copia completa de Internet Archive (ver arriba);
+   erratas del original de 1892 documentadas con nota. 3 figuras (Figs.
+   29-31); la 30 corrige un rótulo.
+10. **Teoría de la dispersión de Helmholtz** — impresas 227-256 (≈30 pp.).
     Hipótesis de Helmholtz, explicación de la existencia de las rayas
     espectrales, relación absorción/emisión, teoría electromagnética.
 11. **Dispersión y absorción de la luz por los medios anisótropos** —
@@ -139,6 +152,9 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
   sin nota por ser el dato que usa Poincaré.
 - Fig. 26 (Cap. VIII, §117): las letras de la figura no concuerdan con las
   del texto; se conservan las originales y el pie lo advierte.
+- §§129 y 131: el original remite al §104 para la finura de las franjas, que
+  se trata en el §105; se conserva sin nota.
+- §135: no se cotejó la cita de Fizeau (*Comptes rendus*, t. LII).
 - §106: la remisión a la «Théorie de l'Élasticité», §50, no se pudo cotejar.
 - §105: no se comprobó la atribución de la fórmula a M. Gilbert.
 

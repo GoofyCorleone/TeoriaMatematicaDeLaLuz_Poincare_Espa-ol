@@ -1,0 +1,1253 @@
+% ============================================================
+% Capítulo IX (Volumen II) — Difracción de las ondas convergentes
+% Traducción de "Théorie mathématique de la lumière II" (1892)
+% Original: §§123-135, páginas impresas 199-226 (PDF 211-238 de la
+% copia completa)
+% ============================================================
+\chapter{Difracción de las ondas convergentes}
+\chaptermark{Ondas convergentes}
+\label{cap:vol2-difraccion-convergentes}
+
+\section{Ondas cilíndricas}
+
+\noindent\anclapar{123}\textbf{123. Ondas cilíndricas.} — Sea una onda
+cilíndrica que tiene por eje $\mathrm{O}x$; si las vibraciones son paralelas a
+$\mathrm{O}x$,
+\[
+\eta=\zeta=0
+\]
+y la condición de transversalidad se convierte en
+\[
+\theta=\frac{d\xi}{dx}=0\,;
+\]
+$\xi$ no depende, pues, sino de $y,z,t$.\footnote{El original imprime
+«$\zeta$ ne dépend donc que de $y,z,t$»; es una errata evidente por
+$\xi$.~(N.~del T.)}
+
+Hagamos
+\[
+\begin{aligned}
+y&=\rho\cos\omega\\
+z&=\rho\sin\omega.
+\end{aligned}
+\]
+
+$\xi$ pasará a ser una función de $\rho,\omega,t$.
+
+La ecuación\footnote{El original imprime $\Delta^2\xi$; es una errata por
+$\Delta\xi$, el laplaciano de $\xi$.~(N.~del T.)}
+\begin{equation}
+\Delta\xi+\alpha^2\xi=0,\tag{1}\label{eq:v2-09:1}
+\end{equation}
+a la que debe satisfacer $\xi$, toma en función de $\rho,\omega$ la forma:
+\begin{equation}
+\frac{d^2\xi}{d\rho^2}+\frac{1}{\rho}\,\frac{d\xi}{d\rho}
++\frac{1}{\rho^2}\,\frac{d^2\xi}{d\omega^2}+\alpha^2\xi=0.\tag{2}\label{eq:v2-09:2}
+\end{equation}
+Como $\xi$ no depende de $x$, se tiene, en efecto,
+\[
+\frac{d\xi}{dy}=\cos\omega\,\frac{d\xi}{d\rho}
+-\frac{\sin\omega}{\rho}\,\frac{d\xi}{d\omega},\qquad
+\frac{d\xi}{dz}=\sin\omega\,\frac{d\xi}{d\rho}
++\frac{\cos\omega}{\rho}\,\frac{d\xi}{d\omega};
+\]
+repitiendo cada una de estas operaciones y sumando $\dfrac{d^2\xi}{dy^2}$ y
+$\dfrac{d^2\xi}{dz^2}$, los términos en $\dfrac{d^2\xi}{d\rho\,d\omega}$ y en
+$\dfrac{d\xi}{d\omega}$ se destruyen, y quedan los tres primeros términos de
+(\hyperref[eq:v2-09:2]{2}).
+
+$\xi$ es una función periódica de $\omega$ y puede desarrollarse según la
+fórmula de Fourier:
+\[
+\begin{aligned}
+\xi={}&\lambda_0+\lambda_1\cos\omega+\lambda_2\cos 2\omega+\ldots
++\lambda_n\cos n\omega\\
+&+\mu_1\sin\omega+\mu_2\sin 2\omega+\ldots+\mu_n\sin n\omega,
+\end{aligned}
+\]
+siendo $\lambda_0,\lambda_1\ldots\lambda_n,\mu_0,\mu_1\ldots\mu_n$ funciones
+de $\rho$.
+
+Sustituyamos $\xi$ por este valor en (\hyperref[eq:v2-09:2]{2}).
+\begin{gather*}
+\xi=\sum\lambda_n\cos n\omega+\sum\mu_n\sin n\omega\\
+\frac{d^2\xi}{d\omega^2}=\sum-n^2\lambda_n\cos n\omega
++\sum-n^2\mu_n\sin n\omega.
+\end{gather*}
+
+El primer miembro de (\hyperref[eq:v2-09:2]{2}) debe ser idénticamente nulo:
+los coeficientes de $\cos n\omega$ y de $\sin n\omega$ deben ser idénticamente
+nulos:
+
+$\lambda_n$ satisface, pues, la ecuación diferencial:\footnote{El original
+imprime $-\alpha^2\lambda_n$; es una errata por $+\alpha^2\lambda_n$, como
+resulta de (\hyperref[eq:v2-09:2]{2}) y de la ecuación
+(\hyperref[eq:v2-09:4]{4}).~(N.~del T.)}
+\begin{equation}
+\frac{d^2\lambda_n}{d\rho^2}+\frac{1}{\rho}\,\frac{d\lambda_n}{d\rho}
+-\frac{n^2}{\rho^2}\,\lambda_n+\alpha^2\lambda_n=0.\tag{3}\label{eq:v2-09:3}
+\end{equation}
+
+Hagamos $\alpha=1$\qquad $\lambda_n=u$.
+\begin{equation}
+\frac{d^2u}{d\rho^2}+\frac{1}{\rho}\,\frac{du}{d\rho}
++u\left(1-\frac{n^2}{\rho^2}\right)=0.\tag{4}\label{eq:v2-09:4}
+\end{equation}
+
+$\lambda_n$ debe permanecer finito para $\rho=0$. Las únicas soluciones de la
+ecuación (\hyperref[eq:v2-09:4]{4}) que permanecen finitas para $\rho=0$ son de
+la forma
+\[
+u=\mathrm{A}\mathrm{J}_n(\rho),
+\]
+siendo $\mathrm{A}$ una constante y $\mathrm{J}_n(\rho)$ la función de
+Bessel:
+\[
+\begin{aligned}
+\mathrm{J}_n(\rho)=\frac{\left(\dfrac{\rho}{2}\right)^n}{n!}\Biggl[1
+&-\frac{\left(\dfrac{\rho}{2}\right)^2}{1\cdot(n+1)}
++\frac{\left(\dfrac{\rho}{2}\right)^4}{1\cdot2\,(n+1)(n+2)}\\
+&-\frac{\left(\dfrac{\rho}{2}\right)^6}{1\cdot2\cdot3\,(n+1)(n+2)(n+3)}\ldots\Biggr]
+\end{aligned}
+\]
+En efecto, si se sustituye en (\hyperref[eq:v2-09:4]{4}) una serie cuyo término
+general sea $a_k\rho^{n+2k}$, la comparación de los coeficientes de
+$\rho^{n+2k-2}$ da
+\[
+\left[(n+2k)^2-n^2\right]a_k=4k(n+k)\,a_k=-a_{k-1},
+\]
+y basta tomar $a_0=\dfrac{1}{2^n\,n!}$ para volver a hallar los coeficientes de
+$\mathrm{J}_n$. La otra solución de la ecuación (\hyperref[eq:v2-09:4]{4}) se hace
+infinita para $\rho=0$.
+
+Para tener $\lambda_n$ basta cambiar $\rho$ en $\alpha\rho$:
+\[
+\lambda_n=\mathrm{A}_n\mathrm{J}_n(\alpha\rho).
+\]
+
+Del mismo modo:
+\[
+\mu_n=\mathrm{B}_n\mathrm{J}_n(\alpha\rho).
+\]
+
+Sustituyamos estos valores de $\lambda_n$ y de $\mu_n$ en $\xi$; resulta:
+\[
+\begin{aligned}
+\xi={}&\mathrm{A}_0\mathrm{J}_0(\alpha\rho)
++\mathrm{J}_1(\alpha\rho)\,(\mathrm{A}_1\cos\omega+\mathrm{B}_1\sin\omega)\\
+&+\mathrm{J}_2(\alpha\rho)\,(\mathrm{A}_2\cos 2\omega+\mathrm{B}_2\sin 2\omega)
++\ldots+\mathrm{J}_n(\alpha\rho)\,(\mathrm{A}_n\cos n\omega
++\mathrm{B}_n\sin n\omega)
+\end{aligned}
+\]
+
+\noindent\anclapar{124}\textbf{124.} Vamos a aplicar esta fórmula al estudio de
+los fenómenos que ocurren en la vecindad de una línea focal.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/pdf/cap09-fig1.pdf}
+\caption{Espejo cilíndrico parabólico: la parábola de base $\mathrm{ASB}$, el
+foco $\mathrm{F}$ y las trazas $\mathrm{AFA}'$ y $\mathrm{BFB}'$ de los planos
+que limitan el haz reflejado.}
+\label{fig:v2-09:1}
+\end{figure}
+
+Sea un espejo en forma de cilindro parabólico (fig.~\ref{fig:v2-09:1}), y
+$\mathrm{ASB}$ la parábola de base; supondremos que los extremos $\mathrm{A}$ y
+$\mathrm{B}$ equidistan de $\mathrm{S}$: el plano trazado por el eje
+$\mathrm{SF}$ de la parábola paralelamente a las generatrices del cilindro será
+un plano de simetría.
+
+Una onda plana cae sobre este cilindro: los planos de onda son perpendiculares
+al eje $\mathrm{SF}$. Según la teoría geométrica de la reflexión, los rayos
+reflejados pasan por el foco $\mathrm{F}$ y las ondas reflejadas pasan por la
+línea focal, trazada en $\mathrm{F}$ paralelamente a las generatrices del
+cilindro. Los rayos formarían, pues, un haz limitado por los planos paralelos a
+las generatrices, cuyas trazas sobre el plano de la figura son
+$\mathrm{AFA}'$ y $\mathrm{BFB}'$.
+
+Tomemos la línea focal como eje de las $x$; como plano de las $xy$ el plano que
+contiene este eje y el eje $\mathrm{SF}$ de la parábola: este será el plano de
+simetría. Hagamos luego:
+\[
+\begin{aligned}
+y&=\rho\cos\omega\\
+z&=\rho\sin\omega.
+\end{aligned}
+\]
+
+Supongamos que la vibración sea paralela a $\mathrm{O}x$; podremos escribir:
+\[
+\xi=f(\rho,\omega)\cos pt+f_1(\rho,\omega)\sin pt,
+\]
+$\xi$ debe verificar la ecuación
+\[
+\Delta\xi+\alpha^2\xi=0.
+\]
+
+Hemos hallado que $\xi$ debía entonces ser de la forma\footnote{Para más
+detalles sobre las propiedades de estas ecuaciones y de las funciones
+$\mathrm{J}_n(\rho)$, véase Tisserand, \emph{Traité de mécanique céleste}.}:
+\[
+\begin{aligned}
+\xi={}&\mathrm{A}_0\mathrm{J}_0(\alpha\rho)
++\mathrm{A}_1\mathrm{J}_1(\alpha\rho)\cos\omega
++\mathrm{A}_2\mathrm{J}_2(\alpha\rho)\cos 2\omega+\ldots\ldots\\
+&+\mathrm{B}_1\mathrm{J}_1(\alpha\rho)\sin\omega
++\mathrm{B}_2\mathrm{J}_2(\alpha\rho)\sin 2\omega+\ldots\ldots
+\end{aligned}
+\]
+
+$\mathrm{A}_0,\mathrm{A}_1,\ldots\ldots,\mathrm{B}_0,\mathrm{B}_1,\ldots\ldots$
+no dependen de $\rho$ ni de $\omega$, pero son funciones de $t$.
+\[
+\begin{aligned}
+\mathrm{A}_n&=\mathrm{A}'_n\cos pt+\mathrm{A}''_n\sin pt\\
+\mathrm{B}_n&=\mathrm{B}'_n\cos pt+\mathrm{B}''_n\sin pt.
+\end{aligned}
+\]
+
+Siendo el plano de las $xy$ un plano de simetría, $\xi$ no cambia cuando se
+reemplaza $\omega$ por $-\omega$; los términos que contienen los senos deben,
+pues, ser nulos, y la expresión de $\xi$ reducirse a:
+\[
+\begin{aligned}
+\xi&=\sum\mathrm{A}_n\mathrm{J}_n(\alpha\rho)\cos n\omega\\
+&=\sum\mathrm{A}_{2n}\mathrm{J}_{2n}(\alpha\rho)\cos 2n\omega
++\sum\mathrm{A}_{2n+1}\mathrm{J}_{2n+1}(\alpha\rho)\cos(2n+1)\,\omega.
+\end{aligned}
+\]
+
+Si $\rho$ se hace muy grande, podremos calcular un valor asintótico de $\xi$.
+Ya hemos dado (§\hyperlink{par.85}{85}) una fórmula asintótica para
+$\mathrm{J}_0(\rho)$:
+\[
+\mathrm{J}_0(\rho)=\sqrt{\frac{2}{\pi\rho}}\,\cos\left(\rho-\frac{\pi}{4}\right).
+\]
+
+Por otra parte, las funciones $\mathrm{J}$ están ligadas por la relación de
+recurrencia:
+\[
+n\mathrm{J}_n(\rho)=\frac{\rho}{2}\left[\mathrm{J}_{n-1}(\rho)
++\mathrm{J}_{n+1}(\rho)\right]
+\]
+o\footnote{El original imprime
+$\mathrm{J}_{n-1}(\rho)+\mathrm{J}_{n+1}(\rho)+\dfrac{2n}{\rho}\,
+\mathrm{J}_n(\rho)$; es una errata evidente: debe leerse un signo $=$ en lugar
+del segundo signo $+$.~(N.~del T.)}
+\[
+\mathrm{J}_{n-1}(\rho)+\mathrm{J}_{n+1}(\rho)=\frac{2n}{\rho}\,\mathrm{J}_n(\rho)
+\]
+cuando $\rho$ se hace muy grande, el segundo miembro tiende a $0$ y
+aproximadamente:
+\[
+\mathrm{J}_{n-1}(\rho)+\mathrm{J}_{n+1}(\rho)=0
+\]
+de donde, aplicando sucesivamente esta relación a partir de $\mathrm{J}_0$ y de
+$\mathrm{J}_1$:
+\[
+\begin{aligned}
+\mathrm{J}_{2n}(\rho)&=(-1)^n\,\mathrm{J}_0\\
+\mathrm{J}_{2n+1}(\rho)&=(-1)^n\,\mathrm{J}_1.
+\end{aligned}
+\]
+
+Para calcular $\mathrm{J}_1$, haremos uso de la relación
+\[
+\frac{d\mathrm{J}_1}{d\rho}=\mathrm{J}_0(\rho),
+\]
+que solo tiene lugar aproximadamente, cuando $\rho$ es muy grande; la relación
+exacta es $\dfrac{d\mathrm{J}_1}{d\rho}=\mathrm{J}_0-\dfrac{\mathrm{J}_1}{\rho}$,
+cuyo último término es entonces despreciable. De ahí sacaremos:\footnote{En esta fórmula y en las dos siguientes el original
+imprime $\sqrt{\dfrac{\pi}{2\rho}}$, con $\pi$ y $2$ invertidos: el factor es
+$\sqrt{\dfrac{2}{\pi\rho}}$, el mismo que en $\mathrm{J}_0$. Además, imprime el segundo
+término de la derivada como $-\dfrac{1}{\rho}\sqrt{\dfrac{\pi}{\rho}}\,
+\sin\left(\rho-\dfrac{\pi}{4}\right)$. Corregimos estas expresiones.~(N.~del T.)}
+\[
+\mathrm{J}_1=\sqrt{\frac{2}{\pi\rho}}\,\sin\left(\rho-\frac{\pi}{4}\right).
+\]
+
+En efecto, diferenciemos:
+\[
+\frac{d\mathrm{J}_1}{d\rho}=\sqrt{\frac{2}{\pi\rho}}\,
+\cos\left(\rho-\frac{\pi}{4}\right)
+-\frac{1}{2\rho}\,\sqrt{\frac{2}{\pi\rho}}\,
+\sin\left(\rho-\frac{\pi}{4}\right).
+\]
+
+El segundo término, que contiene $\rho$ en el denominador, es despreciable, y
+queda
+\[
+\frac{d\mathrm{J}_1}{d\rho}=\sqrt{\frac{2}{\pi\rho}}\,
+\cos\left(\rho-\frac{\pi}{4}\right)=\mathrm{J}_0(\rho).
+\]
+
+De una manera general, tendremos, cualquiera que sea $n$:\footnote{El original
+imprime $+\,n\,\dfrac{\pi}{2}$ dentro del coseno; debe ser
+$-\,n\,\dfrac{\pi}{2}$, único signo compatible con el valor de $\mathrm{J}_1$
+que acaba de hallarse.~(N.~del T.)}
+\[
+\mathrm{J}_n(\rho)=\sqrt{\frac{2}{\pi\rho}}\,
+\cos\left(\rho-\frac{\pi}{4}-n\,\frac{\pi}{2}\right).
+\]
+
+Hagamos, para abreviar:\footnote{En la última de las fórmulas que siguen el
+original imprime
+$\mathrm{J}_n(\alpha\rho)=\mathrm{H}\left(\psi+n\,\dfrac{\pi}{2}\right)$; falta
+el coseno, y el signo debe ser $-$, como en la fórmula anterior.~(N.~del T.)}
+\[
+\mathrm{H}=\sqrt{\frac{2}{\pi\alpha\rho}}\quad\text{y}\quad
+\alpha\rho-\frac{\pi}{4}=\psi
+\]
+\[
+\mathrm{J}_n(\alpha\rho)=\mathrm{H}\cos\left(\psi-n\,\frac{\pi}{2}\right)
+\]
+de donde $\mathrm{J}_{2n}(\alpha\rho)=(-1)^n\,\mathrm{H}\cos\psi$ y
+$\mathrm{J}_{2n+1}(\alpha\rho)=(-1)^n\,\mathrm{H}\sin\psi$, conforme a lo que
+precede, y para $\rho$ muy grande tendremos:
+\[
+\begin{aligned}
+\xi={}&\sum\mathrm{H}\mathrm{A}_{2n}\,(-1)^n\cos\psi\cos 2n\omega\\
+&+\sum\mathrm{H}\mathrm{A}_{2n+1}\,(-1)^n\sin\psi\cos(2n+1)\,\omega,
+\end{aligned}
+\]
+lo que escribiré:\setcounter{equation}{0}\footnote{Poincaré reinicia aquí la
+numeración de ecuaciones. Conservamos la numeración de Poincaré.~(N.~del T.)}
+\begin{equation}
+\xi=\mathrm{H}\mathrm{B}\cos\psi+\mathrm{H}\mathrm{C}\sin\psi
+\tag{1}\label{eq:v2-09:1b}
+\end{equation}
+con
+\begin{gather*}
+\mathrm{B}=\sum\mathrm{A}_{2n}\,(-1)^n\cos 2n\omega\\
+\mathrm{C}=\sum\mathrm{A}_{2n+1}\,(-1)^n\cos(2n+1)\,\omega.
+\end{gather*}
+
+Observemos que los coeficientes $\mathrm{A}_n$, y por consiguiente
+$\mathrm{B}$ y $\mathrm{C}$, dependen del tiempo. $\mathrm{B}$ no contiene sino
+múltiplos pares de $\omega$ y no cambia cuando se reemplaza $\omega$ por
+$\pi-\omega$.
+
+Por el contrario, $\mathrm{C}$, que no encierra sino múltiplos impares de
+$\omega$, cambia de signo cuando $\omega$ se cambia en $\pi-\omega$.
+
+\noindent\anclapar{125}\textbf{125.} Esta expresión da el valor de $\xi$ cuando
+uno se aleja mucho del foco. Ahora bien, a una gran distancia del foco no habrá
+difracción sensible; podremos, pues, admitir que la amplitud, que está en razón
+inversa de $\sqrt{\rho}$, es igual a $\mathrm{H}$ en el interior del haz y a
+$0$ en el exterior. Conviene observar además que la onda es convergente del lado
+de acá del foco y divergente más allá.
+
+Sea $\beta$ la semiabertura $\mathrm{SFA}$ del espejo.
+
+Para los valores de $\omega$ comprendidos entre $0$ y $+\beta$, la onda es
+convergente, de donde:
+\[
+\xi=\mathrm{H}\cos\left(\alpha\rho-\frac{\pi}{4}+pt\right)
+=\mathrm{H}\cos(\psi+pt)
+\]
+
+Para $\omega$ comprendido entre $+\beta$ y $\pi-\beta$, se está fuera del haz y
+no hay luz:
+\[
+\xi=0.
+\]
+
+Para $\omega$ comprendido entre $\pi-\beta$ y $\pi$, la onda es divergente y se
+tiene:
+\[
+\xi=\mathrm{H}\cos(\psi-pt)
+\]
+
+Comparando esta expresión de $\xi$ con la expresión
+(\hyperref[eq:v2-09:1b]{1}), desarrollando
+$\cos(\psi\pm pt)=\cos\psi\cos pt\mp\sin\psi\sin pt$ e identificando los coeficientes de $\cos\psi$ y de
+$\sin\psi$, hallaremos:\footnote{En el primer intervalo ($0<\omega<\beta$) el
+original imprime $\mathrm{C}=\sin pt$. Como
+$\mathrm{H}\cos(\psi+pt)=\mathrm{H}\cos pt\cos\psi-\mathrm{H}\sin pt\sin\psi$,
+debe ser $\mathrm{C}=-\sin pt$, lo que además concuerda con el cambio de signo
+de $\mathrm{C}$ al cambiar $\omega$ en $\pi-\omega$.~(N.~del T.)}
+\[
+\begin{aligned}
+0<\omega<\beta&\quad
+\left\{\begin{aligned}\mathrm{B}&=\cos pt\\ \mathrm{C}&=-\sin pt\end{aligned}\right.\\
+\beta<\omega<\pi-\beta&\quad
+\left\{\begin{aligned}\mathrm{B}&=0\\ \mathrm{C}&=0\end{aligned}\right.\\
+\pi-\beta<\omega<\pi&\quad
+\left\{\begin{aligned}\mathrm{B}&=\cos pt\\ \mathrm{C}&=\sin pt\end{aligned}\right.
+\end{aligned}
+\]
+
+Estas funciones $\mathrm{B}$ y $\mathrm{C}$ están, pues, definidas entre $0$ y
+$\pi$ y, por consiguiente, entre $-\pi$ y $+\pi$. Basta, para extender la
+definición a este segundo intervalo, cambiar $\omega$ en $-\omega$, lo que no
+modifica ni $\mathrm{B}$ ni $\mathrm{C}$.\footnote{El original dice que basta
+cambiar $\omega$ en $\pi-\omega$, «lo que modifica el signo de $\mathrm{C}$ sin
+cambiar el de $\mathrm{B}$». Ese cambio no sale del intervalo $(0,\pi)$; los
+valores negativos de $\omega$ se obtienen cambiando $\omega$ en $-\omega$, y las
+dos series, que solo contienen cosenos, no se alteran.~(N.~del T.)}
+
+La fórmula de Fourier permite entonces calcular los coeficientes
+$\mathrm{A}$. Como $\mathrm{B}$ y $\mathrm{C}$ son funciones pares de $\omega$, y
+las dos porciones del haz, a un lado y otro del foco, dan la misma contribución a
+cada integral, se tiene
+\begin{gather*}
+(-1)^n\mathrm{A}_{2n}=\frac{1}{\pi}\int_{-\pi}^{+\pi}\mathrm{B}\cos 2n\omega\,d\omega
+=\frac{2\cos pt}{\pi}\int_{-\beta}^{+\beta}\cos 2n\omega\,d\omega\\
+(-1)^n\mathrm{A}_{2n+1}
+=\frac{1}{\pi}\int_{-\pi}^{+\pi}\mathrm{C}\cos(2n+1)\,\omega\,d\omega
+=-\frac{2\sin pt}{\pi}\int_{-\beta}^{+\beta}\cos(2n+1)\,\omega\,d\omega,
+\end{gather*}
+y se halla:\footnote{El original omite los factores $\cos pt$ y $-\sin pt$, e
+imprime la segunda fórmula con «$\mathrm{A}_{2n}+1$» en el primer miembro y $2n$ en
+el denominador; debe leerse $\mathrm{A}_{2n+1}$ y $2n+1$.~(N.~del T.)}
+\[
+\begin{aligned}
+\mathrm{A}_{2n}&=(-1)^n\,\frac{\sin 2n\beta}{2n}\,\frac{4}{\pi}\cos pt\\
+\mathrm{A}_{2n+1}&=-(-1)^n\,\frac{\sin(2n+1)\,\beta}{2n+1}\,\frac{4}{\pi}\sin pt.
+\end{aligned}
+\]
+Para $n=0$, el término constante de la serie de Fourier no es sino la mitad del que
+da la fórmula general, y se tiene $\mathrm{A}_0=\dfrac{2\beta}{\pi}\cos pt$.
+
+\noindent\anclapar{126}\textbf{126.} Volvamos ahora al valor exacto de $\xi$:
+en el plano de las $xz$, que es el plano trazado por la línea focal
+perpendicularmente al eje $\mathrm{SF}$, la expresión asintótica de $\xi$ sería
+nula.
+
+Para este plano focal, $\omega=\dfrac{\pi}{2}$ y por tanto:
+\[
+\begin{aligned}
+\cos(2n+1)\,\omega&=0\\
+\cos 2n\omega&=(-1)^n
+\end{aligned}
+\]
+
+Luego:
+\[
+\xi=\sum\mathrm{A}_{2n}\,(-1)^n\,\mathrm{J}_{2n}(\alpha\rho).
+\]
+
+Para terminar el cálculo vamos a servirnos de la expresión de
+$\mathrm{J}_{2n}(\alpha\rho)$ en forma de integral definida según los senos y
+cosenos de los múltiplos de $\varphi$. Se sabe que:\footnote{En la primera línea el
+original termina la serie en el término en $\mathrm{J}_3$, sin puntos
+suspensivos.~(N.~del T.)}
+\[
+\begin{aligned}
+e^{\sqrt{-1}\,\alpha\rho\sin\varphi}
+&=\mathrm{J}_0+2\sqrt{-1}\,\mathrm{J}_1\sin\varphi+2\mathrm{J}_2\cos 2\varphi
++2\sqrt{-1}\,\mathrm{J}_3\sin 3\varphi+\ldots\\
+&=\mathrm{J}_0+2\sum\mathrm{J}_{2n}\cos 2n\varphi
++2\sqrt{-1}\sum\mathrm{J}_{2n+1}\sin(2n+1)\,\varphi
+\end{aligned}
+\]
+
+Desarrollando $e^{\sqrt{-1}\,\alpha\rho\sin\varphi}$ por la fórmula de Fourier y
+comparando, es decir, multiplicando los dos miembros por $\cos 2n\varphi$ e
+integrando de $0$ a $2\pi$, lo que hace desaparecer todos los términos salvo el que
+contiene $\mathrm{J}_{2n}$, resulta:
+\begin{gather*}
+2\pi\mathrm{J}_0=\int_0^{2\pi}e^{\sqrt{-1}\,\alpha\rho\sin\varphi}\,d\varphi\\
+2\pi\mathrm{J}_{2n}=\int_0^{2\pi}e^{\sqrt{-1}\,\alpha\rho\sin\varphi}
+\cos 2n\varphi\,d\varphi
+\end{gather*}
+
+Sustituyamos estos valores en la expresión de $\xi$:
+\[
+2\pi\xi=\int_0^{2\pi}e^{\sqrt{-1}\,\alpha\rho\sin\varphi}
+\sum\mathrm{A}_{2n}\,(-1)^n\cos 2n\varphi\,d\varphi
+\]
+
+Como la integral es definida y los límites son constantes numéricas, podemos
+cambiar $\varphi$ en $\omega$ y escribir:
+\[
+\begin{aligned}
+2\pi\xi&=\int_0^{2\pi}e^{\sqrt{-1}\,\alpha\rho\sin\omega}
+\sum\mathrm{A}_{2n}\,(-1)^n\cos 2n\omega\,d\omega\\
+&=\int_0^{2\pi}\mathrm{B}\,e^{\sqrt{-1}\,\alpha\rho\sin\omega}\,d\omega.
+\end{aligned}
+\]
+
+$\mathrm{B}$ y $\sin\omega$ no cambian cuando se reemplaza $\omega$ por
+$\pi-\omega$; el intervalo de $0$ a $2\pi$ puede sustituirse, por la periodicidad,
+por el de $-\dfrac{\pi}{2}$ a $\dfrac{3\pi}{2}$, cuya segunda mitad se reduce así a
+la primera, luego:\setcounter{equation}{2}\footnote{El original numera (3)
+esta fórmula sin que en este tramo, que comienza con la ecuación
+(\hyperref[eq:v2-09:1b]{1}), exista una (2). Conservamos la numeración de
+Poincaré.~(N.~del T.)}
+\begin{equation}
+2\pi\xi=2\int_{-\frac{\pi}{2}}^{+\frac{\pi}{2}}
+\mathrm{B}\,e^{\sqrt{-1}\,\alpha\rho\sin\omega}\,d\omega
+\tag{3}\label{eq:v2-09:3b}
+\end{equation}
+
+Ahora bien, hemos hallado:\footnote{En la segunda línea el original imprime
+$\pi-\beta<\omega<\pi$; en ese intervalo $\mathrm{B}=\cos pt$. El intervalo en
+que $\mathrm{B}$ es nulo es $\beta<\omega<\pi-\beta$.~(N.~del T.)}
+\[
+\begin{aligned}
+\text{Para }0<\omega<\beta\qquad&\mathrm{B}=\cos pt\\
+\beta<\omega<\pi-\beta\qquad&\mathrm{B}=0
+\end{aligned}
+\]
+
+Por consiguiente, en el plano focal, $\xi$ se expresa mediante la integral:
+\[
+\pi\xi=\int_{-\beta}^{+\beta}\cos pt\,
+e^{\sqrt{-1}\,\alpha\rho\sin\omega}\,d\omega
+\]
+análoga a las integrales de Fresnel. Los elementos correspondientes a $\omega$ y a
+$-\omega$ dan partes imaginarias que se destruyen, y queda
+\[
+\pi\xi=\cos pt\int_{-\beta}^{+\beta}\cos(\alpha\rho\sin\omega)\,d\omega.
+\]
+
+Es de notar que el mismo método es aplicable sin ningún cambio si la intensidad
+del haz convergente, en lugar de ser independiente de $\omega$ en toda la
+extensión de este haz y nula en el exterior del haz, como hemos supuesto,
+variase según una ley enteramente cualquiera. La fórmula
+(\hyperref[eq:v2-09:3b]{3}) seguiría siendo verdadera.
+
+\section{Ondas esféricas}
+
+\noindent\anclapar{127}\textbf{127. Ondas esféricas.} — Sea una onda esférica
+que de convergente se vuelve divergente.
+
+Tomemos el foco como origen de las coordenadas polares definidas por:
+\[
+\begin{aligned}
+x&=r\sin\theta\cos\omega\\
+y&=r\sin\theta\sin\omega\\
+z&=r\cos\theta.
+\end{aligned}
+\]
+
+Queremos hallar una función $\xi$ de $r,\theta,\omega$ que verifique la
+ecuación:\setcounter{equation}{0}\footnote{Poincaré reinicia aquí la numeración
+de ecuaciones. Conservamos la numeración de Poincaré.~(N.~del T.)}
+\begin{equation}
+\Delta\xi+\alpha^2\xi=0\tag{1}\label{eq:v2-09:1c}
+\end{equation}
+
+A este efecto es necesario dar la definición de las funciones esféricas y
+algunas de sus propiedades.
+
+Se llama función esférica de orden $n$ una función $\mathrm{X}_n$ de $\theta$ y
+de $\omega$ que, multiplicada por $r^n$, da un polinomio $\mathrm{P}_n$
+homogéneo de grado $n$ en $x,y,z$ y que satisface la ecuación
+\[
+\Delta\mathrm{P}_n=0
+\]
+
+Una función cualquiera $\xi$ de $(r,\theta,\omega)$ puede ponerse bajo la
+forma:
+\[
+\xi=\sum\mathrm{F}_n\mathrm{X}_n
+\]
+dependiendo $\mathrm{F}_n$ solamente de $r$.
+
+Escribamos que $\xi$ verifica la ecuación (\hyperref[eq:v2-09:1c]{1}):
+\begin{gather*}
+\frac{d^2\xi}{dx^2}=\sum\frac{d^2(\mathrm{F}_n\mathrm{X}_n)}{dx^2}
+=\sum\mathrm{X}_n\,\frac{d^2\mathrm{F}_n}{dx^2}
++2\sum\frac{d\mathrm{X}_n}{dx}\,\frac{d\mathrm{F}_n}{dx}
++\sum\mathrm{F}_n\,\frac{d^2\mathrm{X}_n}{dx^2}\\
+\Delta\xi=\sum\mathrm{X}_n\Delta\mathrm{F}_n
++2\sum\left(\frac{d\mathrm{X}_n}{dx}\,\frac{d\mathrm{F}_n}{dx}
++\frac{d\mathrm{X}_n}{dy}\,\frac{d\mathrm{F}_n}{dy}
++\frac{d\mathrm{X}_n}{dz}\,\frac{d\mathrm{F}_n}{dz}\right)
++\sum\mathrm{F}_n\Delta\mathrm{X}_n.
+\end{gather*}
+
+El segundo término es nulo; en efecto:
+\begin{gather*}
+\frac{d\mathrm{F}_n}{dx}=\frac{x}{r}\,\frac{d\mathrm{F}_n}{dr},\ \text{etc.}\\
+\frac{d\mathrm{X}_n}{dx}\,\frac{d\mathrm{F}_n}{dx}
++\frac{d\mathrm{X}_n}{dy}\,\frac{d\mathrm{F}_n}{dy}
++\frac{d\mathrm{X}_n}{dz}\,\frac{d\mathrm{F}_n}{dz}
+=\frac{1}{r}\,\frac{d\mathrm{F}_n}{dr}\left[x\,\frac{d\mathrm{X}_n}{dx}
++y\,\frac{d\mathrm{X}_n}{dy}+z\,\frac{d\mathrm{X}_n}{dz}\right]
+\end{gather*}
+Pero, según el teorema de las funciones homogéneas, el factor entre $[\ \ ]$ es
+nulo: pues $\mathrm{X}_n$ es una función homogénea de grado $0$ de $(x,y,z)$,
+ya que $\theta$ y $\omega$ son de grado $0$ en $(z\,y\,x)$ y $\mathrm{X}_n$ no
+depende de $r$.
+
+Luego:
+\[
+\Delta\xi=\sum\mathrm{X}_n\Delta\mathrm{F}_n
++\sum\mathrm{F}_n\Delta\mathrm{X}_n.
+\]
+
+Según la definición de las funciones esféricas:
+\begin{equation}
+0=\Delta\mathrm{P}_n=\Delta r^n\mathrm{X}_n
+=\mathrm{X}_n\Delta r^n+r^n\Delta\mathrm{X}_n.\tag{2}\label{eq:v2-09:2b}
+\end{equation}
+Los productos de las primeras derivadas no figuran en el último miembro por la
+misma razón que antes, pues $r^n$ no depende sino de $r$.
+
+Si $\mathrm{F}_n$ no depende sino de $r$:
+\[
+\Delta\mathrm{F}_n=\frac{d^2\mathrm{F}_n}{dr^2}
++\frac{2}{r}\,\frac{d\mathrm{F}_n}{dr}.
+\]
+
+Apliquemos esta fórmula a $r^n$:\footnote{El original imprime $\Delta r_n$; es
+una errata por $\Delta r^n$.~(N.~del T.)}
+\[
+\Delta r^n=n(n-1)\,r^{n-2}+2n\,r^{n-2}=n(n+1)\,r^{n-2}.
+\]
+
+Reemplacemos $\Delta r^n$ por su valor en (\hyperref[eq:v2-09:2b]{2}):
+\[
+0=\mathrm{X}_n\,n(n+1)\,r^{n-2}+r^n\Delta\mathrm{X}_n
+\]
+\begin{equation}
+\frac{\Delta\mathrm{X}_n}{\mathrm{X}_n}=-\frac{n(n+1)}{r^2}.
+\tag{3}\label{eq:v2-09:3c}
+\end{equation}
+
+Saquemos de esta ecuación el valor de $\Delta\mathrm{X}_n$ y llevémoslo a
+$\Delta\xi$; resulta:
+\begin{equation}
+\Delta\xi=\sum\mathrm{X}_n\left(\Delta\mathrm{F}_n
+-\frac{n(n+1)}{r^2}\,\mathrm{F}_n\right).\tag{4}\label{eq:v2-09:4b}
+\end{equation}
+
+La ecuación (\hyperref[eq:v2-09:1c]{1}) puede entonces ponerse bajo la
+forma:\footnote{En esta ecuación el original imprime $\dfrac{d\mathrm{F}}{dr}$,
+sin el índice $n$, y en la siguiente $\mathrm{F}_1$ en lugar de
+$\mathrm{F}_n$.~(N.~del T.)}
+\begin{equation}
+\sum\mathrm{X}_n\left[\frac{d^2\mathrm{F}_n}{dr^2}
++\frac{2}{r}\,\frac{d\mathrm{F}_n}{dr}
++\mathrm{F}_n\left(\alpha^2-\frac{n(n+1)}{r^2}\right)\right]=0.
+\tag{5}\label{eq:v2-09:5}
+\end{equation}
+
+El primer miembro debe ser idénticamente nulo, lo que exige que el término
+general sea nulo. La función $\mathrm{F}_n$ debe, pues, verificar la ecuación
+diferencial:
+\begin{equation}
+\frac{d^2\mathrm{F}_n}{dr^2}+\frac{2}{r}\,\frac{d\mathrm{F}_n}{dr}
++\mathrm{F}_n\left(\alpha^2-\frac{n(n+1)}{r^2}\right)=0.
+\tag{6}\label{eq:v2-09:6}
+\end{equation}
+
+La única solución de esta ecuación que permanece finita para $r=0$ es un
+polinomio entero en $\cos\alpha r$, $\sin\alpha r$ y $\dfrac{1}{r}$.
+
+Hagamos:\footnote{El original imprime $2^n n$ en el denominador; es una errata
+por $2^n n!$, como en la expresión de los polinomios de Legendre que se da más
+abajo.~(N.~del T.)}
+\begin{gather*}
+\mathrm{U}_n=\frac{\mathrm{D}^n\,(u^2-1)^n}{2^n n!}\\
+\mathrm{R}_n=\int_{-1}^{+1}e^{\sqrt{-1}\,\alpha ru}\,\mathrm{U}_n\,
+(\sqrt{-1})^n\,du.
+\end{gather*}
+
+Esta expresión es una función de $r$; es un polinomio entero en
+$e^{\sqrt{-1}\,\alpha r}$, $e^{-\sqrt{-1}\,\alpha r}$ y $\dfrac{1}{r}$, por
+tanto en $\cos\alpha r$, $\sin\alpha r$ y $\dfrac{1}{r}$; es la solución
+buscada. Integrando repetidamente por partes, en efecto, se hacen aparecer las
+potencias sucesivas de $\dfrac{1}{r}$, y la operación se detiene, puesto que
+$\mathrm{U}_n$ es un polinomio en $u$. Para verificar la ecuación
+(\hyperref[eq:v2-09:6]{6}), designemos por $w$ la exponencial
+$e^{\sqrt{-1}\,\alpha ru}$; se tiene
+\[
+r^2\,\frac{d^2w}{dr^2}+2r\,\frac{dw}{dr}+\alpha^2r^2w
+=-\frac{d}{du}\left[(1-u^2)\,\frac{dw}{du}\right].
+\]
+Multipliquemos por $\mathrm{U}_n$ e integremos dos veces por partes entre $-1$ y
+$+1$; los términos integrados contienen el factor $1-u^2$ y son nulos, y como el
+polinomio $\mathrm{U}_n$ satisface la ecuación de Legendre
+\[
+\frac{d}{du}\left[(1-u^2)\,\frac{d\mathrm{U}_n}{du}\right]=-n(n+1)\,\mathrm{U}_n,
+\]
+resulta
+\[
+r^2\,\frac{d^2\mathrm{R}_n}{dr^2}+2r\,\frac{d\mathrm{R}_n}{dr}
++\alpha^2r^2\mathrm{R}_n=n(n+1)\,\mathrm{R}_n,
+\]
+que es la ecuación (\hyperref[eq:v2-09:6]{6}). La función $\mathrm{R}_n$ permanece
+además finita para $r=0$.
+
+Se verifica además fácilmente que se tiene:\footnote{El original imprime el
+argumento $\alpha\rho$, que debe ser $\alpha r$, y omite el factor $2\,(-1)^n$, que
+exige la definición anterior de $\mathrm{R}_n$.~(N.~del T.)}
+\[
+\mathrm{R}_n=2\,(-1)^n\sqrt{\frac{\pi}{2\alpha r}}\,
+\mathrm{J}_{n+\frac{1}{2}}(\alpha r).
+\]
+Poniendo, en efecto, $\mathrm{R}_n=\dfrac{v}{\sqrt{r}}$, la ecuación
+(\hyperref[eq:v2-09:6]{6}) se convierte en
+\[
+\frac{d^2v}{dr^2}+\frac{1}{r}\,\frac{dv}{dr}
++v\left[\alpha^2-\frac{\left(n+\frac{1}{2}\right)^2}{r^2}\right]=0,
+\]
+que es la de las funciones de Bessel de orden $n+\dfrac{1}{2}$; el factor constante
+se determina comparando los primeros términos de los desarrollos de los dos miembros
+según las potencias de $r$.
+
+Luego
+\[
+\mathrm{F}_n=\mathrm{A}_n\mathrm{R}_n,
+\]
+no dependiendo $\mathrm{A}_n$ sino del tiempo, y
+\[
+\xi=\sum\mathrm{A}_n\mathrm{R}_n\mathrm{X}_n,
+\]
+
+Las funciones esféricas contienen, como casos particulares, los polinomios de
+Legendre.
+\[
+\mathrm{X}_n(\theta)=\frac{\mathrm{D}^n}{(d\cos\theta)^n}\,
+\frac{(\cos^2\theta-1)^n}{2^n n!}.
+\]
+
+Para determinar $\mathrm{A}_n$, se podría proceder como en el caso precedente.
+
+Cuando $r$ es muy grande, el primer término de $\mathrm{R}_n$, que contiene
+$\dfrac{1}{r}$, es el único sensible y el valor asintótico de $\mathrm{R}_n$ se
+expresa por:
+\[
+\begin{aligned}
+\mathrm{R}_n&=\pm\frac{2}{\alpha}\,\frac{\sin\alpha r}{r}\ \text{para $n$ par}\,;\\
+\mathrm{R}_n&=\pm\frac{2}{\alpha}\,\frac{\cos\alpha r}{r}\ \text{para $n$ impar}.
+\end{aligned}
+\]
+Una integración por partes da, en efecto, puesto que $\mathrm{U}_n$ es igual a $1$
+para $u=1$ y a $(-1)^n$ para $u=-1$,
+\[
+\mathrm{R}_n=(\sqrt{-1})^n\,
+\frac{e^{\sqrt{-1}\,\alpha r}-(-1)^n\,e^{-\sqrt{-1}\,\alpha r}}
+{\sqrt{-1}\,\alpha r}+\cdots,
+\]
+donde los términos no escritos contienen $\dfrac{1}{r^2}$ y las potencias
+superiores; el signo es el de $(-1)^{\frac{n}{2}}$ si $n$ es par y el de
+$(-1)^{\frac{n-1}{2}}$ si $n$ es impar. Podemos suponer el factor constante
+$\dfrac{2}{\alpha}$ incluido en los coeficientes $\mathrm{A}_n$.\footnote{El
+original omite el factor $\dfrac{2}{\alpha}$ en los dos valores asintóticos de
+$\mathrm{R}_n$, sin advertirlo.~(N.~del T.)}
+
+Para $r$ muy grande tendremos, pues:
+\[
+r\xi=\sum\mathrm{A}_{2n}\,(-1)^n\sin\alpha r\,\mathrm{X}_{2n}
++\sum\mathrm{A}_{2n+1}\,(-1)^n\cos\alpha r\,\mathrm{X}_{2n+1},
+\]
+lo que puedo escribir:
+\[
+r\xi=\mathrm{B}\sin\alpha r+\mathrm{C}\cos\alpha r
+\]
+con
+\[
+\mathrm{B}=\sum\mathrm{A}_{2n}\,(-1)^n\,\mathrm{X}_{2n}\,;\qquad
+\mathrm{C}=\sum\mathrm{A}_{2n+1}\,(-1)^n\,\mathrm{X}_{2n+1}.
+\]
+
+Pero en un punto muy alejado del foco podemos mirar la luz observada como
+constituida por la superposición de un haz convergente y de un haz divergente.
+
+Sea entonces:
+\[
+r\xi=f_1(\omega,\theta)\cos(\alpha r+pt)
+\]
+la ecuación del haz convergente. La función $f_1(\omega,\theta)$ puede
+considerarse como uno de los datos de la cuestión. Sea:
+\[
+r\xi=f_2(\omega,\theta)\cos(\alpha r-pt),
+\]
+la del haz divergente. Debemos tener:
+\[
+\mathrm{B}\sin\alpha r+\mathrm{C}\cos\alpha r
+=f_1\cos(\alpha r+pt)+f_2\cos(\alpha r-pt),
+\]
+o, desarrollando los cosenos e identificando los coeficientes de $\sin\alpha r$ y de
+$\cos\alpha r$:
+\[
+\begin{aligned}
+\mathrm{B}&=(f_2-f_1)\sin pt\\
+\mathrm{C}&=(f_2+f_1)\cos pt.
+\end{aligned}
+\]
+
+Cuando se pasa de una dirección a la dirección diametralmente opuesta, es
+decir, cuando se cambia $\omega$ en $\omega+\pi$, y $\theta$ en $\pi-\theta$,
+$\mathrm{B}$, que no contiene sino funciones esféricas de orden par, no
+cambiará, y $\mathrm{C}$, que no contiene sino funciones esféricas de orden
+impar, cambiará de signo. Si $f'_1$ y $f'_2$ designan los valores de las dos
+funciones en la dirección opuesta, se tiene, pues,
+\[
+f'_2-f'_1=f_2-f_1,\qquad f'_2+f'_1=-(f_2+f_1),
+\]
+y, restando la primera igualdad de la segunda, $f'_1=-f_2$. Se puede concluir de ello
+que:
+\[
+f_2(\omega,\theta)=-f_1(\omega+\pi,\pi-\theta).
+\]
+
+Se advertirá el cambio de signo implicado por esta fórmula; es una confirmación
+de los resultados de los §§\hyperlink{par.107}{107} y siguientes.
+
+Conociendo $f_2$ y $f_1$, se deducirán sin dificultad $\mathrm{B}$ y
+$\mathrm{C}$ y, por consiguiente, los coeficientes $\mathrm{A}_n$. El
+conocimiento de estos coeficientes permitiría estudiar los fenómenos de
+interferencia en la vecindad del foco. No se llegaría, sin embargo, a una
+fórmula relativamente simple y elegante, como la que hemos obtenido en el caso
+de las ondas cilíndricas.
+
+\section{Polarización por difracción}
+
+\noindent\anclapar{128}\textbf{128. Polarización por difracción.} — Se ha
+atribuido a esta cuestión de la polarización por difracción una importancia muy
+grande; se esperaba llegar mediante el estudio de estos fenómenos a decidir
+entre la teoría de Fresnel y la teoría de Neumann, es decir, a decidir si el
+plano de polarización es perpendicular o paralelo a la dirección de la
+vibración.
+
+Por una aplicación inexacta del principio de Huygens, se habían obtenido
+resultados que no fueron confirmados por la experiencia, y las esperanzas que
+se habían concebido no se justificaron.
+
+He aquí, poco más o menos, cómo se razonaba para aplicar el principio de
+Huygens.
+
+Supongamos una pantalla plana: tomemos el plano de esta pantalla como plano de
+las $xy$: sean en esta pantalla una o varias rendijas paralelas al eje de las
+$x$, e indefinidas (es el caso de una red). Sobre esta pantalla cae una onda
+plana paralela al plano de las $xy$, es decir, un haz de rayos paralelos a
+$\mathrm{O}z$. Sea $\mathrm{O}z$ uno de estos rayos: a consecuencia de la
+difracción tendremos del otro lado de la pantalla rayos desviados en diferentes
+direcciones, pero todos paralelos al plano de las $yz$. Llamaremos a este plano
+de las $yz$ plano de difracción (fig.~\ref{fig:v2-09:2}).
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.75\textwidth]{figuras/pdf/cap09-fig2.pdf}
+\caption[El rayo difractado $\mathrm{OD}$ y la descomposición de la vibración.]{El
+rayo difractado $\mathrm{OD}$ y la descomposición de la vibración paralela al plano de
+difracción; a la derecha, la vibración incidente $\mathrm{OL}$ y la vibración
+difractada $\mathrm{DM}$. En la figura original, el origen del último diagrama lleva la
+letra $\mathrm{O}$; aquí se ha puesto $\mathrm{D}$, de acuerdo con el
+texto.~(N.~del T.)}
+\label{fig:v2-09:2}
+\end{figure}
+
+Consideremos uno de estos rayos difractados $\mathrm{OD}$. Hay que distinguir
+dos casos:
+
+1.\textsuperscript{o} Supongamos la vibración incidente paralela a
+$\mathrm{O}x$, es decir, perpendicular al plano de difracción; por razón de
+simetría, sobre el rayo difractado la vibración en un punto $\mathrm{D}$ será
+todavía paralela a $\mathrm{O}x$, dirigida por ejemplo según $\mathrm{DH}$;
+solamente la amplitud será diferente, estará disminuida en cierta razón;
+
+2.\textsuperscript{o} Si la vibración incidente es paralela a $\mathrm{O}y$, es
+decir, paralela al plano de difracción, no se puede admitir que en
+$\mathrm{D}$ la vibración sea todavía paralela a $\mathrm{O}y$, puesto que ya
+no sería perpendicular al rayo $\mathrm{OD}$.
+
+Descompongamos la vibración incidente $\mathrm{OK}'$ en otras dos: una
+$\mathrm{OK}''$ dirigida según el rayo $\mathrm{OD}$, la otra
+$\mathrm{OK}'''$ perpendicular a $\mathrm{OD}$. La vibración $\mathrm{OK}''$,
+por ser longitudinal, no será transmitida por el éter; solo la segunda será
+transmitida y en $\mathrm{D}$ tendremos una vibración tal como
+$\mathrm{DK}_1$, perpendicular a $\mathrm{OD}$ en el plano de difracción.
+En las fórmulas de Fresnel, la razón en que se reduce la amplitud depende de la
+posición del punto $\mathrm{D}$ y de la forma de las rendijas, pero no de la dirección
+de la vibración; si $\mathrm{DK}$ representa la vibración que correspondería a
+$\mathrm{OK}'$ si la componente longitudinal se transmitiera como la otra, aplicando
+estas fórmulas se halla que:
+\[
+\frac{\mathrm{DH}}{\mathrm{OH}'}=\frac{\mathrm{DK}}{\mathrm{OK}'}
+=\frac{\mathrm{DK}_1}{\mathrm{OK}'''}.
+\]
+
+El triángulo $\mathrm{DKK}_1$ es, pues, rectángulo y semejante al triángulo
+$\mathrm{OK}'\mathrm{K}''$.\footnote{El original imprime
+$\mathrm{DKK}$; es una errata por $\mathrm{DKK}_1$. Los lados $\mathrm{DK}$ y
+$\mathrm{DK}_1$ tienen por homólogos $\mathrm{OK}'$ y $\mathrm{OK}'''$, es decir, los
+del triángulo $\mathrm{OK}'\mathrm{K}'''$, igual a
+$\mathrm{OK}'\mathrm{K}''$.~(N.~del T.)}
+
+Si la vibración $\mathrm{OL}$ no es paralela ni a $\mathrm{O}x$ ni a
+$\mathrm{O}y$, se la descompondrá en otras dos $\mathrm{OH}'$ y
+$\mathrm{OK}'$, dirigidas respectivamente según estos ejes.\footnote{El
+original imprime $\mathrm{OH}$ en lugar de $\mathrm{OH}'$.~(N.~del T.)}
+
+En el punto $\mathrm{D}$, $\mathrm{OH}'$ dará una vibración $\mathrm{DH}$
+paralela a $\mathrm{O}x$ y $\mathrm{OK}'$ una vibración $\mathrm{DK}_1$
+perpendicular a $\mathrm{OD}$ en el plano de difracción.\footnote{El original dice
+«parallèle à $\mathrm{O}y$»; es una inadvertencia, pues $\mathrm{DK}_1$ es
+perpendicular a $\mathrm{OD}$, como se acaba de decir.~(N.~del T.)} La resultante de
+estas dos vibraciones es $\mathrm{DM}$. Como $\mathrm{OK}'''$, perpendicular a
+$\mathrm{OD}$, forma con $\mathrm{O}y$ el mismo ángulo que $\mathrm{OD}$ con
+$\mathrm{O}z$, es fácil ver que:
+\[
+\frac{\mathrm{DH}}{\mathrm{OH}'}=\frac{\mathrm{DK}}{\mathrm{OK}'}
+=\frac{\mathrm{DK}_1}{\mathrm{OK}'''}=\frac{\mathrm{DK}_1}{\mathrm{OK}'\cos\theta}
+\]
+o
+\[
+\frac{\mathrm{DK}_1}{\mathrm{DH}}=\frac{\mathrm{OK}'}{\mathrm{OH}'}\cos\theta,
+\]
+llamando $\theta$ al ángulo $z\mathrm{OD}$.
+
+Luego
+\[
+\frac{\mathrm{DK}_1}{\mathrm{DH}}<\frac{\mathrm{OK}'}{\mathrm{OH}'}
+\]
+o
+\[
+\operatorname{tg}(\mathrm{HDM})<\operatorname{tg}(\mathrm{H}'\mathrm{OL}).
+\]
+
+El ángulo de la vibración con $\mathrm{O}x$ disminuye, pues, por efecto de la
+difracción.
+
+Si adoptamos la teoría de Fresnel, siendo el plano de polarización
+perpendicular a la vibración, la difracción acerca, pues, el plano de
+polarización al plano de difracción.
+
+En la teoría de Neumann, por el contrario, siendo el plano de polarización
+paralelo a la vibración, se aleja del plano de difracción.
+
+\noindent\anclapar{129}\textbf{129.} Esta opinión está todavía bastante
+difundida a pesar de las dificultades que han encontrado las experiencias.
+
+Se admite que las teorías de la reflexión y de la refracción no pueden zanjar
+la cuestión, porque requieren el conocimiento de las condiciones en los límites,
+mientras que en la difracción basta aplicar el principio de Huygens, sin que
+intervengan las condiciones en los límites.
+
+Esta opinión, compartida por Stokes y Holtzmann, no puede sostenerse, como
+vamos a ver.
+
+Recordemos, en efecto, cuál es el enunciado exacto del principio de Huygens.
+
+Siendo $\xi$ una función cualquiera que verifica la ecuación fundamental
+\[
+\frac{d^2\xi}{dt^2}=\mathrm{V}^2\Delta\xi,
+\]
+y que puede representar una componente de la vibración:
+\[
+\xi=\int\left(\frac{d\xi'}{dn}\,\varphi-\frac{d\varphi}{dn}\,\xi'\right)
+\frac{d\omega'}{4\pi},
+\]
+según las notaciones que hemos adoptado. Esta relación ha sido demostrada
+rigurosamente apoyándose solo en la ecuación fundamental.
+
+Si empleamos el lenguaje de la teoría electromagnética, $\mathrm{X},
+\mathrm{Y},\mathrm{Z}$ serán las componentes de la fuerza eléctrica,
+$\alpha,\beta,\gamma$ las de la fuerza magnética, y estas seis funciones
+verifican la ecuación fundamental. El teorema se aplica, pues, a estas seis
+funciones:
+\begin{gather*}
+\mathrm{X}=\int\left(\frac{d\mathrm{X}'}{dn}\,\varphi
+-\frac{d\varphi}{dn}\,\mathrm{X}'\right)\frac{d\omega'}{4\pi}\\
+\makebox[16em]{\dotfill}\ \text{etc.}\\
+\alpha=\int\left(\frac{d\alpha'}{dn}\,\varphi
+-\frac{d\varphi}{dn}\,\alpha'\right)\frac{d\omega'}{4\pi}\\
+\makebox[16em]{\dotfill}\ \text{etc.}
+\end{gather*}
+
+Para hacer uso de estas fórmulas hemos supuesto que sobre la superficie
+$\mathrm{S}$, una porción de la cual está ocupada por la pantalla, los valores
+de $\xi$ y de $\dfrac{d\xi}{dn}$ son los que da la teoría geométrica de las
+sombras: pero esto no es sino una aproximación, puesto que en realidad, en la
+vecindad de la pantalla, se producen franjas muy finas, que dependen de las
+condiciones en los límites (cf.~§\hyperlink{par.104}{104}). Para ver si esta
+aproximación es siempre legítima, veamos cuáles son sus consecuencias y para
+ello apliquemos estas fórmulas a la polarización por difracción.
+
+Si, en primer lugar, el plano de polarización es paralelo al plano de
+difracción, es decir, perpendicular a las rendijas de la red, la fuerza
+eléctrica es paralela a $\mathrm{O}x$, y como un plano perpendicular a
+$\mathrm{O}x$ es un plano de simetría de la figura:
+\[
+\mathrm{Y}=\mathrm{Z}=0,
+\]
+la fuerza eléctrica será en todas partes paralela a $\mathrm{O}x$.
+
+Si el plano de polarización es perpendicular al plano de difracción, la fuerza
+magnética paralela al plano de polarización será paralela a $\mathrm{O}x$ en
+los rayos incidentes; por razón de simetría, lo mismo ocurrirá en los rayos
+difractados y
+\[
+\beta=\gamma=0.
+\]
+
+En el primer caso se puede aplicar la fórmula a $\mathrm{X}$, en el segundo
+caso a $\alpha$; suponiendo que $\mathrm{X}'$, $\dfrac{d\mathrm{X}'}{dn}$,
+$\alpha'$, $\dfrac{d\alpha'}{dn}$ tienen el mismo valor que en la teoría
+geométrica de las sombras, lo que nos dará un valor aproximado de $\mathrm{X}$
+y de $\alpha$.
+
+En el primer caso, el conocimiento de $\mathrm{X}$ nos permitirá calcular
+fácilmente $\alpha$, $\beta$ y $\gamma$; del mismo modo en el segundo caso,
+conociendo $\alpha$, podremos calcular $\mathrm{X},\mathrm{Y},\mathrm{Z}$ por
+las relaciones:
+\[
+\begin{aligned}
+\mathrm{K}\,\frac{d\mathrm{X}}{dt}&=\frac{d\gamma}{dy}-\frac{d\beta}{dz}\\
+\mathrm{K}\,\frac{d\mathrm{Y}}{dt}&=\frac{d\alpha}{dz}-\frac{d\gamma}{dx}\\
+\mathrm{K}\,\frac{d\mathrm{Z}}{dt}&=\frac{d\beta}{dx}-\frac{d\alpha}{dy}
+\end{aligned}
+\]
+que aquí se simplifican; en efecto, por razón de simetría $\mathrm{X}=0$ y,
+como $\beta=\gamma=0$, queda solamente:\setcounter{equation}{0}\footnote{%
+Poincaré reinicia aquí la numeración de ecuaciones; conservamos la numeración
+de Poincaré. En la segunda de estas ecuaciones el original imprime
+$\dfrac{d\alpha}{dy}$ sin el signo menos, que exige la tercera de las relaciones
+anteriores.~(N.~del T.)}
+\begin{equation}
+\begin{aligned}
+\mathrm{K}\,\frac{d\mathrm{Y}}{dt}&=\frac{d\alpha}{dz}\\
+\mathrm{K}\,\frac{d\mathrm{Z}}{dt}&=-\frac{d\alpha}{dy}
+\end{aligned}
+\tag{1}\label{eq:v2-09:1d}
+\end{equation}
+
+\noindent\anclapar{130}\textbf{130.} Pero puede parecer igualmente legítimo
+aplicar los mismos procedimientos de cálculo a la fuerza magnética en el primer
+caso, o a la fuerza eléctrica en el segundo caso. Es fácil ver que se llegará
+así a resultados enteramente diferentes.
+
+Situémonos en efecto en el segundo caso y apliquemos el principio de Huygens a
+la fuerza eléctrica; resultará:
+\[
+\begin{aligned}
+\mathrm{Y}&=\int\left(\frac{d\mathrm{Y}'}{dn}\,\varphi
+-\frac{d\varphi}{dn}\,\mathrm{Y}'\right)\frac{d\omega'}{4\pi}\\
+\mathrm{Z}&=\int\left(\frac{d\mathrm{Z}'}{dn}\,\varphi
+-\frac{d\varphi}{dn}\,\mathrm{Z}'\right)\frac{d\omega'}{4\pi}.
+\end{aligned}
+\]
+
+Si se supone que $\mathrm{Z}'$, $\dfrac{d\mathrm{Z}'}{dn}$, $\mathrm{Y}'$ y
+$\dfrac{d\mathrm{Y}'}{dn}$ tienen el mismo valor que en la teoría geométrica de
+las sombras, $\mathrm{Z}'$ y $\dfrac{d\mathrm{Z}'}{dn}$ deberían ser nulos en
+todos los puntos de la superficie $\mathrm{S}$, tanto en las partes iluminadas, donde
+la fuerza eléctrica sería la de la onda incidente, paralela a $\mathrm{O}y$, como en
+las partes no iluminadas, donde toda la fuerza sería nula, y por consiguiente $\mathrm{Z}$
+debería ser nulo en todo el espacio.\footnote{El original imprime
+$\dfrac{dz'}{dn}$; es una errata por $\dfrac{d\mathrm{Z}'}{dn}$.~(N.~del T.)}
+
+Ahora bien, este resultado es incompatible con las ecuaciones
+(\hyperref[eq:v2-09:1d]{1}).
+
+$\mathrm{Z}$ no puede ser nulo, puesto que $\alpha$ es función de $y$; además,
+si fuera nulo, la condición de transversalidad ya no se satisfaría.
+
+También puede uno darse cuenta de ello de una manera un poco diferente.
+
+En el plano de la pantalla, debemos tener como en todas partes:
+\[
+\frac{d\mathrm{X}}{dx}+\frac{d\mathrm{Y}}{dy}+\frac{d\mathrm{Z}}{dz}=0
+\]
+o, como $\mathrm{X}=0$,
+\[
+\frac{d\mathrm{Y}}{dy}+\frac{d\mathrm{Z}}{dz}=0.
+\]
+
+Ahora bien, $\dfrac{d\mathrm{Y}}{dy}$ no es nulo; en efecto, si
+$\dfrac{d\mathrm{Y}}{dy}$ fuera nulo, se tendría $\mathrm{Y}=$ const., lo que
+es imposible puesto que $\mathrm{Y}$ es nulo sobre las partes no iluminadas; es
+preciso, pues, también que $\dfrac{d\mathrm{Z}}{dz}\neq 0$.
+
+\noindent\anclapar{131}\textbf{131.} Hemos hecho una hipótesis, a saber, que la
+teoría geométrica de las sombras es aplicable en el plano de la pantalla. Según
+lo que precede, esta hipótesis no puede ser legítima a la vez para la fuerza
+eléctrica y para la fuerza magnética. No hay ninguna razón para suponer, como se
+hace de ordinario, que sea más aproximada para uno de estos dos vectores que
+para el otro, y mucho menos aún que lo sea precisamente para aquel de los dos
+que, en la teoría elástica, representa en magnitud y dirección la vibración de
+las moléculas de éter.
+
+Anteriormente teníamos derecho a despreciar las franjas vecinas a la pantalla
+(cf.~§\hyperlink{par.104}{104}) porque estas franjas eran muy finas en
+comparación con las franjas situadas a distancia finita. Pero, cuando se trata
+de la polarización, pueden presentarse dos casos: la desviación es muy pequeña,
+o tiene un valor finito.
+
+Si la desviación es muy pequeña, la aproximación que hemos hecho es legítima,
+pero la rotación del plano de polarización, que es del orden de
+$(1-\cos\theta)$, es muy pequeña de segundo orden, si $\theta$ es muy pequeño de
+primer orden.\footnote{El original puntúa «du deuxième ordre; si $\theta$ est très
+petit, du premier ordre»; el punto y coma, mal colocado, altera el
+sentido.~(N.~del T.)} Si $i$ e $i'$ son, en efecto, los ángulos de la vibración con
+$\mathrm{O}x$ antes y después de la difracción, se ha visto que
+$\operatorname{tg}i'=\operatorname{tg}i\cos\theta$, de donde
+\[
+\operatorname{tg}(i-i')
+=\frac{(1-\cos\theta)\operatorname{tg}i}{1+\cos\theta\operatorname{tg}^2i}.
+\]
+No se puede, pues, observar nada. Pero si, por el contrario,
+la desviación es muy grande, es que se han empleado redes de rendijas
+extremadamente finas; las franjas anormales, vecinas a la pantalla, ocupan
+entonces una porción notable de la rendija, y la aproximación ya no es
+suficiente.
+
+Los fenómenos estudiados por Stokes dependen, pues, de las condiciones en los
+límites, igual que los fenómenos de reflexión y de refracción, y no permiten
+más que estos decidir entre las teorías de Fresnel y de Neumann.
+
+\section{Resultados de las experiencias}
+
+\noindent\anclapar{132}\textbf{132. Resultados de las experiencias.} — Las
+experiencias con las redes presentan algunas dificultades; como las redes están
+trazadas sobre vidrio, hay a la vez refracción y difracción, y cada uno de
+estos fenómenos hace girar el plano de polarización. Cabe preguntarse cuál es
+el que precede al otro.
+
+Stokes halló que ninguna de las dos fórmulas representaba bien las
+experiencias; sin embargo, concluyó en favor de la teoría de Fresnel.
+Holtzmann llega al resultado opuesto.
+
+M.~Eisenlohr ha supuesto que el éter transmite las vibraciones longitudinales,
+pero atenuándolas. Las fórmulas concuerdan mejor con las experiencias, lo que
+se debe probablemente a que encierran un parámetro más.
+
+Por último, Quincke halló resultados muy divergentes, que dependen de la
+naturaleza de la red.
+
+M.~Gouy ha realizado experiencias en las que hace uso de un método enteramente
+diferente. La pantalla está constituida por un bisel extremadamente agudo, tal
+como el filo de una navaja de afeitar (fig.~\ref{fig:v2-09:3}); con ayuda de
+una lente convergente $\mathrm{L}$, concentra un haz de rayos luminosos sobre el
+borde mismo de la pantalla. Una parte de este haz se transmite directamente,
+otra se refleja sobre el borde de la pantalla y, por último, el resto se
+difracta.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.55\textwidth]{figuras/pdf/cap09-fig3.pdf}
+\caption{Experiencia de M.~Gouy: la lente $\mathrm{L}$ concentra la luz sobre
+el borde $\mathrm{O}$ de un bisel y el microscopio $\mathrm{M}$ observa la luz
+difractada.}
+\label{fig:v2-09:3}
+\end{figure}
+
+M.~Gouy observa esta luz difractada con ayuda de un microscopio $\mathrm{M}$ de
+foco largo, que está enfocado sobre el borde de la pantalla y puede girar
+alrededor de un eje que coincide con el borde de la pantalla. Ha podido así
+observar desviaciones que alcanzan 160 grados. El máximo de luz se observa en
+una dirección que forma con la segunda cara del bisel un ángulo igual al ángulo
+del rayo incidente con la primera cara. Si llamamos con M.~Gouy interior a la
+porción del haz comprendida entre el haz transmitido y la segunda cara de la
+pantalla, y exterior a la otra porción, hallaremos que del lado interior la luz
+difractada está polarizada paralelamente al borde de la pantalla,
+perpendicularmente al plano de difracción; del lado exterior, por el contrario,
+está polarizada perpendicularmente al borde de la pantalla, paralelamente al
+plano de difracción. La teoría de Stokes es impotente para explicar estos
+fenómenos. He investigado si ocurriría lo mismo con una teoría más completa.
+
+\noindent\anclapar{133}\textbf{133.} La experiencia muestra que los fenómenos
+son tanto más nítidos cuanto más reflectante es el metal de la pantalla o,
+dicho de otro modo, cuanto más se acerca a ser un conductor perfecto. Me he
+situado entonces en el caso límite en que esta pantalla fuera un conductor
+perfecto. En estas condiciones la fuerza eléctrica debe ser perpendicular a la
+pantalla. Supongamos que la fuerza eléctrica en el rayo incidente sea paralela
+al borde de la pantalla, es decir, que este rayo esté polarizado en el plano de
+difracción; por razón de simetría, lo mismo ocurrirá todavía con los rayos
+reflejados y difractados. La componente tangencial de la fuerza eléctrica debe
+ser nula sobre la superficie del conductor. Este conductor tiene la forma de un
+cilindro cuyas generatrices son perpendiculares al plano de la figura. Luego la
+fuerza eléctrica no tiene componente normal, y si la componente tangencial es
+nula, la fuerza total será nula también. La fuerza eléctrica decrece, pues,
+cuando uno se acerca a la pantalla, así como la intensidad de la luz
+difractada.
+
+Supongamos que la fuerza magnética $\alpha$ sea paralela al borde de la
+pantalla; la condición en los límites es que sobre el borde de la pantalla
+\[
+\frac{d\alpha}{dn}=0,
+\]
+puesto que la componente tangencial de la fuerza eléctrica es en este caso
+proporcional a $\dfrac{d\alpha}{dn}$. En efecto, según las ecuaciones
+(\hyperref[eq:v2-09:1d]{1}) del §\hyperlink{par.129}{129}, el vector de componentes
+$\mathrm{K}\dfrac{d\mathrm{Y}}{dt}$, $\mathrm{K}\dfrac{d\mathrm{Z}}{dt}$ tiene por
+proyección sobre la tangente a la sección recta del cilindro
+$\pm\dfrac{d\alpha}{dn}$, y, siendo la vibración periódica, la derivación con
+respecto a $t$ no introduce sino un factor constante y un cambio de fase. La luz ya no se extinguirá cuando uno se acerque a las caras del bisel. La luz
+polarizada paralelamente al borde de la pantalla no tiende a $0$. Estas
+consideraciones hacen comprender cómo, si la luz incidente es natural, la luz
+difractada del lado interior está polarizada paralelamente al borde de la
+pantalla.
+
+\noindent\anclapar{134}\textbf{134.} He efectuado el cálculo suponiendo que el
+borde de la pantalla era un filo geométrico; que el ángulo del bisel era nulo,
+que la luz incidente estaba concentrada por una lente cilíndrica y que el
+ángulo del haz era nulo.
+
+En el caso en que los rayos incidentes y difractados están igualmente
+inclinados sobre las caras del bisel, siendo $\delta$ la desviación contada
+positivamente hacia el interior, he hallado para la amplitud:
+\[
+1-\frac{1}{\sin\dfrac{1}{2}\,\delta}
+\]
+cuando el plano de polarización es paralelo al plano de difracción, y
+\[
+1+\frac{1}{\sin\dfrac{1}{2}\,\delta}
+\]
+si estos dos planos son perpendiculares.
+
+Para $\delta=\pi$ la primera componente es nula. Cuando se cambia $\delta$ en
+$-\delta$, las componentes se intercambian; lo cual es conforme a la
+observación.
+
+Sin embargo, hay una dificultad: la primera componente se hace infinita para
+$\delta=0$.\footnote{Lo mismo ocurre con la segunda, que contiene el mismo término
+$\dfrac{1}{\sin\frac{1}{2}\delta}$.~(N.~del T.)} Esto se debe sin duda a que el haz incidente no está, como lo he
+supuesto, limitado por una superficie geométrica.
+
+Por último, M.~Gouy ha observado que la luz difractada tenía una intensidad
+máxima cuando los ángulos de los rayos incidentes y difractados con las caras
+del bisel eran iguales. La fórmula completa da, por el contrario, un mínimo.
+Esto se debe probablemente a que el borde de la pantalla está redondeado y a
+que es preciso hacer intervenir no los ángulos, sino la longitud del arco
+comprendido entre los puntos de contacto de los dos rayos; el máximo de luz
+debe sin duda corresponder al mínimo de esta longitud.
+
+\noindent\anclapar{135}\textbf{135.} No hay lugar, por lo demás, para insistir
+más en esta comparación entre la teoría y la experiencia; pues no he podido
+hacer el cálculo sino suponiéndome situado en condiciones muy simples y, por
+consiguiente, muy alejadas de la realidad.
+
+Pero hay un punto que merece llamar la atención. La polarización por difracción
+es, en las experiencias que nos ocupan, mucho más intensa que la polarización
+por reflexión. La teoría que precede, por burda que sea, nos permite darnos
+cuenta de este hecho.
+
+En efecto, supongámonos situados en el caso límite de una superficie metálica
+perfectamente conductora, y supongamos además que la fuerza eléctrica sea, en
+la onda incidente, perpendicular al plano de reflexión. En la superficie del
+metal, la fuerza eléctrica total, que es la suma algebraica de la fuerza
+eléctrica incidente y de la fuerza eléctrica reflejada, deberá ser nula. La
+fuerza reflejada será, pues, igual en magnitud a la fuerza incidente, y la
+intensidad de la luz reflejada será igual a la de la luz incidente.
+
+Pero en el problema que nos ocupa las condiciones son muy diferentes, y lo que
+interviene no es la fuerza eléctrica reflejada, sino la fuerza eléctrica total,
+la cual es nula. Como una de las componentes desaparece casi por completo, la
+polarización es muy intensa.
+
+En otros términos, se produce entre el rayo incidente y el rayo reflejado una
+verdadera interferencia; de tal suerte que, siendo los dos rayos interferentes
+casi naturales, el rayo resultante es, por el contrario, fuertemente
+polarizado.
+
+A esta explicación, por lo demás, había recurrido M.~Fizeau para explicar unos
+fenómenos muy curiosos que describió en el tomo LII de los \emph{Comptes
+rendus} y que presentan, a pesar de su mayor complejidad, un evidente
+parentesco con los que ha descubierto M.~Gouy.
+
+Una última observación: he empleado el lenguaje de la teoría electromagnética
+porque me ha parecido más cómodo. Pero no habría que concluir de ello que las
+experiencias de M.~Gouy condenan la teoría elástica y confirman la de Maxwell.
+Las dos teorías conducen a las mismas ecuaciones. Todo lo que una explica, la
+otra lo explica igualmente. Solo la hipótesis sobre la que reposaba la teoría
+del §\hyperlink{par.128}{128} queda condenada por estas experiencias.

@@ -118,7 +118,7 @@ nota en contrario.
 | onde sphérique | onda esférica | Vol. II, cap. VI, §80 |
 | faisceau (très délié) | haz (muy delgado) | Vol. II, cap. VI, §85 |
 | pinceau de normales | pincel de normales | haz infinitamente delgado de rectas normales (Vol. II, cap. VI, §87) |
-| équation de transversalité | ecuación / condición de transversalidad | $\theta=0$ aplicada a la vibración luminosa (Vol. II, cap. VI, §83, §88) |
+| équation de transversalité | ecuación / condición de transversalidad | $\theta=0$ aplicada a la vibración luminosa (Vol. II, cap. VI, §83, §88; cap. IX, §123, §130) |
 | longueur d'onde apparente / normale | longitud de onda aparente / normal | Vol. II, cap. VI, §85 |
 | système triple orthogonal | sistema triple ortogonal | coordenadas curvilíneas ortogonales (Vol. II, cap. VI, §87) |
 | section droite | sección recta | Vol. II, cap. VI, §87 |
@@ -147,6 +147,19 @@ nota en contrario.
 | loupe | lupa | Vol. II, cap. VIII, §115 |
 | en-deçà de l'écran | del lado de acá de la pantalla | del lado de la fuente (Vol. II, cap. VIII, §115) |
 | bord estompé | borde difuminado | Vol. II, cap. VIII, §120 |
+| formule de Fourier | fórmula de Fourier | desarrollo en serie de senos y cosenos (Vol. II, cap. IX, §123, §125) |
+| relation de récurrence | relación de recurrencia | Vol. II, cap. IX, §124 |
+| valeur / formule asymptotique | valor asintótico / fórmula asintótica | Vol. II, cap. IX, §124 |
+| cylindre parabolique | cilindro parabólico | Vol. II, cap. IX, §124 |
+| demi-ouverture (d'un miroir) | semiabertura (de un espejo) | Vol. II, cap. IX, §125 |
+| plan focal | plano focal | Vol. II, cap. IX, §126 |
+| fonction sphérique | función esférica | armónico esférico $\mathrm{X}_n$ (Vol. II, cap. IX, §127) |
+| polynôme de Legendre | polinomio de Legendre | Vol. II, cap. IX, §127 |
+| polarisation par diffraction | polarización por difracción | Vol. II, cap. IX, §128 |
+| plan de diffraction | plano de difracción | Vol. II, cap. IX, §128 |
+| fente | rendija | Vol. II, cap. IX, §128 |
+| théorie géométrique des ombres | teoría geométrica de las sombras | Vol. II, cap. IX, §129 |
+| biseau / tranchant | bisel / filo | Vol. II, cap. IX, §132, §134 |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 
