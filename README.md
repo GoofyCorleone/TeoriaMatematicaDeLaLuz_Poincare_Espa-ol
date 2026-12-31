@@ -39,7 +39,9 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** 🚧 **Volumen II en curso** (traducción y maquetación completas; falta la publicación). El
+✅ **Los dos volúmenes están completos y publicados en este repositorio:**
+[Volumen I](volumen-1/main.pdf) (353 páginas) y
+[Volumen II](volumen-2/main.pdf) (336 páginas). El
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -88,7 +90,7 @@ plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 
 ### Etapas del Volumen II
 
-Sigue las mismas etapas que el Volumen I. Avance compilado en
+Sigue las mismas etapas que el Volumen I. Edición compilada en
 [`volumen-2/main.pdf`](volumen-2/main.pdf); detalle en
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -116,19 +118,29 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   traductor, Introducción original, revisión global de consistencia entre
   capítulos (terminología, notación, títulos, notas y referencias cruzadas) y
   revisión tipográfica de lectura corrida. 336 páginas.
-- ⬜ **Etapa 4 (publicación).** PDF final del Volumen II en este repositorio.
+- ✅ **Etapa 4 — Volumen II publicado en este repositorio.** 336 páginas,
+  sin errores ni avisos al compilar, disponible en
+  [`volumen-2/main.pdf`](volumen-2/main.pdf).
 
 ## Estructura del repositorio
 
 ```
 fuentes-originales/   Escaneos originales en francés (dominio público)
 volumen-1/            Fuente LaTeX, figuras y capítulos del Volumen I
-volumen-2/            Plan, fuente LaTeX y figuras del Volumen II (en curso)
+volumen-2/            Plan, fuente LaTeX, figuras y capítulos del Volumen II
 recursos/             Glosario de terminología francés–español
 ROADMAP.md            Plan de trabajo detallado por etapas
 ```
 
 ## Licencia
 
-El texto original de Henri Poincaré es de dominio público. Esta traducción y
-edición se publica para fines educativos y de divulgación.
+El texto original de Henri Poincaré es de dominio público, igual que las
+digitalizaciones de `fuentes-originales/`, que se incluyen como referencia.
+
+La traducción, los desarrollos de cálculo, las notas, las figuras y el código
+LaTeX de esta edición se publican bajo la licencia
+[Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es):
+cualquier persona puede leerlos, copiarlos, adaptarlos y redistribuirlos,
+incluso con fines comerciales, siempre que cite la autoría (GoofyCorleone),
+enlace la licencia e indique si hizo cambios. El texto legal está en
+[`LICENSE`](LICENSE).

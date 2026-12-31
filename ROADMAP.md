@@ -145,7 +145,7 @@ onda) y se trabaja en sub-bloques siguiendo esa misma subdivisión.
 8. Aberración astronómica
 9. Conclusiones
 
-## Plan — Volumen II (en curso; avance en `volumen-2/PLAN.md`)
+## Plan — Volumen II — ✅ completo y publicado (detalle en `volumen-2/PLAN.md`)
 
 *Théorie mathématique de la lumière II — Nouvelles études sur la Diffraction.
 Théorie de la dispersion de Helmholtz* (1892). Confirmado del original:
@@ -161,8 +161,8 @@ Etapas 0-4 que el Volumen I:
 3. Traducción capítulo por capítulo con el mismo pipeline Sonnet/Opus.
 4. Integración, maquetación final y publicación.
 
-El desglose de capítulos y el avance del Volumen II están en
-`volumen-2/PLAN.md`.
+Las cuatro etapas están cerradas: PDF final en `volumen-2/main.pdf`. El
+desglose de capítulos y las cuestiones abiertas están en `volumen-2/PLAN.md`.
 
 ## Reglas de Git / GitHub
 

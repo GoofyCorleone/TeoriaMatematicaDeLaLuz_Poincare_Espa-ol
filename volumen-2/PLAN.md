@@ -168,29 +168,26 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
 
 Opinables señalados por la revisión global (Etapa 3), sin tocar:
 - §105: la remisión al Vol. I, §93, es fiel; allí el desarrollo ocupa §§93-97.
-- §13: «corriente de inducción» es lo impreso; el contexto pide «conducción».
 - Cap. VII: los títulos de la tabla de materias y del cuerpo no coinciden; se
   mantienen los del cuerpo. Tres títulos de sección del Cap. III son nuestros.
 - Las letras de puntos van en cursiva en el Cap. I y en redonda en el resto.
 - Variantes menores: «respecto a»/«respecto de», \leq/\leqq, redacción de las
   notas de reinicio de numeración.
 
-**Orden sugerido**: secuencial, I → XII, salvo que se decida lo contrario.
-No hay necesidad de un "capítulo piloto" nuevo — el estilo y el flujo ya
-están validados en el Volumen I; se reutilizan sin cambios.
+## Estado: publicado
 
-## Infraestructura ya creada
+Las cuatro etapas están cerradas. PDF final: `volumen-2/main.pdf` (336
+páginas).
+
+## Infraestructura
 
 - `volumen-2/main.tex` — reutiliza `../volumen-1/preambulo/estilo.tex`
   (misma paleta, mismas cajas, mismo índice de figuras).
-- `volumen-2/00-frontmateria/` — portada hecha; introducción pendiente.
-- `volumen-2/NN-nombre-capitulo/` — una carpeta por cada uno de los 12
-  capítulos; las de I a VI ya tienen su `capitulo.tex`.
+- `volumen-2/00-frontmateria/` — portada, prólogo del traductor e
+  introducción.
+- `volumen-2/NN-nombre-capitulo/` — un `capitulo.tex` por cada uno de los 12
+  capítulos.
 - `volumen-2/figuras/svg/` y `volumen-2/figuras/pdf/` — figuras del
   volumen, numeradas `capNN-figM` para evitar colisión con las del
   Volumen I.
-- `recursos/GLOSARIO.md` — compartido con el Volumen I; se amplía, no se
-  duplica.
-
-Este archivo se actualiza (marcando ✅ cada capítulo) a medida que avanza
-la traducción, igual que se hizo con `ROADMAP.md` para el Volumen I.
+- `recursos/GLOSARIO.md` — compartido con el Volumen I.
