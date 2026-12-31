@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="177" viewBox="45 70 850 1120">
+  <rect x="45" y="70" width="850" height="1120" fill="white"/>
+  <path d="M 80,1115 C 140,1005 220,885 303,793 C 420,670 570,545 762,473" fill="none" stroke="#14315D" stroke-width="10.97" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 303,793 L 575,105 L 580,1048 L 303,793" fill="none" stroke="#9E1B32" stroke-width="10.97" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="575" cy="105" r="13.51" fill="#14315D"/>
+  <circle cx="580" cy="1048" r="13.51" fill="#14315D"/>
+  <circle cx="303" cy="793" r="13.51" fill="#14315D"/>
+  <text x="615" y="135" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">P</text>
+  <text x="625" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="250" y="797" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">M</text>
+  <text x="95" y="1170" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">E</text>
+  <text x="822" y="485" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">E′</text>
+</svg>

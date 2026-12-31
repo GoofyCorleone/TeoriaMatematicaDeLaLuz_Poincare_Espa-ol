@@ -139,6 +139,14 @@ nota en contrario.
 | onde cylindrique | onda cilíndrica | Vol. II, cap. VII, §110 |
 | fonction de Bessel | función de Bessel | $\mathrm{J}_0$ (Vol. II, cap. VI, §85; cap. VII, §110) |
 | calotte sphérique | casquete esférico | Vol. II, cap. VII, §112 |
+| corps absolument noir | cuerpo absolutamente negro | el que no deja pasar ni refleja luz alguna (Vol. II, cap. VIII, §116) |
+| contour apparent | contorno aparente | curva que separa los puntos de la pantalla visibles desde O de los que no lo son (Vol. II, cap. VIII, §116) |
+| conditions aux limites | condiciones en los límites | Vol. II, cap. VIII, §116-117 |
+| conducteur parfait | conductor perfecto | la fuerza eléctrica es normal a su superficie (Vol. II, cap. VIII, §118) |
+| mise en équations | planteamiento en ecuaciones | Vol. II, cap. VIII, §117-118 |
+| loupe | lupa | Vol. II, cap. VIII, §115 |
+| en-deçà de l'écran | del lado de acá de la pantalla | del lado de la fuente (Vol. II, cap. VIII, §115) |
+| bord estompé | borde difuminado | Vol. II, cap. VIII, §120 |
 
 ## Términos y convenciones fijados en la revisión global (Etapa 3)
 

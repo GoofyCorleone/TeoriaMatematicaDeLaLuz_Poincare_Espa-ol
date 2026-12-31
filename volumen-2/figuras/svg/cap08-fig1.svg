@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="135" viewBox="130 265 1125 485">
+  <rect x="130" y="265" width="1125" height="485" fill="white"/>
+  <path d="M 147,517 L 1238,517" fill="none" stroke="#14315D" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 643,284 C 622,330 609,430 609,515 C 609,600 620,690 638,732 L 647,732 C 664,690 675,600 675,515 C 675,430 668,335 647,284 Z" fill="none" stroke="#14315D" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322,517 L 621,371 L 668,371 L 1150,516" fill="none" stroke="#9E1B32" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322,517 L 616,411 L 671,411 L 1150,516" fill="none" stroke="#9E1B32" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 322,517 L 621,658 L 664,658 L 1150,516" fill="none" stroke="#9E1B32" stroke-width="6.24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="322" cy="517" r="7.68" fill="#14315D"/>
+  <circle cx="1150" cy="516" r="7.68" fill="#14315D"/>
+  <circle cx="621" cy="371" r="7.68" fill="#14315D"/>
+  <circle cx="668" cy="371" r="7.68" fill="#14315D"/>
+  <circle cx="616" cy="411" r="7.68" fill="#14315D"/>
+  <circle cx="671" cy="411" r="7.68" fill="#14315D"/>
+  <circle cx="621" cy="658" r="7.68" fill="#14315D"/>
+  <circle cx="664" cy="658" r="7.68" fill="#14315D"/>
+  <text x="600" y="330" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A</text>
+  <text x="694" y="330" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′</text>
+  <text x="582" y="455" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B</text>
+  <text x="702" y="455" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B′</text>
+  <text x="306" y="557" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F</text>
+  <text x="1163" y="557" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F′</text>
+  <text x="596" y="695" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A<tspan font-size="38.7" dy="11.0">n</tspan></text>
+  <text x="700" y="695" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′<tspan font-size="38.7" dy="11.0">n</tspan></text>
+</svg>

@@ -24,8 +24,8 @@ semestre 1891-1892, redactadas por M. Lamotte y D. Hurmuzescu.
 
 En el Volumen I, página de PDF = página impresa + 16 en todo el libro. En
 este volumen **eso no se cumple de principio a fin**:
-- Confirmado: offset +16 en los Capítulos I a VII (impresas 1-181 = PDF
-  17-197). El Capítulo VIII empieza en PDF 198.
+- Confirmado: offset +16 en los Capítulos I a VIII (impresas 1-198 = PDF
+  17-214). El Capítulo IX empieza en PDF 215.
 - Confirmado: PDF ~305-308 = impresas ~305-308 (cerca del final, tabla de
   materias) → offset ~0 ahí.
 
@@ -83,9 +83,11 @@ Páginas impresas y tamaño aproximado de cada capítulo:
    principio de Huygens, ondas reflejadas y refractadas, líneas focales y
    focos. Traducido en tres partes y verificado; erratas del original de 1892
    documentadas con nota. 10 figuras (Figs. 13-22).
-8. **Problema general de la difracción. Hipótesis de Kirchhoff** —
-   impresas 182-198 (≈17 pp., empieza en PDF 198). §115 en adelante.
-   Experiencias de Gouy, integrales de Fresnel.
+8. ✅ **Problema general de la difracción. Hipótesis de Kirchhoff** —
+   impresas 182-198 (PDF 198-214, offset +16 confirmado). §§115-122.
+   Experiencias de Gouy, integrales de Fresnel. Traducido y verificado;
+   erratas del original de 1892 documentadas con nota. 6 figuras (Figs.
+   23-28); la 24 corrige la permutación de M y M' del original.
 9. **Difracción de las ondas convergentes** — impresas 199-228 (≈30 pp.).
    Ondas cilíndricas/esféricas, polarización por difracción.
 10. **Teoría de la dispersión de Helmholtz** — impresas 229-256 (≈28 pp.).
@@ -135,6 +137,8 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
   como está impreso; falta cotejarlo con la publicación original.
 - §75: la conductibilidad del cobre (1,25·10⁻⁴) parece baja; se conserva
   sin nota por ser el dato que usa Poincaré.
+- Fig. 26 (Cap. VIII, §117): las letras de la figura no concuerdan con las
+  del texto; se conservan las originales y el pie lo advierte.
 - §106: la remisión a la «Théorie de l'Élasticité», §50, no se pudo cotejar.
 - §105: no se comprobó la atribución de la fórmula a M. Gilbert.
 
