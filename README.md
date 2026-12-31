@@ -39,7 +39,7 @@ notación del original pero:
 
 ## Estado del proyecto
 
-✅ **Volumen I completo.** 🚧 **Volumen II en curso** (12 de 12 capítulos; faltan Introducción, prólogo y revisión final). El
+✅ **Volumen I completo.** 🚧 **Volumen II en curso** (traducción y maquetación completas; falta la publicación). El
 plan de trabajo está en [`ROADMAP.md`](ROADMAP.md) y
 [`volumen-2/PLAN.md`](volumen-2/PLAN.md).
 
@@ -112,10 +112,10 @@ Sigue las mismas etapas que el Volumen I. Avance compilado en
   - ✅ Capítulo X — Teoría de la dispersión de Helmholtz.
   - ✅ Capítulo XI — Dispersión y absorción por los medios anisótropos.
   - ✅ Capítulo XII — Polarización rotatoria. Teoría de M. Mallard.
-- ⬜ **Etapa 3 (integración y maquetación final).** Prólogo del traductor e
-  Introducción original, revisión global de consistencia entre capítulos
-  (terminología, notación, notas y referencias cruzadas) y revisión
-  tipográfica de lectura corrida.
+- ✅ **Etapa 3 (integración y maquetación final) — completa.** Prólogo del
+  traductor, Introducción original, revisión global de consistencia entre
+  capítulos (terminología, notación, títulos, notas y referencias cruzadas) y
+  revisión tipográfica de lectura corrida. 336 páginas.
 - ⬜ **Etapa 4 (publicación).** PDF final del Volumen II en este repositorio.
 
 ## Estructura del repositorio

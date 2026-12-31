@@ -4,6 +4,9 @@
 % colección se lea como una sola obra (ver CLAUDE.md y ROADMAP.md).
 \input{../volumen-1/preambulo/estilo}
 
+% Sin encabezado en los versos en blanco.
+\usepackage{emptypage}
+
 \title{Teoría Matemática de la Luz II}
 \author{Henri Poincaré}
 \date{}
@@ -12,15 +15,15 @@
 
 \input{00-frontmateria/portada}
 
-% Pendiente: prólogo del traductor para este volumen (breve, remite al
-% prólogo del Volumen I) e Introducción original de Poincaré traducida.
-% \input{00-frontmateria/introduccion}
+\input{00-frontmateria/prologo-traductor}
+
+\input{00-frontmateria/introduccion}
 
 \tableofcontents
 
 \listoffigures
 
-% Capítulos — se añaden a medida que se traducen:
+% Capítulos
 \input{01-teoria-elastica-luz/capitulo}
 \input{02-teoria-electromagnetica/capitulo}
 \input{03-integracion-ondas-planas/capitulo}

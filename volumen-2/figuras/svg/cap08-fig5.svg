@@ -11,6 +11,6 @@
   <path d="M 836,1022 L 626,60" fill="none" stroke="#9E1B32" stroke-width="8.18" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M 836,1022 L 969,48" fill="none" stroke="#9E1B32" stroke-width="8.18" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="836" cy="1022" r="10.07" fill="#14315D"/>
-  <text x="533" y="537" font-family="'CMU Serif','Georgia',serif" font-size="72.4" fill="#14315D" text-anchor="middle">S</text>
-  <text x="843" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="72.4" fill="#14315D" text-anchor="middle">O</text>
+  <text x="494" y="540" font-family="'CMU Serif','Georgia',serif" font-size="52" fill="#14315D" text-anchor="middle">S</text>
+  <text x="843" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="52" fill="#14315D" text-anchor="middle">O</text>
 </svg>

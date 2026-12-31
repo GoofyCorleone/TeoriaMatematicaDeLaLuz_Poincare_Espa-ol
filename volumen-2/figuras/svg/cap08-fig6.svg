@@ -6,9 +6,9 @@
   <circle cx="575" cy="105" r="13.51" fill="#14315D"/>
   <circle cx="580" cy="1048" r="13.51" fill="#14315D"/>
   <circle cx="303" cy="793" r="13.51" fill="#14315D"/>
-  <text x="615" y="135" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">P</text>
-  <text x="625" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">Q</text>
-  <text x="250" y="797" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">M</text>
-  <text x="95" y="1170" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">E</text>
-  <text x="822" y="485" font-family="'CMU Serif','Georgia',serif" font-size="97.2" fill="#14315D" text-anchor="middle">E′</text>
+  <text x="615" y="135" font-family="'CMU Serif','Georgia',serif" font-size="74" fill="#14315D" text-anchor="middle">P</text>
+  <text x="625" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="74" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="250" y="797" font-family="'CMU Serif','Georgia',serif" font-size="74" fill="#14315D" text-anchor="middle">M</text>
+  <text x="88" y="1184" font-family="'CMU Serif','Georgia',serif" font-size="74" fill="#14315D" text-anchor="middle">E</text>
+  <text x="822" y="485" font-family="'CMU Serif','Georgia',serif" font-size="74" fill="#14315D" text-anchor="middle">E′</text>
 </svg>

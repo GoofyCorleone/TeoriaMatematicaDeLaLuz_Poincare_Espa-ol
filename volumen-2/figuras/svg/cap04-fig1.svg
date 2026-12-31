@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="535" height="135" viewBox="80 70 2140 540">
+<svg xmlns="http://www.w3.org/2000/svg" width="545" height="135" viewBox="80 70 2180 540">
   <defs>
     <style>
       .contorno { fill:none; stroke:#14315D; stroke-width:8; }
@@ -8,7 +8,7 @@
       .etiquetaR { font-family: 'CMU Serif','Georgia',serif; font-size:64px; fill:#9E1B32; }
     </style>
   </defs>
-  <rect x="80" y="70" width="2140" height="540" fill="white"/>
+  <rect x="80" y="70" width="2180" height="540" fill="white"/>
   <!-- Superficie reflectante, normal y haces incidente y reflejado -->
   <line x1="108" y1="565" x2="948" y2="565" class="contorno"/>
   <line x1="534" y1="565" x2="534" y2="94" class="contorno" stroke-dasharray="20,14"/>
@@ -22,5 +22,5 @@
   <!-- Película sensible PP', muy oblicua respecto a las franjas -->
   <line x1="1076" y1="544" x2="2158" y2="197" class="rojo"/>
   <text x="1072" y="600" class="etiquetaR">P</text>
-  <text x="2138" y="252" class="etiquetaR">P′</text>
+  <text x="2172" y="218" class="etiquetaR">P′</text>
 </svg>

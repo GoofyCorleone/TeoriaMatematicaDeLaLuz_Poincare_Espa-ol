@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="220" viewBox="0 24 560 220">
   <defs>
     <style>
       .visible { fill:none; stroke:#14315D; stroke-width:2; }
@@ -10,7 +10,7 @@
       .pie { font-family: 'CMU Serif','Georgia',serif; font-size:15px; fill:#14315D; }
     </style>
   </defs>
-  <rect width="560" height="300" fill="white"/>
+  <rect y="24" width="560" height="220" fill="white"/>
 
   <!-- ===================== Paralelepípedo sin deformar ===================== -->
   <!-- vértices: A top-left-front, B top-right-front, C top-left-back,
@@ -44,14 +44,14 @@
     <circle cx="120" cy="100" r="3" class="vertice"/>
 
     <text x="-14" y="55" class="etiqueta">A</text>
-    <text x="86" y="55" class="etiqueta">B</text>
+    <text x="85" y="75" class="etiqueta">B</text>
     <text x="30" y="14" class="etiqueta">C</text>
     <text x="126" y="14" class="etiqueta">D</text>
     <text x="-14" y="155" class="etiqueta">E</text>
     <text x="86" y="155" class="etiqueta">F</text>
-    <text x="22" y="112" class="etiqueta">G</text>
+    <text x="45" y="115" class="etiqueta">G</text>
     <text x="126" y="112" class="etiqueta">H</text>
-    <text x="40" y="188" class="pie" text-anchor="middle">Fig. 1 — antes</text>
+    <text x="40" y="188" class="pie" text-anchor="middle">antes</text>
   </g>
 
   <!-- ===================== Paralelepípedo deformado (oblicuo) ===================== -->
@@ -83,13 +83,13 @@
     <circle cx="125" cy="110" r="3" class="vertice"/>
 
     <text x="-16" y="50" class="etiquetaR">A'</text>
-    <text x="96" y="68" class="etiquetaR">B'</text>
+    <text x="96" y="82" class="etiquetaR">B'</text>
     <text x="45" y="4" class="etiquetaR">C'</text>
     <text x="146" y="22" class="etiquetaR">D'</text>
     <text x="-28" y="152" class="etiquetaR">E'</text>
     <text x="80" y="178" class="etiquetaR">F'</text>
-    <text x="22" y="108" class="etiquetaR">G'</text>
+    <text x="45" y="113" class="etiquetaR">G'</text>
     <text x="131" y="108" class="etiquetaR">H'</text>
-    <text x="60" y="198" class="pie" text-anchor="middle">Fig. 1 — después</text>
+    <text x="60" y="198" class="pie" text-anchor="middle">después</text>
   </g>
 </svg>

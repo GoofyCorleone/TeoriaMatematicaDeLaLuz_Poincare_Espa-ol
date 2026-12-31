@@ -14,12 +14,12 @@
   <circle cx="671" cy="411" r="7.68" fill="#14315D"/>
   <circle cx="621" cy="658" r="7.68" fill="#14315D"/>
   <circle cx="664" cy="658" r="7.68" fill="#14315D"/>
-  <text x="600" y="330" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A</text>
-  <text x="694" y="330" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′</text>
-  <text x="582" y="455" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B</text>
-  <text x="702" y="455" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B′</text>
-  <text x="306" y="557" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F</text>
-  <text x="1163" y="557" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F′</text>
-  <text x="596" y="695" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A<tspan font-size="38.7" dy="11.0">n</tspan></text>
-  <text x="700" y="695" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′<tspan font-size="38.7" dy="11.0">n</tspan></text>
+  <text x="586" y="352" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A</text>
+  <text x="712" y="352" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′</text>
+  <text x="582" y="480" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B</text>
+  <text x="706" y="480" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">B′</text>
+  <text x="298" y="574" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F</text>
+  <text x="1166" y="574" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">F′</text>
+  <text x="578" y="718" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A<tspan font-size="38.7" dy="11.0">n</tspan></text>
+  <text x="712" y="718" font-family="'CMU Serif','Georgia',serif" font-size="55.2" fill="#14315D" text-anchor="middle">A′<tspan font-size="38.7" dy="11.0">n</tspan></text>
 </svg>

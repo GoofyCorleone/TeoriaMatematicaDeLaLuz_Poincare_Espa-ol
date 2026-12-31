@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="320" viewBox="0 0 360 320">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 55 360 270">
   <defs>
     <style>
       .visible { fill:none; stroke:#14315D; stroke-width:2; }
@@ -14,7 +14,7 @@
       <path d="M0,0 L6,3 L0,6 Z" fill="#9E1B32"/>
     </marker>
   </defs>
-  <rect width="360" height="320" fill="white"/>
+  <rect y="55" width="360" height="270" fill="white"/>
 
   <g transform="translate(110,70)">
     <!-- caras ocultas -->
@@ -44,12 +44,12 @@
     <circle cx="120" cy="100" r="3" class="vertice"/>
 
     <text x="-14" y="56" class="etiqueta">A</text>
-    <text x="86" y="56" class="etiqueta">B</text>
+    <text x="85" y="75" class="etiqueta">B</text>
     <text x="30" y="14" class="etiqueta">C</text>
     <text x="126" y="14" class="etiqueta">D</text>
     <text x="-14" y="156" class="etiqueta">E</text>
     <text x="86" y="156" class="etiqueta">F</text>
-    <text x="22" y="112" class="etiqueta">G</text>
+    <text x="45" y="115" class="etiqueta">G</text>
     <text x="126" y="112" class="etiqueta">H</text>
 
     <!-- ejes de coordenadas, origen en O cerca de E -->
@@ -66,5 +66,4 @@
     <text x="-110" y="86" class="etiquetaR">P<tspan baseline-shift="sub" font-size="11">xx</tspan></text>
   </g>
 
-  <text x="180" y="300" font-family="'CMU Serif','Georgia',serif" font-size="15" fill="#14315D" text-anchor="middle">Fig. 2</text>
 </svg>

@@ -20,24 +20,24 @@
   <circle cx="1235" cy="800" r="8.54" fill="#9E1B32"/>
   <circle cx="895" cy="910" r="8.54" fill="#9E1B32"/>
   <text font-family="'CMU Serif','Georgia',serif" font-size="56.0" font-style="italic" fill="#14315D" text-anchor="middle"><textPath xlink:href="#arco" startOffset="50%">verde (absorbido)</textPath></text>
-  <text x="68" y="1048" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="60" y="1060" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
   <text x="756" y="540" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">E</text>
-  <text x="1422" y="535" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">D</text>
-  <text x="820" y="722" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">F</text>
+  <text x="1438" y="535" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">D</text>
+  <text x="818" y="732" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">F</text>
   <text x="1004" y="806" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">G</text>
-  <text x="1367" y="712" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
-  <text x="1256" y="832" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">B</text>
-  <text x="904" y="947" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">A</text>
-  <text x="806" y="540" font-family="'CMU Serif','Georgia',serif" font-size="51.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(80 806 540)">azul</text>
-  <text x="894" y="728" font-family="'CMU Serif','Georgia',serif" font-size="47.3" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(46 894 728)">violeta</text>
-  <text x="1270" y="750" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-46 1270 750)">rojo</text>
-  <text x="1345" y="602" font-family="'CMU Serif','Georgia',serif" font-size="49.8" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-70 1345 602)">amarillo</text>
-  <text x="1042" y="858" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-16 1042 858)">infrarrojo</text>
-  <text x="1367" y="894" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(3 1367 894)">ultravioleta</text>
-  <text x="764" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">azul</text>
-  <text x="915" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">violeta</text>
+  <text x="1374" y="724" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <text x="1262" y="848" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">B</text>
+  <text x="873" y="896" font-family="'CMU Serif','Georgia',serif" font-size="62.2" font-style="normal" fill="#14315D" text-anchor="middle">A</text>
+  <text x="836" y="578" font-family="'CMU Serif','Georgia',serif" font-size="51.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(77 836 578)">azul</text>
+  <text x="912" y="716" font-family="'CMU Serif','Georgia',serif" font-size="45.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(48 912 716)">violeta</text>
+  <text x="1283" y="722" font-family="'CMU Serif','Georgia',serif" font-size="48.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-49 1283 722)">rojo</text>
+  <text x="1335" y="578" font-family="'CMU Serif','Georgia',serif" font-size="44.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-72 1335 578)">amarillo</text>
+  <text x="1128" y="810" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(-22 1128 810)">infrarrojo</text>
+  <text x="1570" y="902" font-family="'CMU Serif','Georgia',serif" font-size="52.9" font-style="italic" fill="#14315D" text-anchor="middle" transform="rotate(1 1570 902)">ultravioleta</text>
+  <text x="758" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">azul</text>
+  <text x="917" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="43.0" font-style="italic" fill="#14315D" text-anchor="middle">violeta</text>
   <text x="1103" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">banda</text>
   <text x="1103" y="1080" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">oscura</text>
-  <text x="1275" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">rojo</text>
+  <text x="1286" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">rojo</text>
   <text x="1442" y="1044" font-family="'CMU Serif','Georgia',serif" font-size="46.0" font-style="italic" fill="#14315D" text-anchor="middle">amarillo</text>
 </svg>

@@ -51,7 +51,8 @@ impresas 199-226 y el X empieza en la 227.
 
 Páginas impresas y tamaño aproximado de cada capítulo:
 
-0. **Frente de materia** — Portada, Introducción (sin Prefacio separado).
+0. ✅ **Frente de materia** — Portada, prólogo del traductor e Introducción
+   (sin Prefacio separado).
 1. ✅ **Teoría elástica de la luz** — impresas 1-18 (≈18 pp., offset +16
    confirmado en todo el capítulo). Movimiento del éter, fuerza viva,
    energía potencial, ecuaciones del movimiento, ondas planas, intensidad
@@ -164,6 +165,15 @@ Mismo pipeline que el Volumen I (ver `ROADMAP.md`, Etapa 2, y `CLAUDE.md`):
   pequeño y H₁ supera notablemente a P₁; se conserva sin extensión.
 - §106: la remisión a la «Théorie de l'Élasticité», §50, no se pudo cotejar.
 - §105: no se comprobó la atribución de la fórmula a M. Gilbert.
+
+Opinables señalados por la revisión global (Etapa 3), sin tocar:
+- §105: la remisión al Vol. I, §93, es fiel; allí el desarrollo ocupa §§93-97.
+- §13: «corriente de inducción» es lo impreso; el contexto pide «conducción».
+- Cap. VII: los títulos de la tabla de materias y del cuerpo no coinciden; se
+  mantienen los del cuerpo. Tres títulos de sección del Cap. III son nuestros.
+- Las letras de puntos van en cursiva en el Cap. I y en redonda en el resto.
+- Variantes menores: «respecto a»/«respecto de», \leq/\leqq, redacción de las
+  notas de reinicio de numeración.
 
 **Orden sugerido**: secuencial, I → XII, salvo que se decida lo contrario.
 No hay necesidad de un "capítulo piloto" nuevo — el estilo y el flujo ya
