@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="261" viewBox="85 40 730 705">
+  <rect x="85" y="40" width="730" height="705" fill="white"/>
+  <path d="M 155,108 A 277.0,277.0 0 0 1 155,662.0" fill="none" stroke="#14315D" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 135.0,108.0 L 709.0,108.0" fill="none" stroke="#14315D" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 155.0,108.0 L 155.0,662.0" fill="none" stroke="#14315D" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 155.0,385.0 L 377.1,219.4" fill="none" stroke="#14315D" stroke-width="3.95" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 155.0,662.0 L 433.0,108.0" fill="none" stroke="#9E1B32" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 155.0,662.0 L 709.0,108.0" fill="none" stroke="#9E1B32" stroke-width="4.60" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="155.0" cy="108.0" r="6.58" fill="#14315D"/>
+  <circle cx="155.0" cy="662.0" r="6.58" fill="#14315D"/>
+  <circle cx="155.0" cy="385.0" r="6.58" fill="#14315D"/>
+  <circle cx="709.0" cy="108.0" r="6.58" fill="#14315D"/>
+  <circle cx="433.0" cy="108.0" r="6.58" fill="#14315D"/>
+  <circle cx="377.1" cy="219.4" r="6.58" fill="#14315D"/>
+  <circle cx="432.0" cy="385.0" r="6.58" fill="#14315D"/>
+  <text x="150.6" y="83.4" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="433.0" y="83.4" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="normal" fill="#14315D" text-anchor="middle">N</text>
+  <text x="752.8" y="131.7" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="normal" fill="#14315D" text-anchor="middle">P</text>
+  <text x="111.2" y="399.9" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <text x="146.2" y="725.1" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="normal" fill="#14315D" text-anchor="middle">V</text>
+  <text x="416.5" y="243.1" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="italic" fill="#14315D" text-anchor="middle">n</text>
+  <text x="467.1" y="430.6" font-family="'CMU Serif','Georgia',serif" font-size="43.8" font-style="italic" fill="#14315D" text-anchor="middle">p</text>
+</svg>

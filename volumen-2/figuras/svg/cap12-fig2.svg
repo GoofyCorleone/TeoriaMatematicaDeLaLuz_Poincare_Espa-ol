@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="296" viewBox="180 75 815 575">
+  <rect x="180" y="75" width="815" height="575" fill="white"/>
+  <path d="M 197.0,313.0 L 402.0,101.0 L 975.0,99.0 L 772.0,308.0 Z" fill="none" stroke="#14315D" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="485.0" cy="427.5" r="170.5" fill="none" stroke="#14315D" stroke-width="3.30"/>
+  <path d="M 485.0,257.0 L 725.0,257.0" fill="none" stroke="#14315D" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 485.0,257.0 L 577.0,169.0" fill="none" stroke="#14315D" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 485.0,257.0 L 485.0,598.0" fill="none" stroke="#14315D" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 485.0,598.0 L 370.0,205.0" fill="none" stroke="#9E1B32" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 485.0,598.0 L 676.0,257.0" fill="none" stroke="#9E1B32" stroke-width="3.30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 630.4,338.4 L 339.6,516.6" fill="none" stroke="#14315D" stroke-width="2.83" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="485.0" cy="257.0" r="4.72" fill="#14315D"/>
+  <circle cx="485.0" cy="598.0" r="4.72" fill="#14315D"/>
+  <circle cx="485.0" cy="427.5" r="4.72" fill="#14315D"/>
+  <circle cx="676.0" cy="257.0" r="4.72" fill="#14315D"/>
+  <circle cx="630.4" cy="338.4" r="4.72" fill="#14315D"/>
+  <circle cx="339.6" cy="516.6" r="4.72" fill="#14315D"/>
+  <circle cx="370.0" cy="205.0" r="4.72" fill="#14315D"/>
+  <circle cx="412.5" cy="350.4" r="4.72" fill="#14315D"/>
+  <text x="395.2" y="206.3" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="478.7" y="239.4" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+  <text x="682.3" y="236.2" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="normal" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="718.7" y="292.9" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="italic" fill="#14315D" text-anchor="middle">u</text>
+  <text x="599.0" y="170.3" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="italic" fill="#14315D" text-anchor="middle">v</text>
+  <text x="661.9" y="349.1" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="italic" fill="#14315D" text-anchor="middle">q</text>
+  <text x="305.0" y="543.0" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="italic" fill="#14315D" text-anchor="middle">q′</text>
+  <text x="510.2" y="450.8" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <text x="485.0" y="643.3" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="normal" fill="#14315D" text-anchor="middle">V</text>
+  <text x="381.1" y="361.1" font-family="'CMU Serif','Georgia',serif" font-size="31.5" font-style="italic" fill="#14315D" text-anchor="middle">m</text>
+</svg>

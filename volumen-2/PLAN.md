@@ -111,9 +111,11 @@ Páginas impresas y tamaño aproximado de cada capítulo:
     256-274 (PDF 268-286 de la copia completa). §§146-154. Traducido y
     verificado; erratas del original de 1892 documentadas con nota. 1 figura
     (Fig. 40).
-12. **Polarización rotatoria. Teoría de M. Mallard** — impresas 275-306
-    (≈32 pp.). Pilas de Reusch, hipótesis de M. Quesneville, superficie de
-    onda en una pila de láminas.
+12. ✅ **Polarización rotatoria. Teoría de M. Mallard** — impresas 275-306 (PDF
+    287-318 de la copia completa). §§155-170. Traducido y verificado; los
+    últimos tres párrafos, que el original numera otra vez 158-160, pasan a
+    168-170 con nota. 13 figuras (Figs. 41-53), varias recalculadas para que
+    concuerden con el texto.
 
 Total: ≈306 páginas impresas, comparable en extensión al Volumen I.
 

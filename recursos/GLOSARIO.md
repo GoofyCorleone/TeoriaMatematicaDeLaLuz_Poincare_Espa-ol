@@ -187,6 +187,19 @@ nota en contrario.
 | approximations successives | aproximaciones sucesivas | Vol. II, cap. XI, §152 |
 | lois de M. Becquerel | leyes de M.~Becquerel | absorción en los cristales (Vol. II, cap. XI, §152-154) |
 | extinction complète | extinción completa | Vol. II, cap. XI, §154 |
+| pouvoir rotatoire | poder rotatorio | (Vol. II, cap. XII, §155) |
+| pouvoir biréfringent | poder birrefringente | diferencia $n-n'$ de una lámina, o ángulo $\omega'$ de un paquete (Vol. II, cap. XII, §§156 y 167) |
+| pile de mica / pile de lames | pila de mica / pila de láminas | experiencias de Reusch (Vol. II, cap. XII, §155) |
+| paquet (de lames) | paquete (de láminas) | grupo de láminas que se repite en la pila (Vol. II, cap. XII, §161) |
+| vibration droite / gauche | vibración dextrógira / levógira | sentido de la vibración elíptica o circular (Vol. II, cap. XII, §156) |
+| affixe | afijo | punto que representa una cantidad imaginaria (Vol. II, cap. XII, §156) |
+| relation homographique | relación homográfica | (Vol. II, cap. XII, §157) |
+| projection stéréographique | proyección estereográfica | (Vol. II, cap. XII, §158) |
+| roulette / base (d'un cône roulant) | ruleta / base | cono móvil y cono fijo sobre el que rueda (Vol. II, cap. XII, §167) |
+| angle polyèdre / dièdre | ángulo poliedro / diedro | (Vol. II, cap. XII, §167) |
+| quadrilatère (polygone) polaire | cuadrilátero (polígono) polar | (Vol. II, cap. XII, §167) |
+| excès sphérique | exceso esférico | (Vol. II, cap. XII, §167) |
+| différence moyenne de phase | diferencia media de fase | $\theta=\frac{\varphi+\psi}{2}$ (Vol. II, cap. XII, §168) |
 | au nº N / (N) / au § N | (§N) / en el §N | el original alterna «nº», «§» y el número entre paréntesis; se unifica siempre a «§N» |
 | 1°, 2°, 3° (enumeraciones) | 1.º, 2.º, 3.º | ordinal español, `1.\textsuperscript{o}` en LaTeX (también en `\item[...]` dentro de cajas); `^\circ` queda reservado a los ángulos en grados |
 

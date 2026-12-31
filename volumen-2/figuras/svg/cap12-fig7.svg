@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="255" viewBox="-320 -300 640 605">
+  <rect x="-320" y="-300" width="640" height="605" fill="white"/>
+  <circle cx="0.0" cy="0.0" r="250.0" fill="none" stroke="#14315D" stroke-width="4.04"/>
+  <path d="M 250.0,0.0 L -250.0,-0.0" fill="none" stroke="#14315D" stroke-width="4.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="250.0" cy="0.0" r="5.77" fill="#14315D"/>
+  <circle cx="-250.0" cy="-0.0" r="5.77" fill="#14315D"/>
+  <text x="288.4" y="13.1" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">M</text>
+  <text x="-296.1" y="13.1" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">M<tspan font-style="normal" dy="0.0">′</tspan></text>
+  <path d="M 235.7,-83.5 L -235.7,83.5" fill="none" stroke="#9E1B32" stroke-width="4.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="235.7" cy="-83.5" r="5.77" fill="#14315D"/>
+  <circle cx="-235.7" cy="83.5" r="5.77" fill="#14315D"/>
+  <text x="271.9" y="-83.2" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">Q</text>
+  <text x="-279.1" y="111.9" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">Q<tspan font-style="normal" dy="0.0">′</tspan></text>
+  <path d="M 101.7,-228.4 L -101.7,228.4" fill="none" stroke="#9E1B32" stroke-width="4.04" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="101.7" cy="-228.4" r="5.77" fill="#14315D"/>
+  <circle cx="-101.7" cy="228.4" r="5.77" fill="#14315D"/>
+  <text x="120.4" y="-257.5" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">Q<tspan font-size="26.9" font-style="normal" dy="8.5">1</tspan></text>
+  <text x="-123.6" y="290.6" font-family="'CMU Serif','Georgia',serif" font-size="38.4" font-style="normal" fill="#14315D" text-anchor="middle">Q<tspan font-size="26.9" font-style="normal" dy="8.5">1</tspan><tspan font-style="normal" dy="-8.5">′</tspan></text>
+  <circle cx="0.0" cy="0.0" r="5.77" fill="#14315D"/>
+</svg>

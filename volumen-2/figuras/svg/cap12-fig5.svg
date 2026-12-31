@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="256" viewBox="-310 -315 620 630">
+  <rect x="-310" y="-315" width="620" height="630" fill="white"/>
+  <circle cx="0.0" cy="0.0" r="250.0" fill="none" stroke="#14315D" stroke-width="4.19"/>
+  <path d="M 0.0,0.0 L 0.0,-250.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L -0.0,250.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L 0.0,-125.0" fill="none" stroke="#9E1B32" stroke-width="4.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 0.0,-125.0 L 9.8,-98.9 L 0.0,-105.5 L -9.8,-98.9 Z" fill="#9E1B32"/>
+  <path d="M 0.0,0.0 L 216.5,125.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L -216.5,-125.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L 108.3,62.5" fill="none" stroke="#9E1B32" stroke-width="4.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 108.3,62.5 L 80.7,58.0 L 91.3,52.7 L 90.5,40.9 Z" fill="#9E1B32"/>
+  <path d="M 0.0,0.0 L -216.5,125.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L 216.5,-125.0" fill="none" stroke="#14315D" stroke-width="2.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14.4,11.2"/>
+  <path d="M 0.0,0.0 L -108.3,62.5" fill="none" stroke="#9E1B32" stroke-width="4.59" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M -108.3,62.5 L -90.5,40.9 L -91.3,52.7 L -80.7,58.0 Z" fill="#9E1B32"/>
+  <circle cx="0.0" cy="-250.0" r="5.98" fill="#14315D"/>
+  <text x="0.0" y="-280.3" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">A</text>
+  <circle cx="-0.0" cy="250.0" r="5.98" fill="#14315D"/>
+  <text x="-0.0" y="307.5" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">A′</text>
+  <circle cx="216.5" cy="125.0" r="5.98" fill="#14315D"/>
+  <text x="254.5" y="160.5" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">B</text>
+  <circle cx="-216.5" cy="-125.0" r="5.98" fill="#14315D"/>
+  <text x="-254.5" y="-133.4" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">B′</text>
+  <circle cx="-216.5" cy="125.0" r="5.98" fill="#14315D"/>
+  <text x="-254.5" y="160.5" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">C</text>
+  <circle cx="216.5" cy="-125.0" r="5.98" fill="#14315D"/>
+  <text x="254.5" y="-133.4" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">C′</text>
+  <circle cx="0.0" cy="0.0" r="5.98" fill="#14315D"/>
+  <text x="47.9" y="13.6" font-family="'CMU Serif','Georgia',serif" font-size="39.9" font-style="normal" fill="#14315D" text-anchor="middle">O</text>
+</svg>
